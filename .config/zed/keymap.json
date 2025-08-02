@@ -1,0 +1,7 @@
+[
+  {
+    "bindings": {
+      "ctrl-b": "project_panel::ToggleFocus",
+    }
+  }
+]

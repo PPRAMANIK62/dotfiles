@@ -1,0 +1,13 @@
+- 17 January - Swapnanil
+- 5 Feb - Srijan
+- 23 March - Sneho
+- 18 May - Hiya
+- 20 May - Soumyadeep
+- 13th June - Arin
+- 16th June - Bikram
+- 19th June - Roni
+- 4 July - Anunay
+- 10 July - Sanyam
+- 10 October - Saikat
+- 20 Nov - Chirantan 
+- 19 Dec - Nilanjan

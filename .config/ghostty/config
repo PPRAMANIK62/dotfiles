@@ -1,0 +1,20 @@
+font-family = JetBrainsMono Nerd Font
+font-size = 13
+theme = tokyonight_night
+cursor-style = block
+adjust-cell-height = 20%
+background-opacity = 0.85
+
+background-blur-radius = 20
+mouse-hide-while-typing = true
+window-decoration = true
+
+window-padding-balance = true
+window-save-state = always
+
+# Keybidings
+keybind = ctrl+r=reload_config
+keybind = ctrl+t=new_tab
+keybind = ctrl+shift+tab=previous_tab
+keybind = ctrl+tab=next_tab
+keybind = ctrl+w=close_tab
