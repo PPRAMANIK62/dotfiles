@@ -1,0 +1,9 @@
+{
+  "uuid": "2a2dc272-3c7d-41ca-a495-7fd731c27b07",
+  "name": "Reimplement Preview System",
+  "description": "Replace PreviewsStore with environment-based preview management using the new preview strategies",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755117841159,
+  "lastUpdatedBy": "AGENT"
+}

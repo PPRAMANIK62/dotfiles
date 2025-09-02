@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Tokyo Night Colors */
+  --color-tokyo-bg: #1a1b26;
+  --color-tokyo-surface: #16161e;
+  --color-tokyo-primary: #7aa2f7;
+  --color-tokyo-accent: #bb9af7;
+  --color-tokyo-cyan: #7dcfff;
+  --color-tokyo-teal: #2ac3de;
+  --color-tokyo-magenta: #f7768e;
+  --color-tokyo-white: #c0caf5;
+  --color-tokyo-gray: #565f89;
+  --color-tokyo-border: #24283b;
+  --color-tokyo-success: #9ece6a;
+  --color-tokyo-warning: #e0af68;
+}
+
+:root {
+  --radius: 0.625rem;
+  /* Tokyo Night Dark Theme (Default) */
+  --background: #1a1b26;
+  --foreground: #c0caf5;
+  --card: #16161e;
+  --card-foreground: #c0caf5;
+  --popover: #16161e;
+  --popover-foreground: #c0caf5;
+  --primary: #7aa2f7;
+  --primary-foreground: #1a1b26;
+  --secondary: #24283b;
+  --secondary-foreground: #c0caf5;
+  --muted: #24283b;
+  --muted-foreground: #565f89;
+  --accent: #bb9af7;
+  --accent-foreground: #1a1b26;
+  --destructive: #f7768e;
+  --border: #24283b;
+  --input: #24283b;
+  --ring: #7aa2f7;
+  --chart-1: #7aa2f7;
+  --chart-2: #7dcfff;
+  --chart-3: #9ece6a;
+  --chart-4: #bb9af7;
+  --chart-5: #f7768e;
+  --sidebar: rgba(22, 22, 30, 0.8);
+  --sidebar-foreground: #c0caf5;
+  --sidebar-primary: #7aa2f7;
+  --sidebar-primary-foreground: #1a1b26;
+  --sidebar-accent: rgba(36, 40, 59, 0.8);
+  --sidebar-accent-foreground: #c0caf5;
+  --sidebar-border: rgba(36, 40, 59, 0.5);
+  --sidebar-ring: #7aa2f7;
+}
+
+.light {
+  /* Light theme fallback (if needed) */
+  --background: #ffffff;
+  --foreground: #1a1b26;
+  --card: #ffffff;
+  --card-foreground: #1a1b26;
+  --popover: #ffffff;
+  --popover-foreground: #1a1b26;
+  --primary: #7aa2f7;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #1a1b26;
+  --muted: #f1f5f9;
+  --muted-foreground: #565f89;
+  --accent: #bb9af7;
+  --accent-foreground: #ffffff;
+  --destructive: #f7768e;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #7aa2f7;
+  --chart-1: #7aa2f7;
+  --chart-2: #7dcfff;
+  --chart-3: #9ece6a;
+  --chart-4: #bb9af7;
+  --chart-5: #f7768e;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1b26;
+  --sidebar-primary: #7aa2f7;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #1a1b26;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #7aa2f7;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,369 @@
+{
+    "entries": [
+        [
+            ".gitignore",
+            {
+                "mtime": 1755495388555,
+                "name": "2b32a0acd7ee7de0d7a102b9b5111ba765308d61fc76962823ec83f25203f631"
+            }
+        ],
+        [
+            "README.md",
+            {
+                "mtime": 1755460701334,
+                "name": "fcd8ed0f288da39cac35a1e922919217f6971394ed5ad505dd82908e004d0e40"
+            }
+        ],
+        [
+            "components.json",
+            {
+                "mtime": 1755462629200,
+                "name": "67abcf556d6a757f5450ffe8acb5612d5ea261a4203b272c11a27e07301d18d5"
+            }
+        ],
+        [
+            "eslint.config.mjs",
+            {
+                "mtime": 1755462571140,
+                "name": "092aaa34ae70bf970c743a2db28325ea7ff13fccee3d2bcc695951173ff12fa4"
+            }
+        ],
+        [
+            "next.config.ts",
+            {
+                "mtime": 1755462629200,
+                "name": "35374bdc42969396310efb24f6764071b104e48b7c14e83dc673cb2b06d521d9"
+            }
+        ],
+        [
+            "package.json",
+            {
+                "mtime": 1755528255760,
+                "name": "42f94bf6dce02ae5d009f280e0098b546ceeae7841f67b3d1e4446d46d56abcb"
+            }
+        ],
+        [
+            "pnpm-lock.yaml",
+            {
+                "mtime": 1755528255744,
+                "name": "bd1f6dda5efe17adbba83f5248531f00dc42fd964c99caeb1d4676c66d544748"
+            }
+        ],
+        [
+            "postcss.config.mjs",
+            {
+                "mtime": 1755462629200,
+                "name": "822ff5199eaa41ea7e5ddcabc1da4d455b8c1dff9a768ebca94120861945637c"
+            }
+        ],
+        [
+            "tsconfig.json",
+            {
+                "mtime": 1755462629200,
+                "name": "1402c57a475ee58fc8aedd542a23d6a4dd8a75afee7f2c41c7d8b2c4da658036"
+            }
+        ],
+        [
+            "src/lib/utils.ts",
+            {
+                "mtime": 1755462629200,
+                "name": "775742957236bd6d7a517ee2c3012f76fd2f8adea80810ca68a04bfdd3db7179"
+            }
+        ],
+        [
+            "src/components/theme-provider.tsx",
+            {
+                "mtime": 1755462674875,
+                "name": "0f9756d98c5eaf15361d784e756a7a22ee128c69a96369158ba3da3acec590bb"
+            }
+        ],
+        [
+            "src/components/ui/button.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "c041d1084d278662e34aa696025846a9a21e71697e13ee5bcfb8e8d2a2752c7a"
+            }
+        ],
+        [
+            "src/components/ui/input.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "156d15e650f8c4c2e89a98bd528cb9ea7ece213e3832ce803e8a8da985400895"
+            }
+        ],
+        [
+            "src/components/layouts/app-layout.tsx",
+            {
+                "mtime": 1755530108102,
+                "name": "bfd5bc7908935ebe9d53dfc220df0899f24ae1c64540873cd0320979fe986dca"
+            }
+        ],
+        [
+            "src/components/common/coming-soon.tsx",
+            {
+                "mtime": 1755493539721,
+                "name": "88c400ab46ffba2793aa98f159475c271728a37b518d6ca0879ea8e5f267def3"
+            }
+        ],
+        [
+            "src/components/common/header.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "48abff524b0b42761af98b4df879e556479548abd9253902590433b8fc0089e8"
+            }
+        ],
+        [
+            "src/components/common/sidebar.tsx",
+            {
+                "mtime": 1755536498271,
+                "name": "1b039712202d0d889c40a55167a31e0d5f1a252187bf3e93b7b33d16599faa59"
+            }
+        ],
+        [
+            "src/app/globals.css",
+            {
+                "mtime": 1755496330743,
+                "name": "48f6df4a569d274bb6590e6e96eebdf779ac9ffa3f5848eb62d17d60ad7f4ee9"
+            }
+        ],
+        [
+            "src/app/layout.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "c591afae4dfb364f6177feeb2ea87515982138e17b6feb470b589df84e983535"
+            }
+        ],
+        [
+            "src/app/page.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "edf0a5b5929e7513531cd13282e96e73aa2275fdfe001c073dc6456685df44f8"
+            }
+        ],
+        [
+            "src/app/settings/page.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "b64e20dbeff65d12e70bd2ed6e21129bc6828c5a9207f8975e025f5b8622cdee"
+            }
+        ],
+        [
+            "src/app/resumes/page.tsx",
+            {
+                "mtime": 1755494432882,
+                "name": "3a1e0c3a31b154417f351a551af36098f29170b96f9701bab055212e6f08da72"
+            }
+        ],
+        [
+            "src/app/linkedin-import/page.tsx",
+            {
+                "mtime": 1755494433152,
+                "name": "4dd7456e121fb0d62bd2d8dd86c1f4720dc5d685456109ce0c1959e29d5285d5"
+            }
+        ],
+        [
+            "src/app/help/page.tsx",
+            {
+                "mtime": 1755494433057,
+                "name": "89e5de6b98c4634867d30bb024829ea60053ac5284c37930d35dc88581b043ba"
+            }
+        ],
+        [
+            "src/app/dashboard/page.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "93fd4eb6d93fc39793f958a8532eebd13fb2352fab15e92cfd5d105f8fd63a7f"
+            }
+        ],
+        [
+            "src/app/auth/page.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "06a168e80f549b0e07fbee7998d318086b9d84019edfb0e94d616e68bc377174"
+            }
+        ],
+        [
+            "src/app/ats-score/page.tsx",
+            {
+                "mtime": 1755530902435,
+                "name": "b812d991fc58812ea6fe2a1e63bd5158e6d4e427cf76856967fc3ae025863504"
+            }
+        ],
+        [
+            "public/file.svg",
+            {
+                "mtime": 1755460701333,
+                "name": "b82f633ed087ceec2719009b57ccb43c0ecc93e95d86dee5554eb75bd532a23c"
+            }
+        ],
+        [
+            "public/globe.svg",
+            {
+                "mtime": 1755460701334,
+                "name": "c8d61f74d9fee53c0d13dcdf87b53373f3e9f6c509a17a2fd0612e941aef6589"
+            }
+        ],
+        [
+            "public/next.svg",
+            {
+                "mtime": 1755460701334,
+                "name": "81c91f8be8c4546e83f407697e394f8048a4075379dff0e14718c19f4f3a2bf4"
+            }
+        ],
+        [
+            "public/vercel.svg",
+            {
+                "mtime": 1755460701334,
+                "name": "f9ffca6dc9df879328b48db9969cc93b5b44e7d2ea190e4cb18a3ecc65c94375"
+            }
+        ],
+        [
+            "public/window.svg",
+            {
+                "mtime": 1755460701334,
+                "name": "88d1c8e5ebe7ac9b8db0114ab0203c9e5e1022fd82f8551565a70f53ed540d9d"
+            }
+        ],
+        [
+            ".vscode/settings.json",
+            {
+                "mtime": 1755462571144,
+                "name": "74b4b5a9e0bb91146163ed24f7df5022a807005db7debfb06f0ec0aa92ea5966"
+            }
+        ],
+        [
+            "src/components/ui/card.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "628a99311a7963b5d5bf0966df5542b2dce0779a65f8af8bdab8e775eccfe5ae"
+            }
+        ],
+        [
+            "src/components/ui/avatar.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "7c0cd5c7a54447d8441b19c71dec9c74cc193bde0c2862ffec48803be75d8b29"
+            }
+        ],
+        [
+            "src/components/ui/badge.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "39434bb69081c62f1b4c1bd78c6137c716f3d5625f4ff710bdcafea572926315"
+            }
+        ],
+        [
+            "src/components/ui/dialog.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "600da1f8e99458158d66bd48bc3833bfda745a7be17990b7208a1d8b669ba16e"
+            }
+        ],
+        [
+            "src/components/ui/dropdown-menu.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "e56832378acbf4b85b94bf1f5e6e098b42f6b882faae40a288ca3d3c147c5944"
+            }
+        ],
+        [
+            "src/components/ui/progress.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "febe3514aefdf5098734141c17e97560b4ad0dab3b7b72c71e6040f5ac396cf0"
+            }
+        ],
+        [
+            "src/components/ui/separator.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "aa37d3a90225ca220245d886dee6abbb0e91ec99492bbd17a712786b848bff9b"
+            }
+        ],
+        [
+            "src/components/ui/sheet.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "2b3cfc1d9847dec956f2b3ab731149abd4823b1eea8888f981565970cd626dd0"
+            }
+        ],
+        [
+            "src/components/ui/tabs.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "9c4d404985ba28c65b0c78b17f607268ad28208c2074dddb61dd2e2a0779ff4d"
+            }
+        ],
+        [
+            "src/components/ui/textarea.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "c3e8ff561ee05b220831f60f31291cda12bc0c7f204a730b3da922511afd9e45"
+            }
+        ],
+        [
+            "src/components/ui/label.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "e9c1ec280f898c37be85d72eda46c32377f56b94cfd7406ddb9550909ffc1c57"
+            }
+        ],
+        [
+            "src/components/ui/select.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "cd399ace560576a998c811fd2b0074fe0c270449bc1442547ad8a0dc47bff358"
+            }
+        ],
+        [
+            "src/app/builder/page.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "4b339de859e9368bfe3ca9b1912d307ea3c24c3e23228a21a39b64f12413a4d0"
+            }
+        ],
+        [
+            "src/components/common/mobile-nav.tsx",
+            {
+                "mtime": 1755536483584,
+                "name": "c98bdddb1f1b2529ff00580297e942c3f2f0ed628d7060cf962be9c8878db462"
+            }
+        ],
+        [
+            "src/components/common/ats-score-panel.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "235804baebab069bead345f575258554e28057f1341e16b6e75c586db18d7b62"
+            }
+        ],
+        [
+            "src/components/ui/switch.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "8e846350a9696aad55306a6478f81cb07aa010596b30b6b1e60d4720b86357e8"
+            }
+        ],
+        [
+            "src/components/common/linkedin-import-modal.tsx",
+            {
+                "mtime": 1755536515080,
+                "name": "4def157526e5c354d52cfa1615a1404b81c8c3a592483c81c4ad2b438851fdab"
+            }
+        ],
+        [
+            "src/components/ui/loading-spinner.tsx",
+            {
+                "mtime": 1755530525310,
+                "name": "dab7bf4a8d6d93341f8a251b4f1919beb087cdc548b23aa9684bc85e9b87d1e1"
+            }
+        ],
+        [
+            "src/hooks/use-keyboard-navigation.ts",
+            {
+                "mtime": 1755529509114,
+                "name": "5f172e7bf2e13ac2a2e6819a4e0d22d6f6ea81599ff0c4d8ce056237589db3c4"
+            }
+        ]
+    ],
+    "namingVersion": 2023102300
+}

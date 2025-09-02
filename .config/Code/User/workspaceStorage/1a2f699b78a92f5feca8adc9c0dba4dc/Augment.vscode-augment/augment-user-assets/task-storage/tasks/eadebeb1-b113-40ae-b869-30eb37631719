@@ -1,0 +1,9 @@
+{
+  "uuid": "eadebeb1-b113-40ae-b869-30eb37631719",
+  "name": "6. E2B Template Migration",
+  "description": "Update E2B templates to use new system instead of Storybook",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1754766379620,
+  "lastUpdatedBy": "USER"
+}

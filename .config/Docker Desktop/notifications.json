@@ -1,0 +1,72 @@
+{
+	"notifications": [
+		{
+			"guid": "ae23c1f2-3b39-4cba-903b-19d1a7000ae5",
+			"timestamp": 1754890863638,
+			"read": true,
+			"displayState": "background",
+			"notification": {
+				"message": "You must initialize pass before logging in to Docker Desktop",
+				"icon": "error",
+				"type": "action-result",
+				"operation": "user-log-in",
+				"title": "Unable to log in",
+				"actionText": "Learn how",
+				"action": {
+					"action": "open-credential-store-instructions",
+					"params": {}
+				}
+			}
+		},
+		{
+			"guid": "66e5b371-0125-47ef-a987-36591f5ca1a7",
+			"timestamp": 1754891011418,
+			"read": false,
+			"displayState": "background",
+			"notification": {
+				"message": "Scout wants to send OS Notifications through Docker Desktop",
+				"icon": "sparkles",
+				"type": "general-purpose",
+				"actionText": "View",
+				"action": {
+					"action": "enable-scout-os-notifications",
+					"params": {}
+				}
+			}
+		},
+		{
+			"guid": "5e651e37-355a-4ae0-929e-674374e1edd5",
+			"timestamp": 1755319363805,
+			"read": false,
+			"displayState": "background",
+			"notification": {
+				"message": "How was your startup experience with Docker Desktop?",
+				"icon": "campaign",
+				"type": "feedback",
+				"actionText": "Give feedback",
+				"action": {
+					"action": "open-external-url",
+					"params": {
+						"url": "https://docker.qualtrics.com/jfe/form/SV_6AaVyp25bygjirY?DD_Version=4.43.2&Mode=local&Tab=Startup%2BComplete&OS=Linux"
+					}
+				}
+			}
+		},
+		{
+			"guid": "d51c2f07-7aba-4c4f-b4dc-1296db70857b",
+			"timestamp": 1755696278389,
+			"read": false,
+			"displayState": "background",
+			"notification": {
+				"ephemeral": false,
+				"icon": "download",
+				"message": "Docker Desktop 4.44.3 is available.",
+				"actionText": "Download",
+				"action": {
+					"action": "update-available"
+				},
+				"type": "update"
+			}
+		}
+	]
+}

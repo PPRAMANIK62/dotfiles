@@ -1,0 +1,9 @@
+{
+  "uuid": "b6ea2c91-759b-4007-89a5-296045e14cc5",
+  "name": "add an icon instead of saying 'controls'",
+  "description": "Replace text 'controls' with an appropriate icon for better UX",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754887509231,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,1979 @@
+{
+    "entries": [
+        [
+            ".editorconfig",
+            {
+                "mtime": 1754741984860,
+                "name": "77b4444ae55f7bb483e2c505c8579452ede2497d6b12a68f245a011fddac2b80"
+            }
+        ],
+        [
+            ".gitignore",
+            {
+                "mtime": 1754741984860,
+                "name": "50ced0b9ffc78f999486dd7607db25312b000a47d6fef7ee6b076335f71250f3"
+            }
+        ],
+        [
+            ".tool-versions",
+            {
+                "mtime": 1754741984860,
+                "name": "0d7499170a3768bab73fca3dbf3c0604f7ab253ad15f6d1cc6f14fed675bae01"
+            }
+        ],
+        [
+            "LICENSE",
+            {
+                "mtime": 1754741984860,
+                "name": "1899d44c00feb4483acd78fafe016725bd8bf62496b9d686b1b2ee8b0dc3d8f1"
+            }
+        ],
+        [
+            "README.md",
+            {
+                "mtime": 1755621066277,
+                "name": "c29a79dc594652b363046a53ed9b7a3237bab553c1709fa52e68ed1aac4c5d17"
+            }
+        ],
+        [
+            "bindings.sh",
+            {
+                "mtime": 1754741984866,
+                "name": "4e9fe350096f7f41378180a6a72150abd670771d09038736a324884b7cec4c6b"
+            }
+        ],
+        [
+            "env.example",
+            {
+                "mtime": 1754761238947,
+                "name": "39cb66c0178a797d3f753be1a42d512bd1650bddf80ba188f0f3545893f7626c"
+            }
+        ],
+        [
+            "eslint.config.mjs",
+            {
+                "mtime": 1754741984866,
+                "name": "b86af5e922b12b51590bee1814b4b95d256dbe44f0e82339740f686e1a0640de"
+            }
+        ],
+        [
+            "load-context.ts",
+            {
+                "mtime": 1754741984869,
+                "name": "d8da291d3330ea9c7b81f2ca424ce4a8ad91d94ffb08fa5e2bfb800f42e9b1f2"
+            }
+        ],
+        [
+            "package.json",
+            {
+                "mtime": 1754886825325,
+                "name": "8dd90fcda33756e9b0c644f5857aee00c6091beafbbf5b4f979b0cfd8faeefd1"
+            }
+        ],
+        [
+            "tsconfig.json",
+            {
+                "mtime": 1754741984899,
+                "name": "3e11ec00edcd4b1ac3192fd30ec5375389421e60ff744fb531c059311828292d"
+            }
+        ],
+        [
+            "uno.config.ts",
+            {
+                "mtime": 1754741984899,
+                "name": "ec048d5f30ee6ffafe874a50247d9cf42727fdc91e072b2f97d79ba266f03e00"
+            }
+        ],
+        [
+            "vite.config.ts",
+            {
+                "mtime": 1754741984899,
+                "name": "130857014499c8e603c026e9919f5f2ff040e36813d6d76f40f9aa1d096b4106"
+            }
+        ],
+        [
+            "worker-configuration.d.ts",
+            {
+                "mtime": 1754761238952,
+                "name": "c3be262b4a9b88320804fca32f114a2d2703790c8a0e127895bed62829974a0f"
+            }
+        ],
+        [
+            "wrangler.not.fiddle.toml",
+            {
+                "mtime": 1754741984899,
+                "name": "96eb5996a0119d63e56aa61ec86a20ac1cef906a3dcee317312dbef69754c8c1"
+            }
+        ],
+        [
+            "wrangler.toml",
+            {
+                "mtime": 1754741984899,
+                "name": "e281c1e63f8c1558588854bfdd55321988215295a9397129aed8c4c06213526a"
+            }
+        ],
+        [
+            "types/istextorbinary.d.ts",
+            {
+                "mtime": 1754741984899,
+                "name": "4a0cadf8e6cc16e55abdab41e26e77b58424a153f748940acb3f54ec2025ee45"
+            }
+        ],
+        [
+            "public/BoundingBox.svg",
+            {
+                "mtime": 1754741984871,
+                "name": "91ca733ac2f0512dc4b48c6a24604b3d3f6b78ce17281f06375130726aadf609"
+            }
+        ],
+        [
+            "public/crosshair.svg",
+            {
+                "mtime": 1754741984872,
+                "name": "9f89a0c7736b46069b2911396e0c5df06ccebcfdd5deb569a92458de28e7907d"
+            }
+        ],
+        [
+            "public/magic-wand.svg",
+            {
+                "mtime": 1754741984874,
+                "name": "ab24c7c0b88945463be87a85c1811ccbffcb220c3a9ab41f12adbce47d807e27"
+            }
+        ],
+        [
+            "migrations/schema.sql",
+            {
+                "mtime": 1754741984869,
+                "name": "7fb63e8113fbf1e87fd890534cc2bf1e1d39b6f6947827116be8b3a75608b66a"
+            }
+        ],
+        [
+            "icons/chat.svg",
+            {
+                "mtime": 1754741984866,
+                "name": "4f8447c209ec951b227367e276c9df0fe1a5f229004235140c77b8aa143dabb2"
+            }
+        ],
+        [
+            "icons/stars.svg",
+            {
+                "mtime": 1754741984869,
+                "name": "6d4172c6c8b74f2f28d92f02bc5800d8c8c6dce7b73e73f043d9d0d56fc9f0b6"
+            }
+        ],
+        [
+            "icons/text-logo.svg",
+            {
+                "mtime": 1754741984869,
+                "name": "1d6781386495e8cbad471ce22488dd2b8d6e3c58744b5f3252bc8d17e0845a4a"
+            }
+        ],
+        [
+            "functions/[[path]].ts",
+            {
+                "mtime": 1754741984866,
+                "name": "6319479c4fe7a91de2561b6006473e68f925321170ba1181396ac36255e88cc2"
+            }
+        ],
+        [
+            "app/entry.client.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "0811ec0fa0e90ce111825d9c2f35351fbf8f6e3986d53e116d2a019270334ddc"
+            }
+        ],
+        [
+            "app/entry.server.tsx",
+            {
+                "mtime": 1754761238938,
+                "name": "05f2ac116f0e1a6a6957aaea9c6346920bbc97ac1d05a825004b9af09fe87502"
+            }
+        ],
+        [
+            "app/env.ts",
+            {
+                "mtime": 1754762051921,
+                "name": "7053845545c333fe320254b5b658ec6caf133a793b4f049d84c35282db9c9c2d"
+            }
+        ],
+        [
+            "app/root.tsx",
+            {
+                "mtime": 1754761238942,
+                "name": "35f9a4d5a356555a945c43dd05d39c83091c24760cbd12a76f1dbff12be402c2"
+            }
+        ],
+        [
+            "app/utils/buffer.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "98d5d801bccf8a54d249eddda6942a6343b40f07c80d52ba3ced6323c4626674"
+            }
+        ],
+        [
+            "app/utils/classNames.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "68f93ea9414bbbdc7881ecc91cd73ba1a68f2da0e6597ca36b4a2aef734f998d"
+            }
+        ],
+        [
+            "app/utils/colorGame.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "55366afee56e18bc06086f7258722d235814558a3bd7c83c9c32f3dd992a3b06"
+            }
+        ],
+        [
+            "app/utils/configTransforms.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "5785e8620c6325252df02dfb656df2e9a733f124766df7e9d27c5b70cddef694"
+            }
+        ],
+        [
+            "app/utils/constants.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "445af6d82d82fddb941a9e47f5b832f448236ea522ca477a19a92da66697e462"
+            }
+        ],
+        [
+            "app/utils/debounce.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "8678f69d06b650e03e0e505f09fda5e5004480667f57d907c7101097390c5c4e"
+            }
+        ],
+        [
+            "app/utils/diff.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "b0aad41ee3305de7a3d617c3a8a70901be9ddadf1d2d7c9d9c7632935f30ffea"
+            }
+        ],
+        [
+            "app/utils/diffUtils.ts",
+            {
+                "mtime": 1755098072732,
+                "name": "34f324431ac125c839536a0f7ef491e74fe17f2ecd258aaf72c1a4b63f1a3053"
+            }
+        ],
+        [
+            "app/utils/easings.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "8dc6bfabed6246c1d3d259064ae6e07eb33e063f133a2623ce78f74f2e8fe3bd"
+            }
+        ],
+        [
+            "app/utils/figmaUtils.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "220499853d6101d2511788ca3ea9e0d4090ba2528282b7465a559df042208545"
+            }
+        ],
+        [
+            "app/utils/general.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "cb7f893facd7f4c5399a1fb9a4310c7e5c4bd643378b27cd038018876a0f48a0"
+            }
+        ],
+        [
+            "app/utils/logger.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "bd1907b839bbb499178f0a501dcec9d013daaebda302346edbd771863eb69426"
+            }
+        ],
+        [
+            "app/utils/markdown.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "c695cf78a948ec563953112fa32f21a3f35c54c6e0ec41c4c141a31a6b7f6140"
+            }
+        ],
+        [
+            "app/utils/mobile.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "b22947ac274bdb66a1ac141cdd962a62dedb104569a8be5d451615e79dc5a549"
+            }
+        ],
+        [
+            "app/utils/projectUtils.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "578d94a529c7fcd58581148248fad33c1ee7814f548f74ea381c62ac57044376"
+            }
+        ],
+        [
+            "app/utils/promises.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "150cf432cdfd5f82a840e10d5e2ad7af8a1092f8ce7b687760293adb5719407f"
+            }
+        ],
+        [
+            "app/utils/react.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "0786ca577a562d6fb4ea547e11226df3f50509664e3aedda72a4c1d062ee4f59"
+            }
+        ],
+        [
+            "app/utils/reactCode.js",
+            {
+                "mtime": 1754741984866,
+                "name": "2e21ebe1b9ede998c8302e6b3a031c9daad40900724c8a41356dc6b06be4adb5"
+            }
+        ],
+        [
+            "app/utils/sampler.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "2eb92fe512fe99d1f0dde551ae9fc6cc94d5aee74131a63238a709571b9b5bb2"
+            }
+        ],
+        [
+            "app/utils/shell.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "c3adb042fad7ecc0ed79c29530a5670666727facc5c93840621c4f51cf20bcc2"
+            }
+        ],
+        [
+            "app/utils/stacktrace.ts",
+            {
+                "mtime": 1754761238943,
+                "name": "a846d531e1cb0c3e994d96d25a09881533a4aa870ead60571cac6ad881dbabfc"
+            }
+        ],
+        [
+            "app/utils/stateParser.js",
+            {
+                "mtime": 1754741984866,
+                "name": "efe744eddb0a97849b4145fb53805daa08911d45e5a21ee47e8c05d21cda893b"
+            }
+        ],
+        [
+            "app/utils/stripIndent.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "f906a0d647427b9edcef6ec8cd4d31e050f706d3d943ed57508449913e8f8e56"
+            }
+        ],
+        [
+            "app/utils/terminal.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "cb48bd375805ef28ee51cd3c1163d4f15c709fbaefdd667a62eeb9823fc3a71e"
+            }
+        ],
+        [
+            "app/utils/unreachable.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "323f932534334066ff18044841406c24b863865798ed895b8597766fd9e8bd17"
+            }
+        ],
+        [
+            "app/utils/vueCode.js",
+            {
+                "mtime": 1754741984866,
+                "name": "a62d5d7eedb2e0e604ce58d34057be64e7897751933f2e298b37f3f2cb07ef1a"
+            }
+        ],
+        [
+            "app/utils/tldraw/index.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "161e95dcef90db542f2e7de5fd9c3599d72023d3612f5fc77c9c4084585cc4f2"
+            }
+        ],
+        [
+            "app/utils/hooks/useMousePosition.tsx",
+            {
+                "mtime": 1754741984866,
+                "name": "891373d41e0231c1a4bd2866b59a56a5b7e961e592825854f89d1ecf101b455a"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/checkFigmaData.js",
+            {
+                "mtime": 1754741984866,
+                "name": "307e51a99293ff55e5687e078e432448a557610617946d046f5eee43644eb7a3"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/conversionTables.js",
+            {
+                "mtime": 1754741984866,
+                "name": "fbcfb25716a65512701d7752ee2395c437fe964024661b294a9e3c45f7b9b5bb"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/figmaToCodeMain.js",
+            {
+                "mtime": 1754741984866,
+                "name": "47b90f77c60a68b07c1cb5aebeba7e6bdfcabe140413c3c33d404e2180d4ab98"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/tailwindConfig.js",
+            {
+                "mtime": 1754741984866,
+                "name": "a97caf32e6659d1ba41a56e73ee7aaac292b6bf86f9a00dbe00675efdd03c041"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/tailwindDefaultBuilder.js",
+            {
+                "mtime": 1754741984866,
+                "name": "06e69a13df3f097c4d7d453b9386c9842389892d4fefc47c631b5ff743ba54dd"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/tailwindMain.js",
+            {
+                "mtime": 1754741984866,
+                "name": "2464e1cba5becf3b2a58191f0fe0c4b09f27ceffb2807c5f482c7d0f5e20e322"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/tailwindTextBuilder.js",
+            {
+                "mtime": 1754741984866,
+                "name": "decb075ec5b74b4f696df5e53f0c10f0404cf7ef3f45cea4dc2d57bebea6896a"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/test-script.js",
+            {
+                "mtime": 1754741984866,
+                "name": "b0a7dccb6dfdc25dc8377e63833c6e1b7e732c73681e286cce332cc6c817a38f"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/color.js",
+            {
+                "mtime": 1754741984866,
+                "name": "efa3f9daa046e4f642f15f07960d9c99ec48c2c4012bc57395b0e80fc6c4baac"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonChildrenOrder.js",
+            {
+                "mtime": 1754741984866,
+                "name": "96d1bbca0601d7794785b48fa1e67416efc8ca6074766e12671fc1539d84b8c8"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonFormatAttributes.js",
+            {
+                "mtime": 1754741984866,
+                "name": "12931c90bb20feb43151bb483bbc1e0a5eca5963ddb3f14b87cc63660acb5923"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonPadding.js",
+            {
+                "mtime": 1754741984866,
+                "name": "77a16067c5f2f70d2a64161e7f52d010c6e874339e3ecd02bf7119172cee2e98"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonPosition.js",
+            {
+                "mtime": 1754741984866,
+                "name": "51efe28647e0f432bed99a95c618e79c29955b8822e47c14f7eaf2961c73f4f4"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonRadius.js",
+            {
+                "mtime": 1754741984866,
+                "name": "a2e96d697e5ef32166f416f3068d2f5372077b40d0dd9b04f45c74737bda883f"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonStroke.js",
+            {
+                "mtime": 1754741984866,
+                "name": "9d4b15d9bc4f090a73e620a4667bba94a3b7d438ccd3bccb10f5837849334949"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/commonTextHeightSpacing.js",
+            {
+                "mtime": 1754741984866,
+                "name": "07c9e422e58dae7bf7812e30c70de40c7c0651b77eea91135108612a4e35626f"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/curry.js",
+            {
+                "mtime": 1754741984866,
+                "name": "f69a71554c61e79ab6251bd6af158ed3eacd2986fcbdf05c7cf390a02a3d9b02"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/indentString.js",
+            {
+                "mtime": 1754741984866,
+                "name": "9939c642ba18d358fca4fef8fa2108901f2a5ed8cc52d85c4ab3abd1add73ce9"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/nearestColor.js",
+            {
+                "mtime": 1754741984866,
+                "name": "fe867472d42d9b0ece47aae4af2e76a35950247e14bbc072985a7829d8ed6604"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/nodeWidthHeight.js",
+            {
+                "mtime": 1754741984866,
+                "name": "0c6110b8216dc9a681a324187d7a0f3db25ab17659f1b6f03e625c057df3381a"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/numToAutoFixed.js",
+            {
+                "mtime": 1754741984866,
+                "name": "9f2ce741b2861e1e47275471f8e6566f61c4393364fa63fd05c9491f7c5f4fad"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/common/retrieveFill.js",
+            {
+                "mtime": 1754741984866,
+                "name": "094219e1f0384de52d101eab0f3e01611c64bd360cb41eb8fc38bed824f32456"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindAutoLayout.js",
+            {
+                "mtime": 1754741984866,
+                "name": "0e5563177363a430821a5866000e5884907c54a947dbc2eafccca6b191e8dcbd"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindBlend.js",
+            {
+                "mtime": 1754741984866,
+                "name": "b3c872565c902af1acd2f8edfaef5055e050be3ddd48c35f6c42f582f4d20b43"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindBorder.js",
+            {
+                "mtime": 1754741984866,
+                "name": "a901b290091cb6345f86964cba3c4bf406fb78c581cad6fbe9c8e9decac97af0"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindColor.js",
+            {
+                "mtime": 1754741984866,
+                "name": "bef727b4b93c0f576850893d083bf6ebb5b5052aab67fe5ec2375c1e4d74f05c"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindPadding.js",
+            {
+                "mtime": 1754741984866,
+                "name": "df9fa24fe510fb7a92e235e41c378b0b1fbde997f47ac4f86d2e923538f1e46a"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindShadow.js",
+            {
+                "mtime": 1754741984866,
+                "name": "a0d9d5965f33b16cc776f441811aaac148208502670c72dc6cfc9ce2a70e908f"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/builderImpl/tailwindSize.js",
+            {
+                "mtime": 1754741984866,
+                "name": "e3acd3e9234417453b23515abad99d8fb1f5ed8c704475b67251a07dcb1dc24e"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/altNodes/altConversion.js",
+            {
+                "mtime": 1754741984866,
+                "name": "48a68d2584815a7c874fc3eb81e4994a366dd55d1abfa9870fa0ae056ef447de"
+            }
+        ],
+        [
+            "app/utils/figma-to-code/altNodes/altNodeUtils.js",
+            {
+                "mtime": 1754741984866,
+                "name": "bae30326e2d68a667759a9988e91fabd75d63c06e2c2f89c5a313e1ea573ff1f"
+            }
+        ],
+        [
+            "app/types/actions.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "a0b1522725c68faaa65c8d6e6975c42da3f88cb89ee9143798c9035362391f9a"
+            }
+        ],
+        [
+            "app/types/artifact.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "2ff861fea3caea1ed79b53dcbecd5187effa032ba1408936daa1105b397b4a80"
+            }
+        ],
+        [
+            "app/types/editorConfig.ts",
+            {
+                "mtime": 1754761238942,
+                "name": "edda6603c00dd419c368137503abdf787539ac4a8b61b83464e357949283140e"
+            }
+        ],
+        [
+            "app/types/terminal.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "4ace8b57b4e706f03cea38ae832cdb131123a89528f0210ef988846b977441bc"
+            }
+        ],
+        [
+            "app/types/theme.ts",
+            {
+                "mtime": 1754741984866,
+                "name": "2e13df00c3222fae2ad73d78fea07e2a5b539329d17f51adee24496048b473a4"
+            }
+        ],
+        [
+            "app/styles/animations.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "372994a0ba421f3b4709b0109916665e81933f1c725c689d8e1b4d373a406400"
+            }
+        ],
+        [
+            "app/styles/index.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "cde88690f27db8431e466ecbe8fe557b379d99e072d2eed5ee19678b45458e47"
+            }
+        ],
+        [
+            "app/styles/variables.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "8a91ae44ee19a4ea44b4060bed60c6fba4ee0fea2d3a419e1c8c02c9bd71c148"
+            }
+        ],
+        [
+            "app/styles/z-index.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "af5128915de5f1e0c9222161d59eb760c4d24963bd49fbe193618d34df31511d"
+            }
+        ],
+        [
+            "app/styles/components/code.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "46d857853feae80fc799f59334ce2363bae71d3b16cd9155fbb8efb3a27b556f"
+            }
+        ],
+        [
+            "app/styles/components/editor.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "7bf5a11dc4ae4f4bd92820a0a1a943ba6ba07dcba1898f292c86b1cb51be20ee"
+            }
+        ],
+        [
+            "app/styles/components/loginForm.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "233576a48d4035a927272e866624cfe96d4e2e645ed89e576033ee3d1ba87c97"
+            }
+        ],
+        [
+            "app/styles/components/resize-handle.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "0c0f1136e050391847c0bbc5f64b9a69bd113eb9ecb57466de24b9e3dfdc8149"
+            }
+        ],
+        [
+            "app/styles/components/terminal.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "a12e2052ead29455c1f29da9ef7a2d1b721ee7c51bf0a12751a85662134329b6"
+            }
+        ],
+        [
+            "app/styles/components/toast.scss",
+            {
+                "mtime": 1754741984865,
+                "name": "a574039caf4dbf5c288a5da59487bba7e192de42a43ddf2ab3a1ee765c1f841d"
+            }
+        ],
+        [
+            "app/routes/_index.tsx",
+            {
+                "mtime": 1754741984865,
+                "name": "feb5014a2af7ad69cc46220d3ce6a3d800ccaeae8671b39099f21c2fcdf64f4a"
+            }
+        ],
+        [
+            "app/routes/api.chat.ts",
+            {
+                "mtime": 1754761238942,
+                "name": "7e345e86024730c23ef515af9dae6af62dbfc05ca41a099540e2219f1875eace"
+            }
+        ],
+        [
+            "app/routes/api.enhancer.ts",
+            {
+                "mtime": 1754761238942,
+                "name": "0ffc6b6708bc15a47d23629ae42004db2dd45acfc3a2945b6f843766db9944aa"
+            }
+        ],
+        [
+            "app/routes/api.make-real.ts",
+            {
+                "mtime": 1755621066280,
+                "name": "097fcdcd0a6c006533b0dc992f38361789d1f8e4be9752db086a04c6b985a6e9"
+            }
+        ],
+        [
+            "app/routes/api.update-code.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "0b03073da55c8d04cff18e5b15e6a4c9b0ce4b5bf821dee0eb59ffc6b8947595"
+            }
+        ],
+        [
+            "app/routes/chat.$id.tsx",
+            {
+                "mtime": 1754741984865,
+                "name": "009e9a7d9d82b52e93bec753561398271effc63c6d348c7052001b507ec11bb1"
+            }
+        ],
+        [
+            "app/routes/signup.tsx",
+            {
+                "mtime": 1754741984865,
+                "name": "804efb95fffb35f3daa2bf9d6f92d9a535f973badc1b34507b67bc4d2c17ee5e"
+            }
+        ],
+        [
+            "app/lib/crypto.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "9ca145e5bbd6a4abbddfd83ad74c1254f56b2aaad4185c5c0a098ab61795a604"
+            }
+        ],
+        [
+            "app/lib/demo-content-vue.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "433980e7af995686c75fd9941b5571b9c1ad86b9d4c159cd257f68ad1ff41b52"
+            }
+        ],
+        [
+            "app/lib/demo-content.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "8293d7270a7d1b79d58b1b6c680173634cfdbaaa376e52dd2dccdc42d546e2ae"
+            }
+        ],
+        [
+            "app/lib/fetch.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "020a553319a83a5d170b0cbac49e2ce067f2dfb97d5a5aaaddfb1fa6d72bfc9e"
+            }
+        ],
+        [
+            "app/lib/utils/blobToBase64.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "131a984b85354e7d4c54aa108976fa2f9759839b26a9305a0cee07660a965083"
+            }
+        ],
+        [
+            "app/lib/utils/getHtmlFromAnthropic.ts",
+            {
+                "mtime": 1755621066279,
+                "name": "0fe0602a807db93f97060e35cfe95e31c9cccf9d8bdfb26948e8eae641fb80c1"
+            }
+        ],
+        [
+            "app/lib/utils/getSelectionAsText.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "e7eab13fd55ff466dc52c036c76b7f4be1cbe9a9dbc446ea3364aacd3422f4b6"
+            }
+        ],
+        [
+            "app/lib/types/shapes.ts",
+            {
+                "mtime": 1754761238942,
+                "name": "03a2570681d04cbe2a3c0ff4f13e598a8a2eba382a51a9399457edb8949f5643"
+            }
+        ],
+        [
+            "app/lib/supabase/authServices.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "0a2bd720aed1ce6645bd9bd73e5065aea088951291dfd7e648391747d1e60eea"
+            }
+        ],
+        [
+            "app/lib/supabase/imageService.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "379c3cd645524c39a3a43e2d6c72ea38974b967c521449ea07634df979819f9a"
+            }
+        ],
+        [
+            "app/lib/supabase/profileServices.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "65716d307629636bc9b26f50099e00b1d6884de47a72f7956d64491401574b47"
+            }
+        ],
+        [
+            "app/lib/supabase/projectService.ts",
+            {
+                "mtime": 1754762051922,
+                "name": "e18fcc74fd471e55e279880c606aee91c1977c7c4d572d1eeefbb130ba8cfe3f"
+            }
+        ],
+        [
+            "app/lib/supabase/supabaseClient.ts",
+            {
+                "mtime": 1754741984865,
+                "name": "9d792646d58affc45aa01125dfd8f8504805c8f6fe9f3420c6d173cf0b73f0ca"
+            }
+        ],
+        [
+            "app/lib/stores/animationPanel.ts",
+            {
+                "mtime": 1754761238941,
+                "name": "72d1b24d736f8f4774f95a426ea9e75989ea89df5bc64bba6488fa769422199c"
+            }
+        ],
+        [
+            "app/lib/stores/chat.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "0f1f0b212b36028930313bfcc623815446602eb39173137311f126c101090b64"
+            }
+        ],
+        [
+            "app/lib/stores/editor.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "b33c897b0cafa2af498662254c0630264500caa0638a6228ee83ca69349c8a8c"
+            }
+        ],
+        [
+            "app/lib/stores/files.ts",
+            {
+                "mtime": 1755029909114,
+                "name": "0f85e198835a045863f4914a4d42c1bca4844ae013ea6cff083213758faf0487"
+            }
+        ],
+        [
+            "app/lib/stores/onboarding.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "f35a6fe1f9fe3c2e50871595a5b40d232eb4b2a3fae09086d359521771c31886"
+            }
+        ],
+        [
+            "app/lib/stores/previews.ts",
+            {
+                "mtime": 1755579521955,
+                "name": "993989b00bd6d6f712b6788b74d4b898090898a99d0b70973a98835c3e06e50a"
+            }
+        ],
+        [
+            "app/lib/stores/selection.ts",
+            {
+                "mtime": 1754761238941,
+                "name": "6aa24b86d8ca29454b0d2932330fd133d39975bb94847cd60147e98beb0cc8c4"
+            }
+        ],
+        [
+            "app/lib/stores/settings.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "782b515ff149ffc7d2668357d384b5b8b9a4e73cb4ff26cf5c48f4e4f1b505ee"
+            }
+        ],
+        [
+            "app/lib/stores/terminal.ts",
+            {
+                "mtime": 1754761238941,
+                "name": "0ea178ead8d0ce7ac04540c91ce4f7bf9c16170b437a289f8e7cd8e00cdb8b32"
+            }
+        ],
+        [
+            "app/lib/stores/theme.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "8d03777bd6098910c987fe447722bc292ed9a173adb68ec3bf647035ddc33954"
+            }
+        ],
+        [
+            "app/lib/stores/workbench.ts",
+            {
+                "mtime": 1755579521956,
+                "name": "10958e440c3449b3fb874fefd9b8492d7f5ab4ca0664010697fc671f966603ac"
+            }
+        ],
+        [
+            "app/lib/runtime/action-runner.ts",
+            {
+                "mtime": 1755579521954,
+                "name": "8e487c032f530e8b2173d4ce90c4ba5d017b66c18d3ddbdb197d03ef16e63b29"
+            }
+        ],
+        [
+            "app/lib/runtime/message-parser.spec.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "c4313e44066cb5864dfac8eef994197533ac2b8879097496751fa2543cd5f5f6"
+            }
+        ],
+        [
+            "app/lib/runtime/message-parser.ts",
+            {
+                "mtime": 1755579521954,
+                "name": "8e5e4e99ca664eb51d01d73359612c6f325de5f978caad9d0806b87da4f4b15b"
+            }
+        ],
+        [
+            "app/lib/runtime/__snapshots__/message-parser.spec.ts.snap",
+            {
+                "mtime": 1755262208142,
+                "name": "47748064b8869eba45e45e05975928bfaf9b4353646bf4bd1170577c72cc7d90"
+            }
+        ],
+        [
+            "app/lib/persistence/ChatDescription.client.tsx",
+            {
+                "mtime": 1754741984864,
+                "name": "bb77f9b695481704c8f8496473501a6276ba869904e908f9be0ef3d896759eee"
+            }
+        ],
+        [
+            "app/lib/persistence/db.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "2a59aae46cc2e3e41767c55d492cdf8b9f1c3128c70cf929ed6f25b669b01e73"
+            }
+        ],
+        [
+            "app/lib/persistence/index.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "ade4d08a68484e209b02b1e27dbca177eb067084666a1c4e63fd8ef1eae5face"
+            }
+        ],
+        [
+            "app/lib/persistence/useChatHistory.ts",
+            {
+                "mtime": 1754762051922,
+                "name": "088b9057ba9c26f74c23c3014cef966b8af0d017b719598bcdd20b9602338ef8"
+            }
+        ],
+        [
+            "app/lib/hooks/index.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "48d09290364af918fb88a41cfc86aeab3c2a43eaa6c27fd89c9138327279ce6b"
+            }
+        ],
+        [
+            "app/lib/hooks/useChatPanelResize.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "de7c9cb895ac398e70d81dd93db50e4bcb0188e4d46d10e3f6b18bd031f08a6d"
+            }
+        ],
+        [
+            "app/lib/hooks/useFigmaIntegration.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "7af6f05dc378b068c907125455477caee58b16a36c9d7271898eac239883a3d0"
+            }
+        ],
+        [
+            "app/lib/hooks/useFileUpload.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "755b52c74883dfdbab2a3c1098c17de7a1acfaf9400ce3be83a5c8141b035df4"
+            }
+        ],
+        [
+            "app/lib/hooks/useMessageParser.ts",
+            {
+                "mtime": 1755579521954,
+                "name": "76431532c607ef0bba44d29943728c4d147e43345c93e44f44a7fd192848209b"
+            }
+        ],
+        [
+            "app/lib/hooks/useNodeSelection.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "e91274f7ce8f0d391a4a797c004aea35d7d942e150d54036bc2d82f95164d8af"
+            }
+        ],
+        [
+            "app/lib/hooks/usePromptEnhancer.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "160062064ccc9449251440898cdd6b7250b10d7c168ffe85598b7c69b82bd4ba"
+            }
+        ],
+        [
+            "app/lib/hooks/useShortcuts.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "4c33ca5f6d49391aac7d72ff50c9f36529827ea7c796451a9b5b65a2ac42a12b"
+            }
+        ],
+        [
+            "app/lib/hooks/useSnapScroll.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "5ca04146303340fcea2cf0725887088665dc844d2174a349001b3dfa66100350"
+            }
+        ],
+        [
+            "app/lib/hooks/useTldrawScreenshot.ts",
+            {
+                "mtime": 1754741984864,
+                "name": "508bbb5161c995314bc688985483651dad740c2958d3e3ebcecdd623f8cb535c"
+            }
+        ],
+        [
+            "app/lib/hooks/useVariants.ts",
+            {
+                "mtime": 1755276580512,
+                "name": "5d9fd99a26d30ef6a4014aaa9857abb1b3afd0648da7107a7a1d66f3c1580b22"
+            }
+        ],
+        [
+            "app/lib/github/types.ts",
+            {
+                "mtime": 1754761238941,
+                "name": "c3c16e559f96112a8e6c3bdd6c116fbd6bbfa4bbab23504b1a19b1df1e5cbeed"
+            }
+        ],
+        [
+            "app/lib/events/eventBus.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "14b7ecaecdfa9f02f2fc52c966b418d0104e220c96f8b556bc7281e7622689bc"
+            }
+        ],
+        [
+            "app/lib/config/features.ts",
+            {
+                "mtime": 1754804687350,
+                "name": "a7c18ddbab38121c3dd4874720dde3524ada85a3900c65389327ffa837a382c0"
+            }
+        ],
+        [
+            "app/lib/.server/llm/api-key.ts",
+            {
+                "mtime": 1755621066279,
+                "name": "7505399a2e0506dfd0f697f923e7af06f7fcdccc8b82ad3c937e0ededd7904c4"
+            }
+        ],
+        [
+            "app/lib/.server/llm/constants.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "448cca4696ab770e5f3b28b8dc873497f07da309774f2864370a301ddce1008e"
+            }
+        ],
+        [
+            "app/lib/.server/llm/model.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "330131180427daff21144b0d459e24719d6c8db4e2ec2b853335c428425780fd"
+            }
+        ],
+        [
+            "app/lib/.server/llm/prompt-types.ts",
+            {
+                "mtime": 1754761238938,
+                "name": "49789eb8883ac27dedc863f5cac84e0c2a52a4b0cf4e515bc9ef972f1315c9f9"
+            }
+        ],
+        [
+            "app/lib/.server/llm/prompts.ts",
+            {
+                "mtime": 1754762051921,
+                "name": "37e416eb381238692c219f4a1c17bf731fe139c4dde7c0fbd045cbb75950524c"
+            }
+        ],
+        [
+            "app/lib/.server/llm/stream-multimodal.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "1d0490842f38a194fd7b016a050ec9ef0e3baaf0178aaeaab0a649f23cdc85d3"
+            }
+        ],
+        [
+            "app/lib/.server/llm/stream-text.ts",
+            {
+                "mtime": 1754761238938,
+                "name": "7fd281c28eb23774574e48e24f7400046123046a77ed779d920d425212c18fe0"
+            }
+        ],
+        [
+            "app/lib/.server/llm/switchable-stream.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "3bcf59b61cb98fbb65ed11e639056ce5861644065c9afc8a95d56150ae186b36"
+            }
+        ],
+        [
+            "app/components/LoginForm.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "cc32d256d4e2e1d5346d687f80a05c12c08ae5d8b91da45aa65faa282a306875"
+            }
+        ],
+        [
+            "app/components/ProjectList.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "caf30bd34059dd79605a21098c46874f39058b7f1cb71c8c42dc319ebe983448"
+            }
+        ],
+        [
+            "app/components/workbench/AnimationPanel.tsx",
+            {
+                "mtime": 1754804706200,
+                "name": "c81f17f7ad09c3508bbef9c903419483d45021d1f489a62a1a04477f77160956"
+            }
+        ],
+        [
+            "app/components/workbench/EditorPanel.tsx",
+            {
+                "mtime": 1754761238937,
+                "name": "47b4be6a344b50f45a6bdf50b20dd49bc0154a5d1f9c4d0ad099d898bf5dfe08"
+            }
+        ],
+        [
+            "app/components/workbench/FileBreadcrumb.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "70732b1e6054348c05f269d4eab77a00bcadd76454f394288b229aa67a026e3d"
+            }
+        ],
+        [
+            "app/components/workbench/FileTree.tsx",
+            {
+                "mtime": 1754761238938,
+                "name": "31a893d4e8115d23e2ab6b38e64f4dc5edee374886bbf4edc04031a37e06aed1"
+            }
+        ],
+        [
+            "app/components/workbench/Workbench.client.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "45f34c2b2eb309edbd84f4562b097ff27c328ed05b4c72acfb2fb1732f60e8fd"
+            }
+        ],
+        [
+            "app/components/workbench/terminal/Terminal.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "689a172083ab8fa4a67f280a27899c6254e1d3ba1e954a48b01362918dfa1968"
+            }
+        ],
+        [
+            "app/components/workbench/terminal/theme.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "60de66508aa1d70d65e3faad9aac5843768135d7c48663d65ff29128e54882e8"
+            }
+        ],
+        [
+            "app/components/ui/Dialog.tsx",
+            {
+                "mtime": 1754761238937,
+                "name": "728fc315d79d212108544b938e2fee608acf7c0ab976a208fc022670d487c8af"
+            }
+        ],
+        [
+            "app/components/ui/DiffViewer.tsx",
+            {
+                "mtime": 1754761238937,
+                "name": "600bb8ac28c208f73beecfe3fd3b14925c1ea74082571e32a9ea27c7706fc0ac"
+            }
+        ],
+        [
+            "app/components/ui/IconButton.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "8a2aedb9ce907fa40d8021f6bd1e5bc5e74e8ff7bb0456dd94ea00063337723c"
+            }
+        ],
+        [
+            "app/components/ui/LoadingDots.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "f9d376cc4ca60b45f84ef65108c85d106e44f4498834ec38d137b759760065e9"
+            }
+        ],
+        [
+            "app/components/ui/LoadingSpinner.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "dab1df310cdffa57dca6091cdefa48f4de826d22786308344f9f2556adfaa5b2"
+            }
+        ],
+        [
+            "app/components/ui/PanelHeader.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "7c329c402adee715b6a71853d361f7a55b5ab9b974598256e0e9999239be18f4"
+            }
+        ],
+        [
+            "app/components/ui/PanelHeaderButton.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "c760b08543a095196ec303fbe37dbaa9b375028077fed6841d52738832d860cd"
+            }
+        ],
+        [
+            "app/components/ui/PushToGithubModal.tsx",
+            {
+                "mtime": 1755621066278,
+                "name": "537a6af4ea1b64cf435d3b5ff923290466d6001c2695d521d44a14a3c98c1d1b"
+            }
+        ],
+        [
+            "app/components/ui/Slider.unused.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "08b93922745a9caa91d72cb947c256e10f715bbfe01860ba5141f6ee9ba8fcb2"
+            }
+        ],
+        [
+            "app/components/ui/ThemeSwitch.unused.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "eb3c8e3a8b6bf2cf5ffec0bc439b3370b435e9e5245f3cf982a97332578f93ad"
+            }
+        ],
+        [
+            "app/components/sidebar/HistoryItem.unused.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "c78e4787a3b08bee80ca557eece65fe1da9251a8e325386611d26a6ed3077fa3"
+            }
+        ],
+        [
+            "app/components/sidebar/Menu.client.unused.tsx",
+            {
+                "mtime": 1754741984863,
+                "name": "3ed7047a17972c21151f4f1ebec4f36dfc49878d86ab5aec60fdc81f134e8966"
+            }
+        ],
+        [
+            "app/components/sidebar/date-binning.ts",
+            {
+                "mtime": 1754741984863,
+                "name": "ac96a979ed25419788d827f6e63879b97ea585413879760b84b7b91280f3898d"
+            }
+        ],
+        [
+            "app/components/onboarding/OnboardingChecklist.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "44b263be9063ec64d7c4288b0a34c1e333b0116d77e353815e52fe68a632a6ed"
+            }
+        ],
+        [
+            "app/components/onboarding/OnboardingContainer.client.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "583e9c4469d398508ac51ff0deb8242a3fe9ee4ab668eed82ce67f252838e792"
+            }
+        ],
+        [
+            "app/components/onboarding/TaskTooltip.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "ca3705063f2417021f5f16a1a5437fb17362ace6099d3d6420a3430e44beae1f"
+            }
+        ],
+        [
+            "app/components/header/Header.tsx",
+            {
+                "mtime": 1754762051920,
+                "name": "884b281a42fef95bf5a1cd9b5515002c30fc5d82133b90b0ee5388397efd94f0"
+            }
+        ],
+        [
+            "app/components/header/HeaderActionButtons.client.unused.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "d9187875c00307028a903885fc2a04392c9f43720f6c1f80b450c6148d43f942"
+            }
+        ],
+        [
+            "app/components/editor/codemirror/BinaryContent.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "686a6aac42739002ff424015f45317537225e6697db1d8a3b6b362d8344358f9"
+            }
+        ],
+        [
+            "app/components/editor/codemirror/CodeMirrorEditor.tsx",
+            {
+                "mtime": 1754741984862,
+                "name": "0c304f1d5794ac74d3b81f5e7bb1d80eaedc6fdda144cc35d98550360264c37e"
+            }
+        ],
+        [
+            "app/components/editor/codemirror/cm-theme.ts",
+            {
+                "mtime": 1754741984862,
+                "name": "799b9073724c70d0c07287e9f45982c435411190909db1f7660ef6e43cf5b296"
+            }
+        ],
+        [
+            "app/components/editor/codemirror/indent.ts",
+            {
+                "mtime": 1754741984862,
+                "name": "c2d23787ab73e2bcbffae75da9a105a24431a2334f84050c31ea2c23dd9c87b7"
+            }
+        ],
+        [
+            "app/components/editor/codemirror/languages.ts",
+            {
+                "mtime": 1754741984862,
+                "name": "dde3c5a62c8360f480b703a99397dd53a73bbd8d60a5ef7e7c89f0c38f8ecc61"
+            }
+        ],
+        [
+            "app/components/chat/Artifact.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "ea8069b1221ea17ff61fbd04344441353d71086a6eb9f867be4a341760ce5e11"
+            }
+        ],
+        [
+            "app/components/chat/AssistantMessage.tsx",
+            {
+                "mtime": 1754761238936,
+                "name": "bdeabb1cc18a08023abde25c8446f0a254361edae0446e929715103379f5f47c"
+            }
+        ],
+        [
+            "app/components/chat/BaseChat.module.scss",
+            {
+                "mtime": 1754741984861,
+                "name": "e52cb936e90e5a9f15fcdd326d31410f9f5b5d40664ee63eb2226d65a2560820"
+            }
+        ],
+        [
+            "app/components/chat/BaseChat.tsx",
+            {
+                "mtime": 1755579521951,
+                "name": "70492e4bb9484ebfdca9534635615bdcfd69b2cf83b8de0ef4855d32cd2f7275"
+            }
+        ],
+        [
+            "app/components/chat/Chat.client.tsx",
+            {
+                "mtime": 1755579521952,
+                "name": "c4ca6c42015e02ad4ffa10b3a77e1e45a14eae9f8fef8ca3473163084723144c"
+            }
+        ],
+        [
+            "app/components/chat/ChatActions.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "ee2583c9eb22db5803d97bb8de4e483f087dc11701f9ad755759199177fd423f"
+            }
+        ],
+        [
+            "app/components/chat/ChatAlert.tsx",
+            {
+                "mtime": 1754761238936,
+                "name": "e4fa7e647070a1d0a3bb1038642c0639ec4daf5b470f4140e987740310f1521b"
+            }
+        ],
+        [
+            "app/components/chat/ChatInput.tsx",
+            {
+                "mtime": 1755621066278,
+                "name": "cf9eb011a27bc7b21ca2e822ec77556bf0623a22d2f86b82ae3813d3a8374579"
+            }
+        ],
+        [
+            "app/components/chat/CodeBlock.module.scss",
+            {
+                "mtime": 1754741984861,
+                "name": "795e58537a24fb8e5501e68bf4459e6e9f2b0ae9238f7568f80185a15977a2f5"
+            }
+        ],
+        [
+            "app/components/chat/CodeBlock.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "f35d9e4f8f2352ba12ff5c38c2c16ff1777bdf7e28f6a8043f22f9da5e0e4c3b"
+            }
+        ],
+        [
+            "app/components/chat/CompactColorGame.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "49446c130651b1bcc0d4f79ac373b0511eae0ef3bb6d1c41cb70c393e84a214e"
+            }
+        ],
+        [
+            "app/components/chat/FigmaDialog.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "9d60d36ba875c73c38850dc91f60f03ff05c2287f3cc355be4c4d14cc58d81c1"
+            }
+        ],
+        [
+            "app/components/chat/GithubChip.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "13a4857f818a3ea4d624c2c1a9873e84dcbecd7555c06a303a30a2a583f876ff"
+            }
+        ],
+        [
+            "app/components/chat/GithubMentionMenu.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "a24205d9d4d89a44741508dfc78c9e831a573e0c92a42e91d094c7a6b5eb87e5"
+            }
+        ],
+        [
+            "app/components/chat/ImagePreview.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "a21b1aca30115261ffb66fcb7b0f19db7247a931862c5fefced953e79ddcbe8a"
+            }
+        ],
+        [
+            "app/components/chat/Markdown.module.scss",
+            {
+                "mtime": 1754741984861,
+                "name": "dc7d4c368f0947274baa2ad830090db6facb85ef7b7b445b53791f8e24cd76da"
+            }
+        ],
+        [
+            "app/components/chat/Markdown.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "dc316006614143354dae1b7cc70bad4fd2b11e039db0b5b4b84a942f243de6a2"
+            }
+        ],
+        [
+            "app/components/chat/MentionMenu.tsx",
+            {
+                "mtime": 1754761238936,
+                "name": "c56730f79d5ac665c114084852b71985629d0623f9adae92005a5b3f8a33dc45"
+            }
+        ],
+        [
+            "app/components/chat/Messages.client.tsx",
+            {
+                "mtime": 1754761238936,
+                "name": "626719be1315b814b087a674246d5e12b03cb162a8e08e8531950584086322e1"
+            }
+        ],
+        [
+            "app/components/chat/PromptOptionsMenu.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "031c3c1172f20ae78d09aea5fb6499f8ae2fac4ac06202e3d16dd8077efac10e"
+            }
+        ],
+        [
+            "app/components/chat/SelectedNodesDisplay.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "105438f3fd87da666ddfd3772e29beea800744ca76b88bbf2330862a95003e11"
+            }
+        ],
+        [
+            "app/components/chat/SendButton.client.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "767d3a0b43a6d8207efd002b8b45d523c2e6096cfe82512e8e2f98eeb6ebb04b"
+            }
+        ],
+        [
+            "app/components/chat/TldrawPreview.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "69f05ab148e103f4dd2da5adbefa5ddbed516e34afee8687cc47a599777da204"
+            }
+        ],
+        [
+            "app/components/chat/UserMessage.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "6c7c546bb1a143fc92c4214c82b0797bc77f0b52e1b056408b4350f3d552700f"
+            }
+        ],
+        [
+            "app/components/canvas/Canvas.module.scss",
+            {
+                "mtime": 1754741984861,
+                "name": "ce70a84c3f0980ff802a8cfbe61a12da0634eef991a113696882f67807585b25"
+            }
+        ],
+        [
+            "app/components/canvas/TldrawCanvas.tsx",
+            {
+                "mtime": 1755621066278,
+                "name": "3a9da10e4e188f2cd5abf98a5bd22dc124df8173e1d5e9869a5d32dc78c5fdea"
+            }
+        ],
+        [
+            "app/components/canvas/utils/dataConverter.ts",
+            {
+                "mtime": 1754761238935,
+                "name": "8c1203164840cc8862ff811295caa4ad761bee85793c1363ac45c44449461df7"
+            }
+        ],
+        [
+            "app/components/canvas/utils/index.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "62da1385adefec1a372d3a71e4f3f9e0f458f89f34ce01df94188b19aba5363f"
+            }
+        ],
+        [
+            "app/components/canvas/utils/persistence.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "704fb7479cbeca13cb04b17b5094ad7c0319fd1e36623f54de9934217e0a1314"
+            }
+        ],
+        [
+            "app/components/canvas/ui/Preview.tsx",
+            {
+                "mtime": 1755579521950,
+                "name": "ac8f5132c852a8fc5ea96517b74299d234a92e6398b4c385e8e055c9d0fcf618"
+            }
+        ],
+        [
+            "app/components/canvas/ui/customizations.tsx",
+            {
+                "mtime": 1755009417446,
+                "name": "1e579ce4e6dde008cfbba9f520bdef868a0c917e2c70f58173d1bb527b0c263d"
+            }
+        ],
+        [
+            "app/components/canvas/ui/index.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "e897c781c9e67958c4b29a0fa3bbd70a6012839ff26b903b3fce475c4d4364ec"
+            }
+        ],
+        [
+            "app/components/canvas/tools/AnimateTool.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "9724b2069c5cb1a55892da92a91c09f810af3d6e1a334b59d73be9fee8d39cce"
+            }
+        ],
+        [
+            "app/components/canvas/tools/CustRectTool.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "086147e9e98fb83cfbae269b5e858b6827a0379501d9c5100705159e1eb77373"
+            }
+        ],
+        [
+            "app/components/canvas/tools/SpotEditTool.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "5f4a8c8eb095a55790fa452d31730539012c81d014c25c510ba2386a23449a24"
+            }
+        ],
+        [
+            "app/components/canvas/tools/index.ts",
+            {
+                "mtime": 1754741984861,
+                "name": "c2c6e9ffda89ccd4a6bf14ad3d5f5da412c4ce96661a05dd168f36ef7199f042"
+            }
+        ],
+        [
+            "app/components/canvas/shapes/CustRectShape.tsx",
+            {
+                "mtime": 1754741984861,
+                "name": "9bcd4e5d4f71fd188797ccbb784ee329d89438add89fde7ebd844cf8294e7b3f"
+            }
+        ],
+        [
+            "app/components/canvas/shapes/PreviewShape.tsx",
+            {
+                "mtime": 1754761238935,
+                "name": "b761526e09ddfa9ebbac87f2a7e4338a026ddf7732fe1777e4a4cbc5b59bbdcd"
+            }
+        ],
+        [
+            "app/components/canvas/shapes/PromptShape.tsx",
+            {
+                "mtime": 1754761238935,
+                "name": "1405d928572b187858ff35db37326da15c61ca0fcfdc1f87ed3e74fe4458ca9b"
+            }
+        ],
+        [
+            "app/components/canvas/shapes/index.ts",
+            {
+                "mtime": 1754761238935,
+                "name": "7f982018daf3b9378926b0f8d9af7f4522be83ef8b2cc957d3b518f5b9d99f1e"
+            }
+        ],
+        [
+            "app/api/injection-script.ts",
+            {
+                "mtime": 1755621066278,
+                "name": "e0326d538921d32d264d7c126f05f66a85aced9300a1538f8a9e6a1d0915f431"
+            }
+        ],
+        [
+            ".husky/pre-commit",
+            {
+                "mtime": 1754741984860,
+                "name": "a46dca881cd74335c84fe2d3249eb74bd89f5e92991f43d2c87cc6c30169cb86"
+            }
+        ],
+        [
+            ".github/workflows/ci.yaml",
+            {
+                "mtime": 1754741984860,
+                "name": "117e2985be3eed489a19c35a6fa198b7970a3365ca2cb6da5ee177c0764e6564"
+            }
+        ],
+        [
+            ".github/workflows/semantic-pr.yaml",
+            {
+                "mtime": 1754741984860,
+                "name": "fc05f7dfb297e36d6acfe22e6c1316be7ea99afe28bc933201b58296d2779b4d"
+            }
+        ],
+        [
+            ".github/actions/setup-and-build/action.yaml",
+            {
+                "mtime": 1754741984860,
+                "name": "00ed47fbdc3747c83191e6b092794c56d27fc0f725a781c08cab4009066bfff7"
+            }
+        ],
+        [
+            ".github/ISSUE_TEMPLATE/bug_report.yml",
+            {
+                "mtime": 1754741984860,
+                "name": "67ed978d1585a10ceb1badd586b6fc32ddb2d948f265793bdb1f792ad7035eef"
+            }
+        ],
+        [
+            ".github/ISSUE_TEMPLATE/config.yml",
+            {
+                "mtime": 1754741984860,
+                "name": "96b14675a246bf5e43e3ab4b004076878507b0262b56f238bf5d43b399b16a8a"
+            }
+        ],
+        [
+            ".github/ISSUE_TEMPLATE/feature_request.md",
+            {
+                "mtime": 1754741984860,
+                "name": "a799c9808e6b2b65444d763a764da41740e7f4d1b492cd6abd746f9a0f1d6f87"
+            }
+        ],
+        [
+            "app/components/canvas/OverlayPrompt.tsx",
+            {
+                "mtime": 1754761238934,
+                "name": "833fbf6ece90781918892c83d5665326e7c0cea748a4a8c70b1b79ad5b401871"
+            }
+        ],
+        [
+            "app/components/canvas/ui/PreviewToolbar.tsx",
+            {
+                "mtime": 1754761238935,
+                "name": "bb7413b74bc6b37866d19dd5b75228ad80a1e4f3a5a8dc746c982584ff89de7f"
+            }
+        ],
+        [
+            "app/components/chat/SpotEditOptionsMenu.tsx",
+            {
+                "mtime": 1754761238936,
+                "name": "6fb46158dd936af2500cf2bf4f1b1b9ec0d4fa73be4a7cd0de813f551b7cb620"
+            }
+        ],
+        [
+            "app/components/chat/ToolCallDisplay.tsx",
+            {
+                "mtime": 1755621066278,
+                "name": "41f8c451db2dc818850989ef4aed252b2721209bdfc297455fbc0ca134614ef4"
+            }
+        ],
+        [
+            "app/lib/.server/llm/tools.ts",
+            {
+                "mtime": 1754761238938,
+                "name": "2a9ecf808d729bb827ea031972c2bbcf82704c262319f3b7e13118f8d509e9de"
+            }
+        ],
+        [
+            "app/lib/demo-content-react.ts",
+            {
+                "mtime": 1754761238940,
+                "name": "cf2e764de8dcfa35b4d49666be1c95c9cd6794f941ce6bf58f8752317278fb02"
+            }
+        ],
+        [
+            "app/lib/demo-content-storybook.ts",
+            {
+                "mtime": 1754761238940,
+                "name": "6d55b1bda85e598ad99abdc8b8743e9cd8d0e910b72afc303559298bf2828eff"
+            }
+        ],
+        [
+            "app/lib/github/client.ts",
+            {
+                "mtime": 1754761238941,
+                "name": "40209770761c63ec93fac7cbed5b5a7f94ebbaf8ed90cc28f45e99fb81873a80"
+            }
+        ],
+        [
+            "app/lib/github/diff.ts",
+            {
+                "mtime": 1754762051922,
+                "name": "3e9721a5983c30476c8d780049284fb83ee6600d00f67ab2a000fb59f52f8c69"
+            }
+        ],
+        [
+            "app/lib/stores/previewRegistry.ts",
+            {
+                "mtime": 1755579521955,
+                "name": "c5b1caccec4a7697d4220c8294b063557c70c0eaf8b9b1506f0b36418941eb16"
+            }
+        ],
+        [
+            "app/routes/api.submit-pr.ts",
+            {
+                "mtime": 1755621066280,
+                "name": "86761c7a25b52fe548d9a4a2ad515bfc3a7d4633e9aad57235254cd0fbea0653"
+            }
+        ],
+        [
+            "app/lib/component-detection/README.md",
+            {
+                "mtime": 1754761238938,
+                "name": "f1e345eb8064c7194c7856976a3917be95e91c02cafad8dd6529edaca859ced3"
+            }
+        ],
+        [
+            "app/lib/component-detection/component-analyzer.unused.ts",
+            {
+                "mtime": 1754761238940,
+                "name": "3c922a9c697f7d7a2eefc3efa5a94a0708909ce37b00970fc6abfd720e4e1580"
+            }
+        ],
+        [
+            "app/lib/component-detection/index.unused.ts",
+            {
+                "mtime": 1754761238940,
+                "name": "8f56cb40a143b2b52dbe2923ec4d2b5d6e28115f0b35a1e0c9a96891e8d33ba5"
+            }
+        ],
+        [
+            "app/lib/component-detection/react-devtools-inspector.unused.ts",
+            {
+                "mtime": 1754761238940,
+                "name": "146d347b320ae21524059a938e43033fafd301d90c465fdc6140bdea8fa1195a"
+            }
+        ],
+        [
+            "app/lib/e2b/e2b-runner.ts",
+            {
+                "mtime": 1755276580512,
+                "name": "8228cd3fbfd96477e013b37164d301cdd744eb49694ee563b603190d045c5d57"
+            }
+        ],
+        [
+            "app/lib/e2b/html-injection.ts",
+            {
+                "mtime": 1755009417446,
+                "name": "4f6a806c7e8a2474c8d937d17a418eb77c260db57c1297799fa5556354eb5472"
+            }
+        ],
+        [
+            "app/lib/e2b/index.ts",
+            {
+                "mtime": 1755163776458,
+                "name": "d131710bfc043de162f0997fda4720d3c4520fc9744d5a9a6f10997bfef16c6e"
+            }
+        ],
+        [
+            "app/lib/e2b/sessions.ts",
+            {
+                "mtime": 1754762051921,
+                "name": "b95302f820b7173c18ed7b6e198c7a080b9a105232162cb446e846ee1a8c4dd5"
+            }
+        ],
+        [
+            "docs/PR_SUBMISSION.md",
+            {
+                "mtime": 1754761238943,
+                "name": "9336fea9a67ac6aa7f41b70e7e7f118adf85a2524918182d975af047981fcfe3"
+            }
+        ],
+        [
+            "e2b-templates/react/build-and-push.sh",
+            {
+                "mtime": 1754761238947,
+                "name": "3c1655ea30c41c12d86c8793086630f06a197a6504db01e1063cb3aaafe955b6"
+            }
+        ],
+        [
+            "e2b-templates/react/e2b.Dockerfile",
+            {
+                "mtime": 1754761238947,
+                "name": "9f250111fbe71e9aa79459187c81a06b01b86c1a3bfe74ab5e678dc587cf1465"
+            }
+        ],
+        [
+            "e2b-templates/react/e2b.toml",
+            {
+                "mtime": 1754761238947,
+                "name": "e91ca31b419942396de877a9a53678356cf9e8c6845c50c80f4b2e4b34d37b65"
+            }
+        ],
+        [
+            "e2b-templates/react/start-server.sh",
+            {
+                "mtime": 1754761238947,
+                "name": "462bccda048edf1f2512de314038c95c71c188384b5bb50d7ff9b972c49fa93a"
+            }
+        ],
+        [
+            "e2b-templates/react/.storybook/preview.ts",
+            {
+                "mtime": 1755266929754,
+                "name": "4b841c93f3c0771af60f5e28f4fd838a66f1636c6ef08767194098921a7c4948"
+            }
+        ],
+        [
+            "e2b-templates/nextjs-dev/build-and-push.sh",
+            {
+                "mtime": 1754761238945,
+                "name": "30d3eaee308b100048f666f19addebc59a7d1f1a9771397af902bc34a6828a86"
+            }
+        ],
+        [
+            "e2b-templates/nextjs-dev/e2b.Dockerfile",
+            {
+                "mtime": 1754761238945,
+                "name": "010f0b9b7143949bf5ab71a6c20a05390839348128782285722b3f2e51d733cc"
+            }
+        ],
+        [
+            "e2b-templates/nextjs-dev/e2b.toml",
+            {
+                "mtime": 1755267383501,
+                "name": "ce343e6b16a101b4984167d5286d4c08594728d692092facd481cd4059e65d52"
+            }
+        ],
+        [
+            "e2b-templates/nextjs-dev/start-server.sh",
+            {
+                "mtime": 1754761238945,
+                "name": "75e1c7b35a4d6f87eee9425ee84a224a042e9dd48978a4449e746e91f26ab281"
+            }
+        ],
+        [
+            "e2b-templates/nextjs-dev/.storybook/preview.ts",
+            {
+                "mtime": 1755621066281,
+                "name": "eea8f60e8226cbc3557a4a44f5330ca3bf586a1110d489bc3ce68c19e00af5b7"
+            }
+        ],
+        [
+            "e2b-templates/nextjs/build-and-push.sh",
+            {
+                "mtime": 1754761238946,
+                "name": "d8cb22c34335c29043b7031c0a3d292428fa8452afaed8c56de2b6384001464e"
+            }
+        ],
+        [
+            "e2b-templates/nextjs/e2b.Dockerfile",
+            {
+                "mtime": 1754761238946,
+                "name": "173c071b57d20e67878639378ffcb5a25e4b06665efb4cd67d7a8fafb4c0a5ba"
+            }
+        ],
+        [
+            "e2b-templates/nextjs/e2b.toml",
+            {
+                "mtime": 1754761238946,
+                "name": "af1386d11389ea25f08f0e027163aeda2ac5a9b0b3b5101c46819625cca04850"
+            }
+        ],
+        [
+            "e2b-templates/nextjs/start-server.sh",
+            {
+                "mtime": 1754761238946,
+                "name": "759547dd39675d55375296246141cc65c12909f0738c1eff02a159c8113fb796"
+            }
+        ],
+        [
+            "e2b-templates/nextjs/.storybook/preview.ts",
+            {
+                "mtime": 1755266925529,
+                "name": "f079587088c1e600f036c149e9681c41c0efc00b1e935fa574db87adeaa1de76"
+            }
+        ],
+        [
+            "app/lib/e2b/README.md",
+            {
+                "mtime": 1755621066279,
+                "name": "774a2383c8f2f1747870a08e007eaa49b1de9c0c842e3a100064437fa57e5157"
+            }
+        ],
+        [
+            "app/lib/utils/canvasPrompts.ts",
+            {
+                "mtime": 1755621066279,
+                "name": "0a4e63db27c9bd67f94fcc0ca591732de7c0e292308dde5d343fe7c15f98c582"
+            }
+        ],
+        [
+            "e2b-templates/README.md",
+            {
+                "mtime": 1755621066280,
+                "name": "d80ec0fba85d79cbfa8366dff6cfd70f8e6b538214aa43c5c1e790a6bc0a2a28"
+            }
+        ]
+    ],
+    "namingVersion": 2023102300
+}

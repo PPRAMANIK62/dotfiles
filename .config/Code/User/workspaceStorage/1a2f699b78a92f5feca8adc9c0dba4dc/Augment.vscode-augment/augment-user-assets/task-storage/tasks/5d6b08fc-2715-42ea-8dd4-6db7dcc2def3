@@ -1,0 +1,12 @@
+{
+  "uuid": "5d6b08fc-2715-42ea-8dd4-6db7dcc2def3",
+  "name": "bring back animation controls",
+  "description": "Restore animation controls functionality by studying main branch implementation and adapting to current requirements",
+  "state": "COMPLETE",
+  "subTasks": [
+    "f3f0f2db-6382-4ffb-8679-9335a1cda3f2",
+    "b6ea2c91-759b-4007-89a5-296045e14cc5"
+  ],
+  "lastUpdated": 1754887509220,
+  "lastUpdatedBy": "AGENT"
+}

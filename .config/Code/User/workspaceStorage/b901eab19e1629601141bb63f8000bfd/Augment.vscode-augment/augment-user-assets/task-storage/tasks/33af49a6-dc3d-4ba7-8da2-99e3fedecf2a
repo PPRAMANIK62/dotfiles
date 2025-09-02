@@ -1,0 +1,9 @@
+{
+  "uuid": "33af49a6-dc3d-4ba7-8da2-99e3fedecf2a",
+  "name": "Complete Graph pattern",
+  "description": "Implement graph algorithms including DFS, BFS, shortest path, and cycle detection with solutions, study guide, and practice templates",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755842637540,
+  "lastUpdatedBy": "AGENT"
+}

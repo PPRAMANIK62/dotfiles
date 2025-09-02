@@ -1,0 +1,9 @@
+{
+  "uuid": "c8f41acd-4220-4b0f-a03e-a132f7439d4f",
+  "name": "Create Vanilla/Legacy E2B Template",
+  "description": "Design and create a new E2B template specifically for legacy JavaScript projects with variants",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755109412983,
+  "lastUpdatedBy": "AGENT"
+}

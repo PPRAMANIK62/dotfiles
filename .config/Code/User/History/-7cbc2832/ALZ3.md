@@ -1,0 +1,68 @@
+- [ ] **Design patterns**
+- [ ] **Creational patterns**
+  - [ ] Singleton
+  - [ ] Factory Method
+  - [ ] Abstract Factory
+  - [ ] Builder
+  - [ ] Prototype
+- [ ] **Structural patterns**
+  - [ ] Adapter
+  - [ ] Bridge
+  - [ ] Composite
+  - [ ] Decorator
+  - [ ] Facade
+  - [ ] Flyweight
+  - [ ] Proxy
+- [ ] **Behavioral patterns**
+  - [ ] Chain of Responsibility
+  - [ ] Command
+  - [ ] Iterator
+  - [ ] Mediator
+  - [ ] Memento
+  - [ ] Observer
+  - [ ] State
+  - [ ] Strategy
+  - [ ] Template Method
+  - [ ] Visitor
+- [ ] **Object-oriented design principles**
+  - [ ] DRY (Don't Repeat Yourself)
+  - [ ] KISS (Keep It Simple, Stupid)
+  - [ ] YAGNI (You Aren't Gonna Need It)
+  - [ ] Law of Demeter (Principle of Least Knowledge)
+  - [ ] Open/Closed Principle
+  - [ ] SOLID principles
+    - [ ] Single Responsibility Principle (SRP)
+    - [ ] Open/Closed Principle (OCP)
+    - [ ] Liskov Substitution Principle (LSP)
+    - [ ] Interface Segregation Principle (ISP)
+    - [ ] Dependency Inversion Principle (DIP)
+- [ ] **Scalability**
+  - [ ] Replication vs. Partitioning
+  - [ ] Consistent Hashing
+  - [ ] Auto-scaling
+- [ ] **Distributed systems**
+  - [ ] ACID vs. BASE
+  - [ ] Eventual consistency
+  - [ ] Leader election algorithms (Paxos, Raft)
+  - [ ] Distributed tracing
+  - [ ] Fault tolerance and resilience
+- [ ] **Microservices architecture**
+  - [ ] Choreography vs. Orchestration
+  - [ ] API gateway
+  - [ ] Circuit Breaker pattern
+  - [ ] Saga pattern
+  - [ ] Caching strategies
+    - [ ] Cache aside
+    - [ ] Write-through caching
+    - [ ] Write-behind caching
+    - [ ] Cache stampede prevention
+  - [ ] Load balancing
+    - [ ] DNS load balancing
+    - [ ] Content Delivery Networks (CDNs)
+    - [ ] Anycast routing
+    - [ ] Adaptive load balancing algorithms
+- [ ] **Database design and optimization**
+  - [ ] Partitioning
+  - [ ] Materialized views
+  - [ ] NoSQL databases (document, key-value, column-family, graph)
+  - [ ] Database normalization forms (1NF, 2NF, 3NF, BCNF)

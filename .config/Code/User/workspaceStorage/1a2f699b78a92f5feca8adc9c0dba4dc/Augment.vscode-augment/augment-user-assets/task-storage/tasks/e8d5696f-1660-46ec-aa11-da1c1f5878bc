@@ -1,0 +1,9 @@
+{
+  "uuid": "e8d5696f-1660-46ec-aa11-da1c1f5878bc",
+  "name": "Update PreviewsStore",
+  "description": "Make PreviewsStore generic by removing variant-specific logic and letting project managers handle their own preview setup",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755166224561,
+  "lastUpdatedBy": "AGENT"
+}

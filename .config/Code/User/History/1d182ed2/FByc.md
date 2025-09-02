@@ -1,0 +1,20 @@
+- [ ] **Processes**
+- [ ] **Threads**
+- [ ] **Thread synchronization mechanisms**:
+  - [ ] Mutexes
+  - [ ] Semaphores
+  - [ ] Monitors
+- [ ] **Deadlock detection and prevention**
+- [ ] **Scheduling algorithms**
+  - [ ] Fair share scheduling
+  - [ ] Earliest Deadline First (EDF)
+  - [ ] Weighted Fair Queuing (WFQ)
+- [ ] **Memory management**
+  - [ ] Page replacement algorithms (LRU, FIFO, Clock)
+  - [ ] Memory-mapped files
+  - [ ] Buddy memory allocation
+- [ ] **File systems**
+  - [ ] Journaling file systems (ext3, ext4)
+  - [ ] Network file systems (NFS, SMB)
+  - [ ] File system encryption
+  - [ ] Distributed file systems (HDFS, Ceph)

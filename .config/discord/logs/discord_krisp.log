@@ -1,0 +1,24 @@
+[2025-Aug-09 23:00:20.313 +05:30][21452:21452][info ] Logging initialized
+[2025-Aug-09 23:00:20.314 +05:30][21452:21452][info ] Initializing krisp SDK...
+[2025-Aug-09 23:00:20.314 +05:30][21452:21452][info ] DoKrispInitialize
+[2025-Aug-09 23:00:20.645 +05:30][21452:21452][info ] LoadDynamicKrisp
+[2025-Aug-09 23:00:20.645 +05:30][21452:21452][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-09 23:00:20.645 +05:30][21452:21452][info ] Initializing Krisp SDK in PID 21452, addr 0x7f7471259a00
+[2025-Aug-09 23:00:20.645 +05:30][21452:21452][info ] Initialized Krisp SDK successfully
+[2025-Aug-09 23:00:20.645 +05:30][21452:21452][info ] Krisp SDK initialized
+[2025-Aug-09 23:53:35.159 +05:30][54747:54747][info ] Logging initialized
+[2025-Aug-09 23:53:35.159 +05:30][54747:54747][info ] Initializing krisp SDK...
+[2025-Aug-09 23:53:35.159 +05:30][54747:54747][info ] DoKrispInitialize
+[2025-Aug-09 23:53:35.744 +05:30][54747:54747][info ] LoadDynamicKrisp
+[2025-Aug-09 23:53:35.744 +05:30][54747:54747][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-09 23:53:35.744 +05:30][54747:54747][info ] Initializing Krisp SDK in PID 54747, addr 0x7fce12759a00
+[2025-Aug-09 23:53:35.746 +05:30][54747:54747][info ] Initialized Krisp SDK successfully
+[2025-Aug-09 23:53:35.746 +05:30][54747:54747][info ] Krisp SDK initialized
+[2025-Aug-15 20:24:02.948 +05:30][645989:645989][info ] Logging initialized
+[2025-Aug-15 20:24:02.948 +05:30][645989:645989][info ] Initializing krisp SDK...
+[2025-Aug-15 20:24:02.948 +05:30][645989:645989][info ] DoKrispInitialize
+[2025-Aug-15 20:24:03.266 +05:30][645989:645989][info ] LoadDynamicKrisp
+[2025-Aug-15 20:24:03.266 +05:30][645989:645989][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Aug-15 20:24:03.266 +05:30][645989:645989][info ] Initializing Krisp SDK in PID 645989, addr 0x7fbaa3199a00
+[2025-Aug-15 20:24:03.267 +05:30][645989:645989][info ] Initialized Krisp SDK successfully
+[2025-Aug-15 20:24:03.267 +05:30][645989:645989][info ] Krisp SDK initialized

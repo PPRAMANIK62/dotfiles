@@ -1,0 +1,9 @@
+{
+  "uuid": "7d670927-bf8a-45fd-ab33-e1b76151e2ed",
+  "name": "Complete BFS/DFS pattern",
+  "description": "Implement tree and graph traversal problems with BFS and DFS approaches, including level order traversal and path finding",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755842471450,
+  "lastUpdatedBy": "USER"
+}

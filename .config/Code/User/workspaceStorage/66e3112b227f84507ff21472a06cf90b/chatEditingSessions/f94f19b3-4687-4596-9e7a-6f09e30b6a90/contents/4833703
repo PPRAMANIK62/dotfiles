@@ -1,0 +1,78 @@
+// This is your Prisma schema file
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:../data.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Company model based on metaData.schema.json
+model Company {
+  id        Int      @id @default(autoincrement())
+  domain    String   @unique // D field
+  name      String?  // CN field
+  city      String?  // C field
+  state     String?  // ST field
+  country   String?  // CO field
+  zipCode   String?  // Z field
+  category  String?  // CAT field
+  socialLinksJson String? // S field (stored as JSON string)
+  phonesJson    String? // T field (stored as JSON string)
+  emailsJson    String? // E field (stored as JSON string)
+  people    Person[] // P field
+  technologies CompanyTechnology[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([name, domain])
+}
+
+// Person model for company contacts
+model Person {
+  id        Int      @id @default(autoincrement())
+  name      String   // Name field
+  title     String?  // Title field
+  companyId Int
+  company   Company  @relation(fields: [companyId], references: [id])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Technology model based on techIndex.schema.json
+model Technology {
+  id          Int      @id @default(autoincrement())
+  name        String   @unique  // Name field
+  parent      String?  // Parent field
+  isPremium   Boolean  @default(false) // Premium field
+  description String?  // Description field
+  link        String?  // Link field
+  trendsLink  String?  // TrendsLink field
+  category    String   // Category field
+  subCategoriesJson String? // SubCategories field (stored as JSON string)
+  firstAdded  DateTime? // FirstAdded field
+  companies   CompanyTechnology[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([name, category])
+}
+
+// CompanyTechnology junction model based on techData.schema.json
+model CompanyTechnology {
+  id          Int       @id @default(autoincrement())
+  companyId   Int
+  technologyId Int
+  subdomain   String?   // SD field
+  firstSeen   DateTime  // FI field
+  lastSeen    DateTime  // LI field
+  company     Company   @relation(fields: [companyId], references: [id])
+  technology  Technology @relation(fields: [technologyId], references: [id])
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([companyId, technologyId])
+  @@index([companyId, technologyId])
+}

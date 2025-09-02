@@ -1,0 +1,214 @@
+{
+  "files.autoSave": "afterDelay",
+  "[snippets]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "terminal.integrated.fontWeight": "normal",
+  "terminal.integrated.env.linux": {},
+  "terminal.integrated.commandsToSkipShell": ["matlab.interrupt"],
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+  },
+
+  // Prettier
+  "prettier.tabWidth": 2,
+  "prettier.useTabs": false,
+  "prettier.semi": true,
+  "prettier.singleQuote": false,
+  "prettier.jsxSingleQuote": false,
+  "prettier.trailingComma": "es5",
+  "prettier.arrowParens": "always",
+
+  // open json editor for settings
+  "workbench.settings.editor": "json",
+
+  // change font
+  "scm.inputFontFamily": "JetBrains Mono",
+  "chat.editor.fontFamily": "JetBrains Mono",
+  "debug.console.fontFamily": "JetBrains Mono",
+  "editor.codeLensFontFamily": "JetBrains Mono",
+  "notebook.output.fontFamily": "JetBrains Mono",
+  "markdown.preview.fontFamily": "JetBrains Mono",
+  "editor.inlayHints.fontFamily": "JetBrains Mono",
+
+  // ui
+  "workbench.activityBar.location": "bottom",
+  "window.commandCenter": false,
+  "workbench.statusBar.visible": false,
+  "window.titleBarStyle": "custom",
+
+  // Custom labels
+  "workbench.editor.customLabels.patterns": {
+    "**/app/**/page.tsx": "${dirname} - Page",
+    "**/app/**/layout.tsx": "${dirname} - Layout",
+    "**/components/**/index.ts": "${dirname} - Component"
+  },
+
+  // golang formatting
+  "go.formatTool": "goimports",
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.autoIndent": "brackets",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "always"
+    }
+  },
+  "[go.mod]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "always"
+    }
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "go.vetOnSave": "package",
+
+  // Toggle excluded files
+  "files.exclude": {
+    "**/.git": false,
+    "**/.svn": false,
+    "**/.hg": false,
+    "**/CVS": false,
+    "**/.DS_Store": false,
+    "**/Thumbs.db": false,
+    "**/node_modules": false,
+    "**/.next": false,
+    "**/.husky": false,
+    "**/drizzle": false,
+    "**/dist": false,
+    "**/.todo.md": false,
+    "**/.vscode": false,
+    "**/.eslintrc.cjs": false,
+    "**/.editorconfig": false,
+    "**/.gitignore": false,
+    "**/.lintstagedrc.mjs": false,
+    "**/.markdownlint.json": false,
+    "**/.markdownlintignore": false,
+    "**/.prettierignore": false,
+    "**/bun.lockb": false,
+    "**/cspell.json": false,
+    "**/package-lock.json": false,
+    "**/pnpm-lock.yaml": false,
+    "**/next-env.d.ts": false,
+    "**/postcss.config.cjs": false,
+    "**/prettier.config.js": false,
+    "**/README.md": false,
+    "**/next.config.js": false,
+    "**/tailwind.config.ts": false,
+    "**/drizzle.config.ts": false,
+    "**/migrate.ts": false,
+    "**/.env.example": false
+  },
+
+  // misc
+  "explorer.compactFolders": false,
+  "editor.tabSize": 2,
+  "editor.linkedEditing": true,
+  "files.trimTrailingWhitespace": true,
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+
+  "workbench.editor.enablePreview": false,
+  "window.newWindowDimensions": "inherit",
+  "diffEditor.renderSideBySide": false,
+  // "editor.snippetSuggestions": "top ",
+  "editor.detectIndentation": false,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+
+  "scm.diffDecorations": "all",
+  "editor.matchBrackets": "never",
+  "workbench.tips.enabled": false,
+  "editor.colorDecorators": false,
+  "editor.lightbulb.enabled": "off",
+  "editor.overviewRulerBorder": false,
+  "editor.renderLineHighlight": "none",
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.stickyScroll.scrollWithEditor": false,
+
+  // Here you can add your custom styles and scripts
+  "vscode_custom_css.imports": [
+    "file:///home/purbayan-pramanik/custom-vscode.css",
+    "file:///home/purbayan-pramanik/vscode-script.js",
+    "file:///home/purbayan-pramanik/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
+  ],
+
+  "git.autofetch": true,
+  "supermaven.enableFixWithSupermaven": true,
+  "npm.packageManager": "bun",
+
+  /** Workbench Settings **/
+  "workbench.colorCustomizations": {
+    "inlineparameters.annotationBackground": "#282a3600",
+    "inlineparameters.annotationForeground": "#7b82af",
+    "scrollbar.shadow": "#24292e00"
+  },
+  "workbench.colorTheme": "Tokyo Night",
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.editor.showTabs": "multiple",
+  "workbench.tree.indent": 16,
+  "workbench.startupEditor": "none",
+  "workbench.editor.empty.hint": "hidden",
+
+  /** Breadcrumbs Configurations **/
+  "breadcrumbs.enabled": true,
+
+  /** Editor Settings **/
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontSize": 14,
+  "editor.lineNumbers": "relative",
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "hidden",
+  "editor.cursorStyle": "block",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorBlinking": "solid",
+  "editor.wordWrap": "on",
+  "editor.minimap.enabled": false,
+  "editor.fontLigatures": false,
+  "editor.renderWhitespace": "all",
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.addMissingImports": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  // "editor.codeActionsOnSave": {
+  //   "source.fixAll.biome": "explicit",
+  //   "source.addMissingImports": "explicit",
+  //   "source.organizeImports.biome": "explicit"
+  // },
+
+  /** Terminal Configurations **/
+  "terminal.integrated.defaultProfile.linux": "zsh",
+  "terminal.integrated.fontFamily": "JetBrains Mono",
+  "terminal.integrated.fontSize": 12,
+  "workbench.iconTheme": "symbols",
+  "makefile.configureOnOpen": true,
+  "window.customTitleBarVisibility": "auto",
+  "projectManager.git.baseFolders": [
+    "/home/purbayan-pramanik/Desktop/TODO/going-on"
+  ],
+  "github.copilot.enable": {
+    "*": false
+  },
+  "augment.chat.userGuidelines": "use pnpm as the package manager for node environment, don't use npm, yarn or bun if not nescessary.\n\nuse simple and easy-to-understand language.\n\n# Fundamental Principles\n- Write clean, simple, readable code\n- Reliability is the top priority - if you can't make it reliable, don't build it\n- Implement features in the simplest possible way\n- Keep files small and focused (<200 lines)\n- Test after every meaningful change\n- Focus on core functionality before optimization\n- Use clear, consistent naming\n- Think thoroughly before coding. Write 2-3 reasoning paragraphs.\n- Leave ego aside when debugging and fixing errors. You do not know anything.\n- Don't overengineer things and start createing something comprehensive unless asked\n- You just need to understand the correct places to make changes. keep it very simple\n- Inplement the correct and simplest solution, not the most comprehensive one\n\nsearch for the most simplest solution and implement that\n\n# Error Fixing\n- Consider multiple possible causes before deciding. Do not jump to conclusions.\n- Explain the problem in plain English\n- Make minimal necessary changes, changing as few lines of code as possible\n- Always verify the fix\n- in case of strange errors, ask the user to perform a Perplexity web search to find the latest up-to-date information\n\n# Building Process\n- Understand requirements completely before starting\n- Plan the next steps in detail\n- Focus on one step at a time\n- Document all changes and their reasoning\n- Verify each new feature works by telling the user how to test it\n\nuse simple and easy-to-understand language.",
+  "explorer.confirmDelete": false,
+  "workbench.sideBar.location": "right",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "githubPullRequests.createOnPublishBranch": "never"
+}

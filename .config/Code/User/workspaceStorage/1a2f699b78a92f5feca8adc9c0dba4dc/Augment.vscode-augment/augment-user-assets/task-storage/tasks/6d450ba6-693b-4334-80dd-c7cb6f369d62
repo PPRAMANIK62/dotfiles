@@ -1,0 +1,9 @@
+{
+  "uuid": "6d450ba6-693b-4334-80dd-c7cb6f369d62",
+  "name": "Fix iframe animation targeting bug",
+  "description": "Fix the issue where animations only work when element is selected in the same page. Change from using nodeId-specific iframe targeting to using data-config-id directly for broader compatibility.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754755296538,
+  "lastUpdatedBy": "AGENT"
+}

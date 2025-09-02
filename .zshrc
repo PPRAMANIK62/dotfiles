@@ -14,8 +14,6 @@ export PATH=$HOME/bin:/usr/local/bin:$PATH
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="powerlevel10k/powerlevel10k"
 
-# eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-
 # Set the directory we want to store zinit and plugins
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
@@ -81,7 +79,7 @@ alias la='ls -la'
 # eval "$(fzf --zsh)"
 
 # pnpm
-export PNPM_HOME="/home/purbayan-pramanik/.local/share/pnpm"
+export PNPM_HOME="/home/ppramanik62/.local/share/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
@@ -99,16 +97,13 @@ export PATH=$HOME/.local/bin:$PATH
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-# Generated for envman. Do not edit.
-[ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
-
 export PATH=$PATH:/home/purbayan-pramanik/.spicetify
 eval "$(uv generate-shell-completion zsh)"
 eval "$(uvx --generate-shell-completion zsh)"
 
-# solana CLI
-export PATH="$HOME/.local/share/solana/install/active_release/bin:$PATH"
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+export EDITOR=code
+export PATH=$PATH:/usr/local/go/bin

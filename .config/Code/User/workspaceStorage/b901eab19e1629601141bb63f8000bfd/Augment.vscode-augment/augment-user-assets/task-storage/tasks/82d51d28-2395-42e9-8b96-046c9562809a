@@ -1,0 +1,9 @@
+{
+  "uuid": "82d51d28-2395-42e9-8b96-046c9562809a",
+  "name": "Complete K-way Merge pattern",
+  "description": "Implement problems involving merging multiple sorted sequences using heaps and two pointers",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755842471468,
+  "lastUpdatedBy": "USER"
+}

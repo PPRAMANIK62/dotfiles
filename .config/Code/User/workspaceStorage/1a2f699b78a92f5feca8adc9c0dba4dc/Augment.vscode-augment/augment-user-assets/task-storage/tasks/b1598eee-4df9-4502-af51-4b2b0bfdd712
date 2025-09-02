@@ -1,0 +1,16 @@
+{
+  "uuid": "b1598eee-4df9-4502-af51-4b2b0bfdd712",
+  "name": "Plan AI-Powered Component Story System",
+  "description": "Create a comprehensive plan for replacing Storybook with an AI-powered component story generation system that integrates with existing injection scripts",
+  "state": "COMPLETE",
+  "subTasks": [
+    "bbff9509-3f06-49de-9c6c-d8db3d512d6a",
+    "e7e8955c-d7c2-49f7-b6e4-adbfe9fd7bbc",
+    "01497947-95c9-48da-a648-43d0234f8cba",
+    "7d1a2a12-f95c-46d1-b3ea-1dca100b5517",
+    "1a433df4-9625-403e-ab9d-cd2410adfd41",
+    "eadebeb1-b113-40ae-b869-30eb37631719"
+  ],
+  "lastUpdated": 1754766673414,
+  "lastUpdatedBy": "AGENT"
+}

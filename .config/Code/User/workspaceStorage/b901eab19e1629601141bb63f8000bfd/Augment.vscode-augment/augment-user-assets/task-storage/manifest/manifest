@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "lastUpdated": 1755844835237,
+  "tasks": {
+    "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280": {
+      "uuid": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280",
+      "name": "Current Task List",
+      "lastUpdated": 1755842471489,
+      "state": "NOT_STARTED"
+    },
+    "40470227-ca13-4282-afcb-b4750a331184": {
+      "uuid": "40470227-ca13-4282-afcb-b4750a331184",
+      "name": "Create directory structure",
+      "lastUpdated": 1755840294413,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "f596695b-1ead-42ef-8bab-70c6826d118d": {
+      "uuid": "f596695b-1ead-42ef-8bab-70c6826d118d",
+      "name": "Create solutions for Array pattern problems",
+      "lastUpdated": 1755840533028,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "4447e033-1c08-4077-83f7-45bfd15528ab": {
+      "uuid": "4447e033-1c08-4077-83f7-45bfd15528ab",
+      "name": "Create solutions for Sliding Window pattern problems",
+      "lastUpdated": 1755841006942,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "764c7f47-cb9c-4680-bfca-9cded3bc3891": {
+      "uuid": "764c7f47-cb9c-4680-bfca-9cded3bc3891",
+      "name": "Create solutions for Dynamic Programming pattern problems",
+      "lastUpdated": 1755841841389,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "b4b7c849-9076-4fd6-8802-ec130bac992f": {
+      "uuid": "b4b7c849-9076-4fd6-8802-ec130bac992f",
+      "name": "Create solutions for Two Pointers pattern problems",
+      "lastUpdated": 1755842035988,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "6e2ba9c9-a3e9-431f-b159-d2d270f04507": {
+      "uuid": "6e2ba9c9-a3e9-431f-b159-d2d270f04507",
+      "name": "Create solutions for remaining patterns",
+      "lastUpdated": 1755842202063,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "2f71dfec-6a0b-4c30-b30e-d92555d92d28": {
+      "uuid": "2f71dfec-6a0b-4c30-b30e-d92555d92d28",
+      "name": "Create comprehensive study guides",
+      "lastUpdated": 1755840751115,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "c4c12bf6-b5e1-432e-a03d-253dd3fae703": {
+      "uuid": "c4c12bf6-b5e1-432e-a03d-253dd3fae703",
+      "name": "Create practice templates",
+      "lastUpdated": 1755840751116,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "aa26760a-2263-4b0a-9493-25c599163998": {
+      "uuid": "aa26760a-2263-4b0a-9493-25c599163998",
+      "name": "Set up testing framework",
+      "lastUpdated": 1755840751119,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "9f85c80a-823c-4b80-ab60-718c95e9dae2": {
+      "uuid": "9f85c80a-823c-4b80-ab60-718c95e9dae2",
+      "name": "Create README and usage instructions",
+      "lastUpdated": 1755840793746,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "33af49a6-dc3d-4ba7-8da2-99e3fedecf2a": {
+      "uuid": "33af49a6-dc3d-4ba7-8da2-99e3fedecf2a",
+      "name": "Complete Graph pattern",
+      "lastUpdated": 1755842637540,
+      "state": "COMPLETE",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "7d670927-bf8a-45fd-ab33-e1b76151e2ed": {
+      "uuid": "7d670927-bf8a-45fd-ab33-e1b76151e2ed",
+      "name": "Complete BFS/DFS pattern",
+      "lastUpdated": 1755842471450,
+      "state": "NOT_STARTED",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "7510fd19-97b2-4384-98df-7e1ec954bd00": {
+      "uuid": "7510fd19-97b2-4384-98df-7e1ec954bd00",
+      "name": "Complete Top K Elements pattern",
+      "lastUpdated": 1755842471456,
+      "state": "NOT_STARTED",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "82d51d28-2395-42e9-8b96-046c9562809a": {
+      "uuid": "82d51d28-2395-42e9-8b96-046c9562809a",
+      "name": "Complete K-way Merge pattern",
+      "lastUpdated": 1755842471468,
+      "state": "NOT_STARTED",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "7c908a93-452e-45a6-a9e6-a812e346e07e": {
+      "uuid": "7c908a93-452e-45a6-a9e6-a812e346e07e",
+      "name": "Complete Topological Sort pattern",
+      "lastUpdated": 1755842471479,
+      "state": "NOT_STARTED",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "89899fd1-0913-445c-9b4e-3c58dbd58c6e": {
+      "uuid": "89899fd1-0913-445c-9b4e-3c58dbd58c6e",
+      "name": "Complete Fast/Slow Pointers pattern",
+      "lastUpdated": 1755842471488,
+      "state": "NOT_STARTED",
+      "parentTask": "8254e89a-9f22-4ae2-8fd7-f7d7bd4e5280"
+    },
+    "ce921fc5-1668-4584-99c8-8630f46889c8": {
+      "uuid": "ce921fc5-1668-4584-99c8-8630f46889c8",
+      "name": "Current Task List",
+      "lastUpdated": 1755844366975,
+      "state": "NOT_STARTED"
+    },
+    "72a9b17e-0050-4b99-8741-6cbb7d777bd7": {
+      "uuid": "72a9b17e-0050-4b99-8741-6cbb7d777bd7",
+      "name": "Current Task List",
+      "lastUpdated": 1755844835235,
+      "state": "NOT_STARTED"
+    }
+  }
+}

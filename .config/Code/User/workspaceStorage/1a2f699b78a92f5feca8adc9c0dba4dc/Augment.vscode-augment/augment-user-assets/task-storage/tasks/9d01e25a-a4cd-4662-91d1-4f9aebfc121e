@@ -1,0 +1,9 @@
+{
+  "uuid": "9d01e25a-a4cd-4662-91d1-4f9aebfc121e",
+  "name": "Update NextJS-dev template preview.ts",
+  "description": "Apply animation controls changes to e2b-templates/nextjs-dev/.storybook/preview.ts",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754887935798,
+  "lastUpdatedBy": "AGENT"
+}

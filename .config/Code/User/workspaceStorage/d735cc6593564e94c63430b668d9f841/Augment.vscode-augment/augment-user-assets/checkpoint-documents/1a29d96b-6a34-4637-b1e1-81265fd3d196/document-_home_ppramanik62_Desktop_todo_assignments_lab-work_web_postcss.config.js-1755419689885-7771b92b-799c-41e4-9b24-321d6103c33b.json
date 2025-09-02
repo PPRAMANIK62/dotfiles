@@ -1,0 +1,1 @@
+{"path":{"rootPath":"/home/ppramanik62/Desktop/todo/assignments/lab-work","relPath":"web/postcss.config.js"},"modifiedCode":"export default {\n  plugins: {\n    tailwindcss: {},\n    autoprefixer: {},\n  },\n}\n"}

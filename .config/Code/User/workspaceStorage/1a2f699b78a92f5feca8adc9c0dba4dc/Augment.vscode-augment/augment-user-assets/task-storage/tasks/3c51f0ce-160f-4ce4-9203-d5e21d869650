@@ -1,0 +1,9 @@
+{
+  "uuid": "3c51f0ce-160f-4ce4-9203-d5e21d869650",
+  "name": "Implement fixes for the three animation bugs",
+  "description": "1) Ensure animations update regardless of config presence by broadcasting UPDATE_ANIMATION on pane init and on control changes; 2) Prevent editor config from persisting across states by clearing selectedElement when leaving animate mode or switching nodeId; 3) Remove same-page restriction by sending updates to all iframes and using data-config-id for targeting in the injection script.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754761003293,
+  "lastUpdatedBy": "AGENT"
+}

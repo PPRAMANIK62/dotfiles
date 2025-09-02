@@ -1,0 +1,9 @@
+{
+  "uuid": "a2e20b81-c4f6-4936-b5f8-47dd3daee1ae",
+  "name": "Fix animation config persistence bug",
+  "description": "Fix the issue where if a previously selected element had an editor config, the new selected element incorrectly inherits that config. Need to properly clear configId when selecting elements without animation configs.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754755328616,
+  "lastUpdatedBy": "AGENT"
+}

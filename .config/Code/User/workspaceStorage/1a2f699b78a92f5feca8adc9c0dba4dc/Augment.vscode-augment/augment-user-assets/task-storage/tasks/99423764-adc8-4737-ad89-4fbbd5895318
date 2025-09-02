@@ -1,0 +1,9 @@
+{
+  "uuid": "99423764-adc8-4737-ad89-4fbbd5895318",
+  "name": "Update Files Store Integration",
+  "description": "Update FilesStore to work seamlessly with the new environment detection and management",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755117853506,
+  "lastUpdatedBy": "AGENT"
+}

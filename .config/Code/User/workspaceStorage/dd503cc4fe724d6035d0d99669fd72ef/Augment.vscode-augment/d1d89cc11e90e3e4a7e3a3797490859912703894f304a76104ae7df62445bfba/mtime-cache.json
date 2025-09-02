@@ -1,0 +1,194 @@
+{
+    "entries": [
+        [
+            "system-design/microservices.md",
+            {
+                "mtime": 1755544921784,
+                "name": "b994139e26e50aa74123d534bf44b56d482bcb9d686347e6234fb1a721407a44"
+            }
+        ],
+        [
+            "dsa/solutions/01-array.cpp",
+            {
+                "mtime": 1754853966860,
+                "name": "4025fef47a192b0c38ff56c48352eab1c1c547736d6ba6c2443a83ccc88bb9c5"
+            }
+        ],
+        [
+            "dsa/patterns/01-array.md",
+            {
+                "mtime": 1754853980055,
+                "name": "a04f0146e82c20a5de9cba08968e27c4a63cb2f370e39c1c931a03d9a3e3a78d"
+            }
+        ],
+        [
+            "dsa/patterns/02-backtracking.md",
+            {
+                "mtime": 1754853332960,
+                "name": "a97e410c8b7b2ff77b6567f7ef8065ec4249345eaf5e0c4d196457f120b637a5"
+            }
+        ],
+        [
+            "dsa/patterns/03-dp.md",
+            {
+                "mtime": 1754853454139,
+                "name": "379fc0d2227b68a62496ffd8c5045d8810803748dcb447cf174581bddb2f1b26"
+            }
+        ],
+        [
+            "dsa/patterns/04-pointers.md",
+            {
+                "mtime": 1754853549801,
+                "name": "9c9678960573b7308feabc2d9b87802975c1c7ea5f0f7bc74ceef135ca3b5333"
+            }
+        ],
+        [
+            "system-design/rest-architecture.md",
+            {
+                "mtime": 1755544997388,
+                "name": "8429fecdfc226fe06cea4ce3f4a278f811b4672e9f385d54a4381f9ff80ab18f"
+            }
+        ],
+        [
+            "system-design/checklist.md",
+            {
+                "mtime": 1755545501282,
+                "name": "5c9d444e5b39e56489b84f7c77d13f5fb774388bc0faecc0d28ce51fdf5193a4"
+            }
+        ],
+        [
+            "system-design/design-patterns/creational-patterns.md",
+            {
+                "mtime": 1755547456551,
+                "name": "13663433ecc27cbc571eadd0f3a217ab63871e63dba73559b439455f914e809b"
+            }
+        ],
+        [
+            "system-design/design-patterns/structural-patterns.md",
+            {
+                "mtime": 1755547332479,
+                "name": "a973c19bce907567440b03bb663c65d00c1ca500662cf6ae7701494660ca0dad"
+            }
+        ],
+        [
+            "system-design/design-patterns/behavioral-patterns.md",
+            {
+                "mtime": 1755546687780,
+                "name": "a28ba921808988440bd22b9d0fd8ff11bc797a660632e77755f7da2b3767c47d"
+            }
+        ],
+        [
+            "system-design/design-patterns/README.md",
+            {
+                "mtime": 1755545966054,
+                "name": "29dacda596eb9c8dca57937d9702e5ceb891d2f24958032a13e3b03d4b108924"
+            }
+        ],
+        [
+            "system-design/oop-principles/README.md",
+            {
+                "mtime": 1755547579178,
+                "name": "60ccb7b3471aaa89041f4cd937e546523974eb51f490f2590f6cacd56ef732bd"
+            }
+        ],
+        [
+            "system-design/scalability/README.md",
+            {
+                "mtime": 1755547651771,
+                "name": "f50a7084c58cf8ed50d0c0d1ca6ac82cc5982f59ecb229291fc918072263b827"
+            }
+        ],
+        [
+            "system-design/distributed-systems/README.md",
+            {
+                "mtime": 1755547746540,
+                "name": "5a8b79734b326617e27de2bbc1eda972df3b1fff0e9479795c5ba719171b4a63"
+            }
+        ],
+        [
+            "system-design/microservices/README.md",
+            {
+                "mtime": 1755547874022,
+                "name": "d1e7fca9938ece5bc993a564ad7de7e2a386feda8e16417185428dde31bf3bbb"
+            }
+        ],
+        [
+            "system-design/databases/README.md",
+            {
+                "mtime": 1755547951278,
+                "name": "751112b99f54936b239998b6eb140d179504f8a0311930dbc00d67c45c93b38c"
+            }
+        ],
+        [
+            "system-design/caching/README.md",
+            {
+                "mtime": 1755548031471,
+                "name": "9b66397389bc7ad3ba51c91d5a552d183bff6879844f119ce6607b019f3b821f"
+            }
+        ],
+        [
+            "system-design/security/README.md",
+            {
+                "mtime": 1755548117002,
+                "name": "df8f11e8cde4b5f537b25a32948b46ffe79b4ee3b2781caeeb2efcd151231211"
+            }
+        ],
+        [
+            "system-design/monitoring/README.md",
+            {
+                "mtime": 1755548209549,
+                "name": "2aa45f33ce1208099419310d22fdda1efd12a1c4d4974ba0969323219c6cde61"
+            }
+        ],
+        [
+            "system-design/README.md",
+            {
+                "mtime": 1755580510319,
+                "name": "12db20ca920329edd60ffd19761f3781c32b725ce550fe446d7801a50c0e7eac"
+            }
+        ],
+        [
+            "operating-systems/checklist.md",
+            {
+                "mtime": 1755548393207,
+                "name": "dd52c269fa994492978f869c7c04b809336bb78ad28649a3f51a41090a31de80"
+            }
+        ],
+        [
+            "networking/checklist.md",
+            {
+                "mtime": 1755548435368,
+                "name": "73b65253383aa095be028cd45e064e7264828fd6b3f3d002cf8e650148c8b959"
+            }
+        ],
+        [
+            "databases/checklist.md",
+            {
+                "mtime": 1755548496957,
+                "name": "56f756e490a66fc0a26046d64512cc84414ea039018cd02d09330491e0219e37"
+            }
+        ],
+        [
+            "operating-systems/README.md",
+            {
+                "mtime": 1755580613000,
+                "name": "d272f73dae61389f06ceff64cbd5bc68c42064640fc8cb79a2c90790f70c243d"
+            }
+        ],
+        [
+            "databases/README.md",
+            {
+                "mtime": 1755580629538,
+                "name": "203ed05c50230e12fd88d0dd9878fdd5756204519d95c45beea5971b96c47eb7"
+            }
+        ],
+        [
+            "networking/README.md",
+            {
+                "mtime": 1755580568520,
+                "name": "3ed748bca5f67f99bf30ba0230a634442d9d9896fe236e4a00abfbe6289d132f"
+            }
+        ]
+    ],
+    "namingVersion": 2023102300
+}

@@ -1,0 +1,9 @@
+{
+  "uuid": "f3f0f2db-6382-4ffb-8679-9335a1cda3f2",
+  "name": "add button only when there is a config panel and on hover",
+  "description": "Implement conditional button display logic - show only when config panel exists and on hover",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754887509226,
+  "lastUpdatedBy": "AGENT"
+}

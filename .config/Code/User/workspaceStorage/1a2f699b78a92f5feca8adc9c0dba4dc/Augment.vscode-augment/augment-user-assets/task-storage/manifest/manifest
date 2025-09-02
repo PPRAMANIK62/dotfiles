@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "lastUpdated": 1755276915179,
+  "tasks": {
+    "7fc6842b-01ff-4259-90ee-a0b0bbad0877": {
+      "uuid": "7fc6842b-01ff-4259-90ee-a0b0bbad0877",
+      "name": "Current Task List",
+      "lastUpdated": 1754747538536,
+      "state": "NOT_STARTED"
+    },
+    "945bbbc2-5fb1-4c57-a48f-f95872ce06a2": {
+      "uuid": "945bbbc2-5fb1-4c57-a48f-f95872ce06a2",
+      "name": "Current Task List",
+      "lastUpdated": 1754750380927,
+      "state": "NOT_STARTED"
+    },
+    "efa8812d-034d-43af-8100-1babb5103d38": {
+      "uuid": "efa8812d-034d-43af-8100-1babb5103d38",
+      "name": "Current Task List",
+      "lastUpdated": 1754750415530,
+      "state": "NOT_STARTED"
+    },
+    "fb833ca8-7df2-4bed-add3-a727ace127d6": {
+      "uuid": "fb833ca8-7df2-4bed-add3-a727ace127d6",
+      "name": "Current Task List",
+      "lastUpdated": 1754751220768,
+      "state": "NOT_STARTED"
+    },
+    "2b017225-49ac-40f1-b26b-3f217991c8fa": {
+      "uuid": "2b017225-49ac-40f1-b26b-3f217991c8fa",
+      "name": "Current Task List",
+      "lastUpdated": 1754755229944,
+      "state": "NOT_STARTED"
+    },
+    "4df38d44-f626-4d97-81ad-c88f53f3a690": {
+      "uuid": "4df38d44-f626-4d97-81ad-c88f53f3a690",
+      "name": "Current Task List",
+      "lastUpdated": 1754760439600,
+      "state": "NOT_STARTED"
+    },
+    "874ec3f0-a9b6-4f0d-b108-9cc98afc120d": {
+      "uuid": "874ec3f0-a9b6-4f0d-b108-9cc98afc120d",
+      "name": "Fix animation config null check bug",
+      "lastUpdated": 1754755266428,
+      "state": "COMPLETE",
+      "parentTask": "2b017225-49ac-40f1-b26b-3f217991c8fa"
+    },
+    "a2e20b81-c4f6-4936-b5f8-47dd3daee1ae": {
+      "uuid": "a2e20b81-c4f6-4936-b5f8-47dd3daee1ae",
+      "name": "Fix animation config persistence bug",
+      "lastUpdated": 1754755328616,
+      "state": "COMPLETE",
+      "parentTask": "2b017225-49ac-40f1-b26b-3f217991c8fa"
+    },
+    "6d450ba6-693b-4334-80dd-c7cb6f369d62": {
+      "uuid": "6d450ba6-693b-4334-80dd-c7cb6f369d62",
+      "name": "Fix iframe animation targeting bug",
+      "lastUpdated": 1754755296538,
+      "state": "COMPLETE",
+      "parentTask": "2b017225-49ac-40f1-b26b-3f217991c8fa"
+    },
+    "9861eddb-701c-4a67-a90f-0f9a8279646e": {
+      "uuid": "9861eddb-701c-4a67-a90f-0f9a8279646e",
+      "name": "Investigate/Triage/Understand the problem",
+      "lastUpdated": 1754760429734,
+      "state": "COMPLETE",
+      "parentTask": "4df38d44-f626-4d97-81ad-c88f53f3a690"
+    },
+    "3c51f0ce-160f-4ce4-9203-d5e21d869650": {
+      "uuid": "3c51f0ce-160f-4ce4-9203-d5e21d869650",
+      "name": "Implement fixes for the three animation bugs",
+      "lastUpdated": 1754761003293,
+      "state": "COMPLETE",
+      "parentTask": "4df38d44-f626-4d97-81ad-c88f53f3a690"
+    },
+    "9a1b5eb3-9681-4553-bec8-0ade5bade7d9": {
+      "uuid": "9a1b5eb3-9681-4553-bec8-0ade5bade7d9",
+      "name": "Current Task List",
+      "lastUpdated": 1754766338523,
+      "state": "NOT_STARTED"
+    },
+    "b1598eee-4df9-4502-af51-4b2b0bfdd712": {
+      "uuid": "b1598eee-4df9-4502-af51-4b2b0bfdd712",
+      "name": "Plan AI-Powered Component Story System",
+      "lastUpdated": 1754766673414,
+      "state": "COMPLETE",
+      "parentTask": "9a1b5eb3-9681-4553-bec8-0ade5bade7d9"
+    },
+    "bbff9509-3f06-49de-9c6c-d8db3d512d6a": {
+      "uuid": "bbff9509-3f06-49de-9c6c-d8db3d512d6a",
+      "name": "1. Component Discovery & Analysis",
+      "lastUpdated": 1754808597796,
+      "state": "COMPLETE",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "e7e8955c-d7c2-49f7-b6e4-adbfe9fd7bbc": {
+      "uuid": "e7e8955c-d7c2-49f7-b6e4-adbfe9fd7bbc",
+      "name": "2. AI Story Configuration Generator",
+      "lastUpdated": 1754809015927,
+      "state": "COMPLETE",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "01497947-95c9-48da-a648-43d0234f8cba": {
+      "uuid": "01497947-95c9-48da-a648-43d0234f8cba",
+      "name": "3. Lightweight Dev Server",
+      "lastUpdated": 1754809249753,
+      "state": "COMPLETE",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "7d1a2a12-f95c-46d1-b3ea-1dca100b5517": {
+      "uuid": "7d1a2a12-f95c-46d1-b3ea-1dca100b5517",
+      "name": "4. Caching & Persistence System",
+      "lastUpdated": 1754766379612,
+      "state": "NOT_STARTED",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "1a433df4-9625-403e-ab9d-cd2410adfd41": {
+      "uuid": "1a433df4-9625-403e-ab9d-cd2410adfd41",
+      "name": "5. Injection Script Integration",
+      "lastUpdated": 1754766379616,
+      "state": "NOT_STARTED",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "eadebeb1-b113-40ae-b869-30eb37631719": {
+      "uuid": "eadebeb1-b113-40ae-b869-30eb37631719",
+      "name": "6. E2B Template Migration",
+      "lastUpdated": 1754766379620,
+      "state": "NOT_STARTED",
+      "parentTask": "b1598eee-4df9-4502-af51-4b2b0bfdd712"
+    },
+    "3d0f366c-c183-4211-975b-fc385a824636": {
+      "uuid": "3d0f366c-c183-4211-975b-fc385a824636",
+      "name": "Current Task List",
+      "lastUpdated": 1754887829665,
+      "state": "NOT_STARTED"
+    },
+    "5d6b08fc-2715-42ea-8dd4-6db7dcc2def3": {
+      "uuid": "5d6b08fc-2715-42ea-8dd4-6db7dcc2def3",
+      "name": "bring back animation controls",
+      "lastUpdated": 1754887509220,
+      "state": "COMPLETE",
+      "parentTask": "3d0f366c-c183-4211-975b-fc385a824636"
+    },
+    "f3f0f2db-6382-4ffb-8679-9335a1cda3f2": {
+      "uuid": "f3f0f2db-6382-4ffb-8679-9335a1cda3f2",
+      "name": "add button only when there is a config panel and on hover",
+      "lastUpdated": 1754887509226,
+      "state": "COMPLETE",
+      "parentTask": "5d6b08fc-2715-42ea-8dd4-6db7dcc2def3"
+    },
+    "b6ea2c91-759b-4007-89a5-296045e14cc5": {
+      "uuid": "b6ea2c91-759b-4007-89a5-296045e14cc5",
+      "name": "add an icon instead of saying 'controls'",
+      "lastUpdated": 1754887509231,
+      "state": "COMPLETE",
+      "parentTask": "5d6b08fc-2715-42ea-8dd4-6db7dcc2def3"
+    },
+    "9ddc7b5f-628f-42c0-a5b1-9b79b2c30c6b": {
+      "uuid": "9ddc7b5f-628f-42c0-a5b1-9b79b2c30c6b",
+      "name": "Update NextJS template preview.ts",
+      "lastUpdated": 1754887868188,
+      "state": "COMPLETE",
+      "parentTask": "3d0f366c-c183-4211-975b-fc385a824636"
+    },
+    "d295261b-d9e3-4acd-9321-297668c69149": {
+      "uuid": "d295261b-d9e3-4acd-9321-297668c69149",
+      "name": "Update React template preview.ts",
+      "lastUpdated": 1754887902306,
+      "state": "COMPLETE",
+      "parentTask": "3d0f366c-c183-4211-975b-fc385a824636"
+    },
+    "9d01e25a-a4cd-4662-91d1-4f9aebfc121e": {
+      "uuid": "9d01e25a-a4cd-4662-91d1-4f9aebfc121e",
+      "name": "Update NextJS-dev template preview.ts",
+      "lastUpdated": 1754887935798,
+      "state": "COMPLETE",
+      "parentTask": "3d0f366c-c183-4211-975b-fc385a824636"
+    },
+    "b956f599-ec49-4ef9-ad56-abf7c9a4c235": {
+      "uuid": "b956f599-ec49-4ef9-ad56-abf7c9a4c235",
+      "name": "Current Task List",
+      "lastUpdated": 1754922780583,
+      "state": "NOT_STARTED"
+    },
+    "d794e6ea-03de-4b10-86be-40b5c79bedc9": {
+      "uuid": "d794e6ea-03de-4b10-86be-40b5c79bedc9",
+      "name": "Current Task List",
+      "lastUpdated": 1754939235213,
+      "state": "NOT_STARTED"
+    },
+    "cae251a3-3338-4fc8-88f6-f8881b7ebc6b": {
+      "uuid": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b",
+      "name": "Current Task List",
+      "lastUpdated": 1754978877135,
+      "state": "NOT_STARTED"
+    },
+    "078e213d-8eba-4241-96c4-62ee6ad088e4": {
+      "uuid": "078e213d-8eba-4241-96c4-62ee6ad088e4",
+      "name": "Create Hot Reload Manager",
+      "lastUpdated": 1754978916559,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "cd1dade6-2814-4e73-aad6-54df978b19bd": {
+      "uuid": "cd1dade6-2814-4e73-aad6-54df978b19bd",
+      "name": "Enhance Preview Component",
+      "lastUpdated": 1754979008349,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "3ffe79f1-85f0-4cbb-a5b1-bf7260ffa6af": {
+      "uuid": "3ffe79f1-85f0-4cbb-a5b1-bf7260ffa6af",
+      "name": "Add File Change Detection",
+      "lastUpdated": 1754979054828,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "2a1630f0-0aff-4013-b082-3d41fb2521e9": {
+      "uuid": "2a1630f0-0aff-4013-b082-3d41fb2521e9",
+      "name": "Enhance PostMessage Communication",
+      "lastUpdated": 1754979098949,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "40d6d673-bc9a-4c02-b016-1ae2e709b298": {
+      "uuid": "40d6d673-bc9a-4c02-b016-1ae2e709b298",
+      "name": "Update Injection Script",
+      "lastUpdated": 1754979208878,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "7d29b065-082c-4ffd-b323-95f94e0079ac": {
+      "uuid": "7d29b065-082c-4ffd-b323-95f94e0079ac",
+      "name": "Test Hot Reload System",
+      "lastUpdated": 1754979333046,
+      "state": "COMPLETE",
+      "parentTask": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b"
+    },
+    "fde7da6f-18af-45d5-a939-c39b3a0096e6": {
+      "uuid": "fde7da6f-18af-45d5-a939-c39b3a0096e6",
+      "name": "Current Task List",
+      "lastUpdated": 1754994621455,
+      "state": "NOT_STARTED"
+    },
+    "92f9cf13-9c61-4bb6-a6d8-7fa81d706fa5": {
+      "uuid": "92f9cf13-9c61-4bb6-a6d8-7fa81d706fa5",
+      "name": "Current Task List",
+      "lastUpdated": 1755002781310,
+      "state": "NOT_STARTED"
+    },
+    "53884b28-30cd-4927-8449-3e0ac777132b": {
+      "uuid": "53884b28-30cd-4927-8449-3e0ac777132b",
+      "name": "Current Task List",
+      "lastUpdated": 1755004490221,
+      "state": "NOT_STARTED"
+    },
+    "71edad9a-b113-4b9c-bd68-e308a7e52ef7": {
+      "uuid": "71edad9a-b113-4b9c-bd68-e308a7e52ef7",
+      "name": "Current Task List",
+      "lastUpdated": 1755007315000,
+      "state": "NOT_STARTED"
+    },
+    "02f4e112-6988-425b-afc9-0b2bfcdc5aa7": {
+      "uuid": "02f4e112-6988-425b-afc9-0b2bfcdc5aa7",
+      "name": "Current Task List",
+      "lastUpdated": 1755008257234,
+      "state": "NOT_STARTED"
+    },
+    "b4a8c672-fd6c-465a-82ae-e69894ea696e": {
+      "uuid": "b4a8c672-fd6c-465a-82ae-e69894ea696e",
+      "name": "Current Task List",
+      "lastUpdated": 1755009519950,
+      "state": "NOT_STARTED"
+    },
+    "8678a69d-88f0-4344-a4a1-ede5b9c9e9e0": {
+      "uuid": "8678a69d-88f0-4344-a4a1-ede5b9c9e9e0",
+      "name": "Current Task List",
+      "lastUpdated": 1755025585385,
+      "state": "NOT_STARTED"
+    },
+    "6c5ee972-c490-4a74-adf0-a781461db8b4": {
+      "uuid": "6c5ee972-c490-4a74-adf0-a781461db8b4",
+      "name": "Current Task List",
+      "lastUpdated": 1755028552223,
+      "state": "NOT_STARTED"
+    },
+    "3f109e5b-2831-4de6-808f-57b249add207": {
+      "uuid": "3f109e5b-2831-4de6-808f-57b249add207",
+      "name": "Current Task List",
+      "lastUpdated": 1755079956901,
+      "state": "NOT_STARTED"
+    },
+    "abf19246-5885-482a-8b45-a9e39a3333c7": {
+      "uuid": "abf19246-5885-482a-8b45-a9e39a3333c7",
+      "name": "Current Task List",
+      "lastUpdated": 1755083936042,
+      "state": "NOT_STARTED"
+    },
+    "6264d8ab-d0dd-41c0-a15d-a07699ce7b54": {
+      "uuid": "6264d8ab-d0dd-41c0-a15d-a07699ce7b54",
+      "name": "Current Task List",
+      "lastUpdated": 1755088200245,
+      "state": "NOT_STARTED"
+    },
+    "103885cc-fb6d-47a8-b874-a1c49fb47fdc": {
+      "uuid": "103885cc-fb6d-47a8-b874-a1c49fb47fdc",
+      "name": "Current Task List",
+      "lastUpdated": 1755088338304,
+      "state": "NOT_STARTED"
+    },
+    "b266b96d-59d8-4096-8516-24402bfcf4ca": {
+      "uuid": "b266b96d-59d8-4096-8516-24402bfcf4ca",
+      "name": "Current Task List",
+      "lastUpdated": 1755098540839,
+      "state": "NOT_STARTED"
+    },
+    "8c493280-d678-435c-be38-63ed919bf97b": {
+      "uuid": "8c493280-d678-435c-be38-63ed919bf97b",
+      "name": "Current Task List",
+      "lastUpdated": 1755159357771,
+      "state": "COMPLETE"
+    },
+    "b651aa92-a633-434e-82b0-3b3c2668b9d2": {
+      "uuid": "b651aa92-a633-434e-82b0-3b3c2668b9d2",
+      "name": "Analyze Current Environment Confusion",
+      "lastUpdated": 1755108293168,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "dd31652a-7338-4853-8353-6e71727a4363": {
+      "uuid": "dd31652a-7338-4853-8353-6e71727a4363",
+      "name": "Design Project Type Detection System",
+      "lastUpdated": 1755108505327,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "05d51071-9c3c-4a0c-a6f5-3aad4885ccd6": {
+      "uuid": "05d51071-9c3c-4a0c-a6f5-3aad4885ccd6",
+      "name": "Create Environment Management Architecture",
+      "lastUpdated": 1755108664956,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "9e8ff2e8-99a6-456b-8bdb-97f02ca698be": {
+      "uuid": "9e8ff2e8-99a6-456b-8bdb-97f02ca698be",
+      "name": "Refactor E2B Template Selection",
+      "lastUpdated": 1755108699326,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "b16a13e3-35bc-4a5b-9744-1b52b009ab0a": {
+      "uuid": "b16a13e3-35bc-4a5b-9744-1b52b009ab0a",
+      "name": "Redesign Preview System",
+      "lastUpdated": 1755109171441,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "4269f0ef-59a5-4e67-a71e-b95ffb71298d": {
+      "uuid": "4269f0ef-59a5-4e67-a71e-b95ffb71298d",
+      "name": "Create Environment-Specific Action Runners",
+      "lastUpdated": 1755109341924,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "62041dea-c280-48bc-ae69-ed0aeca9b181": {
+      "uuid": "62041dea-c280-48bc-ae69-ed0aeca9b181",
+      "name": "Update Workbench Store Integration",
+      "lastUpdated": 1755108942400,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "c8f41acd-4220-4b0f-a03e-a132f7439d4f": {
+      "uuid": "c8f41acd-4220-4b0f-a03e-a132f7439d4f",
+      "name": "Create Vanilla/Legacy E2B Template",
+      "lastUpdated": 1755109412983,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "eea36f7c-554a-4816-9bc3-241bda1dd873": {
+      "uuid": "eea36f7c-554a-4816-9bc3-241bda1dd873",
+      "name": "Implement Backward Compatibility",
+      "lastUpdated": 1755113284795,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "01f260cb-34de-4240-940c-7f8767088b44": {
+      "uuid": "01f260cb-34de-4240-940c-7f8767088b44",
+      "name": "Test and Validate All Environments",
+      "lastUpdated": 1755113382915,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "056eb3e0-f415-4eee-a24e-51e7d7b6ea57": {
+      "uuid": "056eb3e0-f415-4eee-a24e-51e7d7b6ea57",
+      "name": "Remove Legacy Preview System Code",
+      "lastUpdated": 1755115317879,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "087fe9b5-993f-4616-9b80-c969ceaaf749": {
+      "uuid": "087fe9b5-993f-4616-9b80-c969ceaaf749",
+      "name": "Clean Up Old Variant Detection Logic",
+      "lastUpdated": 1755115488468,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "da44dfd3-b8bf-487b-8eb5-80644092b15c": {
+      "uuid": "da44dfd3-b8bf-487b-8eb5-80644092b15c",
+      "name": "Remove Deprecated Workbench Methods",
+      "lastUpdated": 1755115488475,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "77cb8f30-dc9a-4c8f-9d37-534ec67f3b31": {
+      "uuid": "77cb8f30-dc9a-4c8f-9d37-534ec67f3b31",
+      "name": "Clean Up Old Action Runner Logic",
+      "lastUpdated": 1755115488481,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "3a6211d8-b736-433c-a5a6-501578a1fcfa": {
+      "uuid": "3a6211d8-b736-433c-a5a6-501578a1fcfa",
+      "name": "Remove Legacy Template Selection Code",
+      "lastUpdated": 1755115488489,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "7b494e8e-0cdd-462b-ac11-1454344b0285": {
+      "uuid": "7b494e8e-0cdd-462b-ac11-1454344b0285",
+      "name": "Update Import Statements",
+      "lastUpdated": 1755115488495,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "27b6b120-bf6f-4025-95c1-42f2cb6557d9": {
+      "uuid": "27b6b120-bf6f-4025-95c1-42f2cb6557d9",
+      "name": "Integrate New Action Runners",
+      "lastUpdated": 1755116424716,
+      "state": "CANCELLED",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "def2fdbd-c841-4133-8312-4b84849d0ce2": {
+      "uuid": "def2fdbd-c841-4133-8312-4b84849d0ce2",
+      "name": "Remove Unused Dead Code",
+      "lastUpdated": 1755116348308,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "69b7e8fb-6c6d-44ad-9367-5ab6517e822d": {
+      "uuid": "69b7e8fb-6c6d-44ad-9367-5ab6517e822d",
+      "name": "Simplify Architecture",
+      "lastUpdated": 1755116424712,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "728add57-2fb3-40f2-9a81-5de02c05aa75": {
+      "uuid": "728add57-2fb3-40f2-9a81-5de02c05aa75",
+      "name": "Analyze Current TldrawCanvas Implementation",
+      "lastUpdated": 1755118071063,
+      "state": "CANCELLED",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "5b398fbe-9ceb-4e55-9cbe-e1aa8030dd1b": {
+      "uuid": "5b398fbe-9ceb-4e55-9cbe-e1aa8030dd1b",
+      "name": "Reimplement TldrawCanvas with Environment System",
+      "lastUpdated": 1755118071067,
+      "state": "CANCELLED",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "67f062c8-4cdc-41c5-b3e1-48da6482ea88": {
+      "uuid": "67f062c8-4cdc-41c5-b3e1-48da6482ea88",
+      "name": "Update Preview Shape Creation Logic",
+      "lastUpdated": 1755118071068,
+      "state": "CANCELLED",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "f03f9d53-1b9a-4572-ad82-fbe08e612c9e": {
+      "uuid": "f03f9d53-1b9a-4572-ad82-fbe08e612c9e",
+      "name": "Test New TldrawCanvas Implementation",
+      "lastUpdated": 1755118071069,
+      "state": "CANCELLED",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "0bbdafa5-071e-420e-9d00-90fcc2db695b": {
+      "uuid": "0bbdafa5-071e-420e-9d00-90fcc2db695b",
+      "name": "Reimplement Workbench Store",
+      "lastUpdated": 1755117721408,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "179f36b4-8f95-4ac5-b3c8-dc88d607a994": {
+      "uuid": "179f36b4-8f95-4ac5-b3c8-dc88d607a994",
+      "name": "Reimplement Action Runner",
+      "lastUpdated": 1755117820938,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "2a2dc272-3c7d-41ca-a495-7fd731c27b07": {
+      "uuid": "2a2dc272-3c7d-41ca-a495-7fd731c27b07",
+      "name": "Reimplement Preview System",
+      "lastUpdated": 1755117841159,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "99423764-adc8-4737-ad89-4fbbd5895318": {
+      "uuid": "99423764-adc8-4737-ad89-4fbbd5895318",
+      "name": "Update Files Store Integration",
+      "lastUpdated": 1755117853506,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "367ecbfa-0e0f-446b-b13e-dd4c176890ae": {
+      "uuid": "367ecbfa-0e0f-446b-b13e-dd4c176890ae",
+      "name": "Reimplement TldrawCanvas",
+      "lastUpdated": 1755118003523,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "25b02b03-9609-443f-ba1b-f2ceb953f62c": {
+      "uuid": "25b02b03-9609-443f-ba1b-f2ceb953f62c",
+      "name": "Test Complete Integration",
+      "lastUpdated": 1755118058642,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "ba328774-3f90-45d5-9fa4-afc97ad49f23": {
+      "uuid": "ba328774-3f90-45d5-9fa4-afc97ad49f23",
+      "name": "Reimplement TldrawCanvas with Environment Library",
+      "lastUpdated": 1755159152716,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "a514efa7-fb37-4b94-bb05-a4ad71257d14": {
+      "uuid": "a514efa7-fb37-4b94-bb05-a4ad71257d14",
+      "name": "Extract Preview Shape Creation Logic",
+      "lastUpdated": 1755159739501,
+      "state": "COMPLETE",
+      "parentTask": "8c493280-d678-435c-be38-63ed919bf97b"
+    },
+    "25a334a4-5ab9-42e2-a1d5-77e678b1f867": {
+      "uuid": "25a334a4-5ab9-42e2-a1d5-77e678b1f867",
+      "name": "Current Task List",
+      "lastUpdated": 1755165708191,
+      "state": "NOT_STARTED"
+    },
+    "ba47e294-b45d-4fd3-9527-c84912e97e90": {
+      "uuid": "ba47e294-b45d-4fd3-9527-c84912e97e90",
+      "name": "Create project type system",
+      "lastUpdated": 1755165860230,
+      "state": "COMPLETE",
+      "parentTask": "25a334a4-5ab9-42e2-a1d5-77e678b1f867"
+    },
+    "22c958b0-1b82-40ea-807a-2ee472338f3b": {
+      "uuid": "22c958b0-1b82-40ea-807a-2ee472338f3b",
+      "name": "Restructure workbench.ts",
+      "lastUpdated": 1755166029644,
+      "state": "COMPLETE",
+      "parentTask": "25a334a4-5ab9-42e2-a1d5-77e678b1f867"
+    },
+    "b9852b7a-eda7-4c90-8b18-8e9847da8a41": {
+      "uuid": "b9852b7a-eda7-4c90-8b18-8e9847da8a41",
+      "name": "Simplify TldrawCanvas.tsx",
+      "lastUpdated": 1755166148589,
+      "state": "COMPLETE",
+      "parentTask": "25a334a4-5ab9-42e2-a1d5-77e678b1f867"
+    },
+    "e8d5696f-1660-46ec-aa11-da1c1f5878bc": {
+      "uuid": "e8d5696f-1660-46ec-aa11-da1c1f5878bc",
+      "name": "Update PreviewsStore",
+      "lastUpdated": 1755166224561,
+      "state": "COMPLETE",
+      "parentTask": "25a334a4-5ab9-42e2-a1d5-77e678b1f867"
+    },
+    "decdae29-b92a-42b1-a549-2b3633726c9c": {
+      "uuid": "decdae29-b92a-42b1-a549-2b3633726c9c",
+      "name": "Test the restructured system",
+      "lastUpdated": 1755166346676,
+      "state": "COMPLETE",
+      "parentTask": "25a334a4-5ab9-42e2-a1d5-77e678b1f867"
+    },
+    "3536fd2e-db60-42bc-a744-4f66009631d7": {
+      "uuid": "3536fd2e-db60-42bc-a744-4f66009631d7",
+      "name": "Current Task List",
+      "lastUpdated": 1755235376889,
+      "state": "NOT_STARTED"
+    },
+    "0593a417-c6be-4a2f-b307-d70748eb3e58": {
+      "uuid": "0593a417-c6be-4a2f-b307-d70748eb3e58",
+      "name": "Current Task List",
+      "lastUpdated": 1755250947109,
+      "state": "NOT_STARTED"
+    },
+    "9627f008-9f85-480d-939c-6160f598cf0d": {
+      "uuid": "9627f008-9f85-480d-939c-6160f598cf0d",
+      "name": "Current Task List",
+      "lastUpdated": 1755270729662,
+      "state": "NOT_STARTED"
+    },
+    "92659b2f-2c50-4940-9893-9a48f4bdb7f9": {
+      "uuid": "92659b2f-2c50-4940-9893-9a48f4bdb7f9",
+      "name": "Add completion tracking to ActionRunner",
+      "lastUpdated": 1755270792495,
+      "state": "COMPLETE",
+      "parentTask": "9627f008-9f85-480d-939c-6160f598cf0d"
+    },
+    "93e1bf33-f4a2-4976-a3f1-514ed00ddc74": {
+      "uuid": "93e1bf33-f4a2-4976-a3f1-514ed00ddc74",
+      "name": "Update workbench store for action completion coordination",
+      "lastUpdated": 1755270871680,
+      "state": "COMPLETE",
+      "parentTask": "9627f008-9f85-480d-939c-6160f598cf0d"
+    },
+    "c844533e-297f-4aee-a47c-3ca4f3b638f4": {
+      "uuid": "c844533e-297f-4aee-a47c-3ca4f3b638f4",
+      "name": "Coordinate chat onFinish with action completion",
+      "lastUpdated": 1755270917008,
+      "state": "COMPLETE",
+      "parentTask": "9627f008-9f85-480d-939c-6160f598cf0d"
+    },
+    "1b84d319-2ea7-4596-b65d-f06a0d5d8f85": {
+      "uuid": "1b84d319-2ea7-4596-b65d-f06a0d5d8f85",
+      "name": "Add UI indicators for operation completion",
+      "lastUpdated": 1755271995245,
+      "state": "COMPLETE",
+      "parentTask": "9627f008-9f85-480d-939c-6160f598cf0d"
+    },
+    "4825b00e-4440-4171-90db-5799b84d2894": {
+      "uuid": "4825b00e-4440-4171-90db-5799b84d2894",
+      "name": "Current Task List",
+      "lastUpdated": 1755273308006,
+      "state": "NOT_STARTED"
+    },
+    "3601b4df-a0c2-4838-8efd-dc743e39a347": {
+      "uuid": "3601b4df-a0c2-4838-8efd-dc743e39a347",
+      "name": "Current Task List",
+      "lastUpdated": 1755276915173,
+      "state": "NOT_STARTED"
+    }
+  }
+}

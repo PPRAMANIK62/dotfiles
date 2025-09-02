@@ -1,0 +1,9 @@
+{
+  "uuid": "c4c12bf6-b5e1-432e-a03d-253dd3fae703",
+  "name": "Create practice templates",
+  "description": "Set up C++ practice files with boilerplate code and function signatures for each problem",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755840751116,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,9 @@
+{
+  "uuid": "1b84d319-2ea7-4596-b65d-f06a0d5d8f85",
+  "name": "Add UI indicators for operation completion",
+  "description": "Update UI to show loading state until all file operations are complete",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755271995245,
+  "lastUpdatedBy": "AGENT"
+}

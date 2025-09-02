@@ -1,0 +1,16 @@
+{
+  "uuid": "cae251a3-3338-4fc8-88f6-f8881b7ebc6b",
+  "name": "Current Task List",
+  "description": "Root task for conversation __NEW_AGENT__",
+  "state": "NOT_STARTED",
+  "subTasks": [
+    "078e213d-8eba-4241-96c4-62ee6ad088e4",
+    "cd1dade6-2814-4e73-aad6-54df978b19bd",
+    "3ffe79f1-85f0-4cbb-a5b1-bf7260ffa6af",
+    "2a1630f0-0aff-4013-b082-3d41fb2521e9",
+    "40d6d673-bc9a-4c02-b016-1ae2e709b298",
+    "7d29b065-082c-4ffd-b323-95f94e0079ac"
+  ],
+  "lastUpdated": 1754978877135,
+  "lastUpdatedBy": "USER"
+}

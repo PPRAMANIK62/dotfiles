@@ -1,0 +1,9 @@
+{
+  "uuid": "ba328774-3f90-45d5-9fa4-afc97ad49f23",
+  "name": "Reimplement TldrawCanvas with Environment Library",
+  "description": "Completely rewrite TldrawCanvas.tsx to use the environment separation library instead of manual variant detection and mixed logic",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755159152716,
+  "lastUpdatedBy": "AGENT"
+}

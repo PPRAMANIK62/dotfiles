@@ -1,0 +1,9 @@
+{
+  "uuid": "728add57-2fb3-40f2-9a81-5de02c05aa75",
+  "name": "Analyze Current TldrawCanvas Implementation",
+  "description": "Understand the current implementation and identify what needs to be changed to use the new environment system",
+  "state": "CANCELLED",
+  "subTasks": [],
+  "lastUpdated": 1755118071063,
+  "lastUpdatedBy": "AGENT"
+}

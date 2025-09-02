@@ -1,0 +1,9 @@
+{
+  "uuid": "da44dfd3-b8bf-487b-8eb5-80644092b15c",
+  "name": "Remove Deprecated Workbench Methods",
+  "description": "Remove deprecated methods in workbench store that have been replaced by environment-based approaches",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755115488475,
+  "lastUpdatedBy": "AGENT"
+}

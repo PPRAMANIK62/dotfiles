@@ -1,0 +1,9 @@
+{
+  "uuid": "22c958b0-1b82-40ea-807a-2ee472338f3b",
+  "name": "Restructure workbench.ts",
+  "description": "Clean up workbench store by removing mixed logic, hard-coded project IDs, and variant-specific code. Add project type detection and delegation to managers",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755166029644,
+  "lastUpdatedBy": "AGENT"
+}

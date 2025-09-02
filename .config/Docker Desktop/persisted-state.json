@@ -1,0 +1,7 @@
+{
+	"cloud.hasUserAcknowledgedBetaDialog": false,
+	"cloud.hasUserAcknowledgedReleaseDialog": false,
+	"dockerAI.lastDefaultModel": "Gordon",
+	"dockerAI.threads": {},
+	"update.hasDismissedUpdateBanner": false
+}

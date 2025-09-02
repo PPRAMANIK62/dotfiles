@@ -1,0 +1,9 @@
+{
+  "uuid": "d295261b-d9e3-4acd-9321-297668c69149",
+  "name": "Update React template preview.ts",
+  "description": "Apply animation controls changes to e2b-templates/react/.storybook/preview.ts",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754887902306,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,9 @@
+{
+  "uuid": "7d29b065-082c-4ffd-b323-95f94e0079ac",
+  "name": "Test Hot Reload System",
+  "description": "Test the complete hot reload system to ensure smooth updates work reliably across different iframe types and fallback gracefully when needed.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754979333046,
+  "lastUpdatedBy": "AGENT"
+}

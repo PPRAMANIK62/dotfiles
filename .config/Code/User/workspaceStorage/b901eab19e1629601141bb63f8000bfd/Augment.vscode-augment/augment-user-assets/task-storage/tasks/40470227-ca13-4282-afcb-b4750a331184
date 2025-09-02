@@ -1,0 +1,9 @@
+{
+  "uuid": "40470227-ca13-4282-afcb-b4750a331184",
+  "name": "Create directory structure",
+  "description": "Set up solutions/, study/, and practice/ directories with proper organization",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755840294413,
+  "lastUpdatedBy": "AGENT"
+}

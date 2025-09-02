@@ -1,0 +1,32 @@
+{
+  "data": [
+    { "D": "6-12.co.uk", "CAT": "Business And Industrial" },
+    { "D": "1-000-000.com" },
+    {
+      "D": "3-04.com",
+      "C": "Stowmarket",
+      "CAT": "Business And Industrial",
+      "ST": "SFK",
+      "CO": "GB",
+      "Z": "IP14"
+    },
+    {
+      "D": ".icecom",
+      "CN": "Ice Limited",
+      "C": "Surbiton",
+      "CAT": "Business And Industrial",
+      "ST": "SRY",
+      "CO": "GB",
+      "Z": "KT5"
+    },
+    {
+      "D": "6-2.co.uk",
+      "CN": "Evegate Publishing Ltd",
+      "C": "Lydden",
+      "CAT": "Art And Entertainment",
+      "ST": "KEN",
+      "CO": "GB",
+      "Z": "CT15"
+    }
+  ]
+}

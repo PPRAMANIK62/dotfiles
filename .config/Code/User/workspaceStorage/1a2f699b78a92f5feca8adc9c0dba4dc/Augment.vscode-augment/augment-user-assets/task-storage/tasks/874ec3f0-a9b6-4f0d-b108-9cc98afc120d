@@ -1,0 +1,9 @@
+{
+  "uuid": "874ec3f0-a9b6-4f0d-b108-9cc98afc120d",
+  "name": "Fix animation config null check bug",
+  "description": "Fix the issue where animations don't update if config is not null but has falsy properties. The current check `if (!config)` is too strict and prevents initialization when config exists but has falsy values.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754755266428,
+  "lastUpdatedBy": "AGENT"
+}

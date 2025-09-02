@@ -1,0 +1,9 @@
+{
+  "uuid": "7510fd19-97b2-4384-98df-7e1ec954bd00",
+  "name": "Complete Top K Elements pattern",
+  "description": "Implement heap-based problems for finding top k elements, including kth largest, top k frequent, and merge k sorted lists",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755842471456,
+  "lastUpdatedBy": "USER"
+}

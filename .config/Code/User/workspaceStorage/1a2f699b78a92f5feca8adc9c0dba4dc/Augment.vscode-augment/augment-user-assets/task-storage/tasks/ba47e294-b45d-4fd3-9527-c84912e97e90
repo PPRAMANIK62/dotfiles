@@ -1,0 +1,9 @@
+{
+  "uuid": "ba47e294-b45d-4fd3-9527-c84912e97e90",
+  "name": "Create project type system",
+  "description": "Create the project type detection system with enums, interfaces, and project managers to separate different project environments",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755165860230,
+  "lastUpdatedBy": "AGENT"
+}

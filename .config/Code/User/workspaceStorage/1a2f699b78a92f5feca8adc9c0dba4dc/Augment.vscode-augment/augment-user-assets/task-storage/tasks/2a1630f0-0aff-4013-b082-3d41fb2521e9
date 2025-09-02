@@ -1,0 +1,9 @@
+{
+  "uuid": "2a1630f0-0aff-4013-b082-3d41fb2521e9",
+  "name": "Enhance PostMessage Communication",
+  "description": "Add new message types and handlers for hot reload communication between parent window and iframes to enable seamless content updates.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754979098949,
+  "lastUpdatedBy": "AGENT"
+}

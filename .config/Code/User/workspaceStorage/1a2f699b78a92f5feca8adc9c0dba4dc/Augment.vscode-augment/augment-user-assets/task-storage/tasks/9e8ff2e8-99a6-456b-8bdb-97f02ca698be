@@ -1,0 +1,9 @@
+{
+  "uuid": "9e8ff2e8-99a6-456b-8bdb-97f02ca698be",
+  "name": "Refactor E2B Template Selection",
+  "description": "Replace hardcoded project ID logic with proper project type detection for E2B template selection",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755108699326,
+  "lastUpdatedBy": "AGENT"
+}

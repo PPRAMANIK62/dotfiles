@@ -1,0 +1,1247 @@
+# Structural Design Patterns
+
+Structural patterns deal with object composition and relationships between entities. They help ensure that if one part of a system changes, the entire structure doesn't need to change.
+
+## Table of Contents
+
+1. [Adapter Pattern](#adapter-pattern)
+2. [Bridge Pattern](#bridge-pattern)
+3. [Composite Pattern](#composite-pattern)
+4. [Decorator Pattern](#decorator-pattern)
+5. [Facade Pattern](#facade-pattern)
+6. [Flyweight Pattern](#flyweight-pattern)
+7. [Proxy Pattern](#proxy-pattern)
+
+---
+
+## Adapter Pattern
+
+### Definition and Purpose
+
+The Adapter pattern allows incompatible interfaces to work together. It acts as a bridge between two incompatible interfaces.
+
+### Problem it Solves
+
+- Need to use an existing class with an incompatible interface
+- Want to create a reusable class that cooperates with unrelated classes
+- Legacy code integration with new systems
+
+### Implementation
+
+```typescript
+// Target interface (what client expects)
+interface MediaPlayer {
+  play(audioType: string, fileName: string): Promise<void>;
+  getSupportedFormats(): string[];
+}
+
+// Adaptee (existing incompatible interface)
+interface AdvancedMediaPlayer {
+  playVlc(fileName: string): Promise<void>;
+  playMp4(fileName: string): Promise<void>;
+  getPlayerInfo(): string;
+}
+
+class VlcPlayer implements AdvancedMediaPlayer {
+  public async playVlc(fileName: string): Promise<void> {
+    console.log(`Playing VLC file: ${fileName}`);
+    // Simulate async playback
+    await new Promise((resolve) => setTimeout(resolve, 1000));
+    console.log(`VLC playback completed: ${fileName}`);
+  }
+
+  public async playMp4(fileName: string): Promise<void> {
+    throw new Error("VLC player doesn't support MP4 format");
+  }
+
+  public getPlayerInfo(): string {
+    return "VLC Media Player v3.0";
+  }
+}
+
+class Mp4Player implements AdvancedMediaPlayer {
+  public async playVlc(fileName: string): Promise<void> {
+    throw new Error("MP4 player doesn't support VLC format");
+  }
+
+  public async playMp4(fileName: string): Promise<void> {
+    console.log(`Playing MP4 file: ${fileName}`);
+    // Simulate async playback
+    await new Promise((resolve) => setTimeout(resolve, 800));
+    console.log(`MP4 playback completed: ${fileName}`);
+  }
+
+  public getPlayerInfo(): string {
+    return "MP4 Player v2.1";
+  }
+}
+
+// Additional legacy player
+class FlvPlayer {
+  public playFlv(fileName: string): void {
+    console.log(`Playing FLV file: ${fileName}`);
+  }
+
+  public getVersion(): string {
+    return "FLV Player v1.5";
+  }
+}
+
+// Adapter
+class MediaAdapter implements MediaPlayer {
+  private advancedPlayer: AdvancedMediaPlayer | null = null;
+  private flvPlayer: FlvPlayer | null = null;
+
+  constructor(private audioType: string) {
+    this.setupPlayer(audioType.toLowerCase());
+  }
+
+  private setupPlayer(audioType: string): void {
+    switch (audioType) {
+      case "vlc":
+        this.advancedPlayer = new VlcPlayer();
+        break;
+      case "mp4":
+        this.advancedPlayer = new Mp4Player();
+        break;
+      case "flv":
+        this.flvPlayer = new FlvPlayer();
+        break;
+      default:
+        throw new Error(`Unsupported audio type: ${audioType}`);
+    }
+  }
+
+  public async play(audioType: string, fileName: string): Promise<void> {
+    const type = audioType.toLowerCase();
+
+    try {
+      if (type === "vlc" && this.advancedPlayer) {
+        await this.advancedPlayer.playVlc(fileName);
+      } else if (type === "mp4" && this.advancedPlayer) {
+        await this.advancedPlayer.playMp4(fileName);
+      } else if (type === "flv" && this.flvPlayer) {
+        this.flvPlayer.playFlv(fileName);
+      } else {
+        throw new Error(`Cannot play ${audioType} format`);
+      }
+    } catch (error) {
+      console.error(`Playback error: ${error}`);
+      throw error;
+    }
+  }
+
+  public getSupportedFormats(): string[] {
+    if (this.advancedPlayer instanceof VlcPlayer) {
+      return ["vlc"];
+    } else if (this.advancedPlayer instanceof Mp4Player) {
+      return ["mp4"];
+    } else if (this.flvPlayer) {
+      return ["flv"];
+    }
+    return [];
+  }
+}
+
+// Client
+class AudioPlayer implements MediaPlayer {
+  private adapters: Map<string, MediaAdapter> = new Map();
+
+  public async play(audioType: string, fileName: string): Promise<void> {
+    const type = audioType.toLowerCase();
+
+    if (type === "mp3") {
+      console.log(`Playing MP3 file: ${fileName}`);
+      // Native MP3 support
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      console.log(`MP3 playback completed: ${fileName}`);
+    } else {
+      try {
+        let adapter = this.adapters.get(type);
+        if (!adapter) {
+          adapter = new MediaAdapter(type);
+          this.adapters.set(type, adapter);
+        }
+        await adapter.play(type, fileName);
+      } catch (error) {
+        console.error(`Failed to play ${fileName}: ${error}`);
+        throw error;
+      }
+    }
+  }
+
+  public getSupportedFormats(): string[] {
+    const formats = ["mp3"];
+    this.adapters.forEach((adapter, type) => {
+      formats.push(...adapter.getSupportedFormats());
+    });
+    return [...new Set(formats)]; // Remove duplicates
+  }
+}
+
+// Modern TypeScript approach with function adapters
+type PlayFunction = (fileName: string) => Promise<void> | void;
+
+class ModernMediaAdapter {
+  private playerMap: Map<string, PlayFunction> = new Map();
+
+  constructor() {
+    this.setupPlayers();
+  }
+
+  private setupPlayers(): void {
+    // Adapt different player interfaces to a common function signature
+    const vlcPlayer = new VlcPlayer();
+    const mp4Player = new Mp4Player();
+    const flvPlayer = new FlvPlayer();
+
+    this.playerMap.set("vlc", (fileName: string) =>
+      vlcPlayer.playVlc(fileName)
+    );
+    this.playerMap.set("mp4", (fileName: string) =>
+      mp4Player.playMp4(fileName)
+    );
+    this.playerMap.set("flv", (fileName: string) =>
+      flvPlayer.playFlv(fileName)
+    );
+    this.playerMap.set("mp3", (fileName: string) => {
+      console.log(`Playing MP3: ${fileName}`);
+    });
+  }
+
+  public async play(format: string, fileName: string): Promise<void> {
+    const player = this.playerMap.get(format.toLowerCase());
+    if (!player) {
+      throw new Error(`Unsupported format: ${format}`);
+    }
+
+    const result = player(fileName);
+    if (result instanceof Promise) {
+      await result;
+    }
+  }
+
+  public getSupportedFormats(): string[] {
+    return Array.from(this.playerMap.keys());
+  }
+}
+
+// Usage
+async function demonstrateAdapter() {
+  const player = new AudioPlayer();
+
+  try {
+    await player.play("mp3", "song.mp3");
+    await player.play("vlc", "movie.vlc");
+    await player.play("mp4", "video.mp4");
+    await player.play("flv", "animation.flv");
+
+    console.log("Supported formats:", player.getSupportedFormats());
+  } catch (error) {
+    console.error("Playback failed:", error);
+  }
+
+  // Modern approach
+  const modernAdapter = new ModernMediaAdapter();
+  console.log(
+    "\nModern adapter supported formats:",
+    modernAdapter.getSupportedFormats()
+  );
+
+  await modernAdapter.play("mp3", "modern_song.mp3");
+  await modernAdapter.play("vlc", "modern_movie.vlc");
+}
+
+// demonstrateAdapter();
+```
+
+### When to Use
+
+- Legacy system integration
+- Third-party library integration
+- Interface incompatibility issues
+- Wrapper for existing functionality
+
+### Pros and Cons
+
+**Pros:**
+
+- Allows incompatible classes to work together
+- Promotes code reuse
+- Separates interface conversion from business logic
+
+**Cons:**
+
+- Increases code complexity
+- Additional layer of abstraction
+
+### Real-world Examples
+
+- `java.util.Arrays.asList()`
+- `java.io.InputStreamReader`
+- Database drivers (JDBC adapters)
+- Spring Framework's adapters
+
+### Interview Questions
+
+1. **Q: Difference between Adapter and Facade?**
+   A: Adapter makes incompatible interfaces compatible; Facade provides simplified interface to complex subsystem.
+
+2. **Q: When would you use Adapter pattern?**
+   A: When integrating legacy code, third-party libraries, or when interfaces are incompatible.
+
+---
+
+## Bridge Pattern
+
+### Definition and Purpose
+
+Bridge pattern separates an abstraction from its implementation, allowing both to vary independently.
+
+### Problem it Solves
+
+- Want to avoid permanent binding between abstraction and implementation
+- Need to share implementation among multiple objects
+- Want to extend abstractions and implementations independently
+
+### Implementation
+
+```typescript
+// Implementation interface
+interface DrawingAPI {
+  drawCircle(x: number, y: number, radius: number): void;
+  drawRectangle(x: number, y: number, width: number, height: number): void;
+  drawLine(x1: number, y1: number, x2: number, y2: number): void;
+  setColor(color: string): void;
+  getAPIName(): string;
+}
+
+// Concrete implementations
+class CanvasDrawingAPI implements DrawingAPI {
+  private color: string = "black";
+  private canvas: HTMLCanvasElement | null = null;
+
+  constructor(canvasId?: string) {
+    if (typeof document !== "undefined" && canvasId) {
+      this.canvas = document.getElementById(canvasId) as HTMLCanvasElement;
+    }
+  }
+
+  public drawCircle(x: number, y: number, radius: number): void {
+    console.log(
+      `Canvas API: Drawing circle at (${x}, ${y}) with radius ${radius} in ${this.color}`
+    );
+    // In a real implementation, you would draw on the actual canvas
+    if (this.canvas) {
+      const ctx = this.canvas.getContext("2d");
+      if (ctx) {
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.arc(x, y, radius, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+    }
+  }
+
+  public drawRectangle(
+    x: number,
+    y: number,
+    width: number,
+    height: number
+  ): void {
+    console.log(
+      `Canvas API: Drawing rectangle at (${x}, ${y}) with size ${width}x${height} in ${this.color}`
+    );
+    if (this.canvas) {
+      const ctx = this.canvas.getContext("2d");
+      if (ctx) {
+        ctx.fillStyle = this.color;
+        ctx.fillRect(x, y, width, height);
+      }
+    }
+  }
+
+  public drawLine(x1: number, y1: number, x2: number, y2: number): void {
+    console.log(
+      `Canvas API: Drawing line from (${x1}, ${y1}) to (${x2}, ${y2}) in ${this.color}`
+    );
+    if (this.canvas) {
+      const ctx = this.canvas.getContext("2d");
+      if (ctx) {
+        ctx.strokeStyle = this.color;
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+        ctx.stroke();
+      }
+    }
+  }
+
+  public setColor(color: string): void {
+    this.color = color;
+  }
+
+  public getAPIName(): string {
+    return "Canvas Drawing API";
+  }
+}
+
+class SVGDrawingAPI implements DrawingAPI {
+  private color: string = "black";
+  private svgElements: string[] = [];
+
+  public drawCircle(x: number, y: number, radius: number): void {
+    console.log(
+      `SVG API: Drawing circle at (${x}, ${y}) with radius ${radius} in ${this.color}`
+    );
+    const svgCircle = `<circle cx="${x}" cy="${y}" r="${radius}" fill="${this.color}" />`;
+    this.svgElements.push(svgCircle);
+  }
+
+  public drawRectangle(
+    x: number,
+    y: number,
+    width: number,
+    height: number
+  ): void {
+    console.log(
+      `SVG API: Drawing rectangle at (${x}, ${y}) with size ${width}x${height} in ${this.color}`
+    );
+    const svgRect = `<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${this.color}" />`;
+    this.svgElements.push(svgRect);
+  }
+
+  public drawLine(x1: number, y1: number, x2: number, y2: number): void {
+    console.log(
+      `SVG API: Drawing line from (${x1}, ${y1}) to (${x2}, ${y2}) in ${this.color}`
+    );
+    const svgLine = `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${this.color}" />`;
+    this.svgElements.push(svgLine);
+  }
+
+  public setColor(color: string): void {
+    this.color = color;
+  }
+
+  public getAPIName(): string {
+    return "SVG Drawing API";
+  }
+
+  public getSVG(): string {
+    return `<svg xmlns="http://www.w3.org/2000/svg">\n${this.svgElements.join(
+      "\n"
+    )}\n</svg>`;
+  }
+}
+
+class ConsoleDrawingAPI implements DrawingAPI {
+  private color: string = "black";
+
+  public drawCircle(x: number, y: number, radius: number): void {
+    console.log(
+      `Console API: ○ Circle at (${x}, ${y}) radius=${radius} color=${this.color}`
+    );
+  }
+
+  public drawRectangle(
+    x: number,
+    y: number,
+    width: number,
+    height: number
+  ): void {
+    console.log(
+      `Console API: □ Rectangle at (${x}, ${y}) size=${width}x${height} color=${this.color}`
+    );
+  }
+
+  public drawLine(x: number, y: number, x2: number, y2: number): void {
+    console.log(
+      `Console API: ─ Line from (${x}, ${y}) to (${x2}, ${y2}) color=${this.color}`
+    );
+  }
+
+  public setColor(color: string): void {
+    this.color = color;
+  }
+
+  public getAPIName(): string {
+    return "Console Drawing API";
+  }
+}
+
+// Abstraction
+abstract class Shape {
+  protected drawingAPI: DrawingAPI;
+  protected color: string = "black";
+
+  constructor(drawingAPI: DrawingAPI) {
+    this.drawingAPI = drawingAPI;
+  }
+
+  public abstract draw(): void;
+  public abstract resize(factor: number): void;
+  public abstract move(deltaX: number, deltaY: number): void;
+
+  public setColor(color: string): void {
+    this.color = color;
+    this.drawingAPI.setColor(color);
+  }
+
+  public getDrawingAPI(): string {
+    return this.drawingAPI.getAPIName();
+  }
+}
+
+// Refined abstractions
+class CircleShape extends Shape {
+  private x: number;
+  private y: number;
+  private radius: number;
+
+  constructor(x: number, y: number, radius: number, drawingAPI: DrawingAPI) {
+    super(drawingAPI);
+    this.x = x;
+    this.y = y;
+    this.radius = radius;
+  }
+
+  public draw(): void {
+    this.drawingAPI.drawCircle(this.x, this.y, this.radius);
+  }
+
+  public resize(factor: number): void {
+    this.radius *= factor;
+    console.log(
+      `Circle resized by factor ${factor}, new radius: ${this.radius}`
+    );
+  }
+
+  public move(deltaX: number, deltaY: number): void {
+    this.x += deltaX;
+    this.y += deltaY;
+    console.log(`Circle moved to (${this.x}, ${this.y})`);
+  }
+
+  public getArea(): number {
+    return Math.PI * this.radius * this.radius;
+  }
+}
+
+class RectangleShape extends Shape {
+  private x: number;
+  private y: number;
+  private width: number;
+  private height: number;
+
+  constructor(
+    x: number,
+    y: number,
+    width: number,
+    height: number,
+    drawingAPI: DrawingAPI
+  ) {
+    super(drawingAPI);
+    this.x = x;
+    this.y = y;
+    this.width = width;
+    this.height = height;
+  }
+
+  public draw(): void {
+    this.drawingAPI.drawRectangle(this.x, this.y, this.width, this.height);
+  }
+
+  public resize(factor: number): void {
+    this.width *= factor;
+    this.height *= factor;
+    console.log(
+      `Rectangle resized by factor ${factor}, new size: ${this.width}x${this.height}`
+    );
+  }
+
+  public move(deltaX: number, deltaY: number): void {
+    this.x += deltaX;
+    this.y += deltaY;
+    console.log(`Rectangle moved to (${this.x}, ${this.y})`);
+  }
+
+  public getArea(): number {
+    return this.width * this.height;
+  }
+}
+
+// Usage
+function demonstrateBridge() {
+  // Create different drawing implementations
+  const canvasAPI = new CanvasDrawingAPI("myCanvas");
+  const svgAPI = new SVGDrawingAPI();
+  const consoleAPI = new ConsoleDrawingAPI();
+
+  // Create shapes with different drawing implementations
+  const canvasCircle = new CircleShape(50, 50, 25, canvasAPI);
+  const svgCircle = new CircleShape(100, 100, 30, svgAPI);
+  const consoleRectangle = new RectangleShape(10, 10, 40, 20, consoleAPI);
+
+  // Set colors and draw
+  canvasCircle.setColor("red");
+  canvasCircle.draw();
+  canvasCircle.resize(1.5);
+  canvasCircle.draw();
+
+  svgCircle.setColor("blue");
+  svgCircle.draw();
+  svgCircle.move(20, 20);
+  svgCircle.draw();
+
+  consoleRectangle.setColor("green");
+  consoleRectangle.draw();
+  consoleRectangle.resize(2);
+  consoleRectangle.draw();
+
+  // Show API information
+  console.log(`Canvas circle uses: ${canvasCircle.getDrawingAPI()}`);
+  console.log(`SVG circle uses: ${svgCircle.getDrawingAPI()}`);
+  console.log(`Console rectangle uses: ${consoleRectangle.getDrawingAPI()}`);
+
+  // Get SVG output
+  if (svgAPI instanceof SVGDrawingAPI) {
+    console.log("Generated SVG:", svgAPI.getSVG());
+  }
+}
+
+// demonstrateBridge();
+```
+
+### When to Use
+
+- Want to avoid compile-time binding between abstraction and implementation
+- Need to share implementation among multiple objects
+- Changes in implementation shouldn't impact clients
+- Platform-specific implementations
+
+### Pros and Cons
+
+**Pros:**
+
+- Decouples interface and implementation
+- Improved extensibility
+- Implementation details hidden from clients
+- Platform independence
+
+**Cons:**
+
+- Increases complexity
+- Additional indirection
+
+### Real-world Examples
+
+- JDBC drivers
+- Device drivers
+- GUI frameworks (AWT/Swing)
+- Database abstraction layers
+
+### Interview Questions
+
+1. **Q: How does Bridge differ from Adapter?**
+   A: Bridge separates abstraction from implementation; Adapter makes incompatible interfaces work together.
+
+2. **Q: When would you choose Bridge over inheritance?**
+   A: When you want to avoid explosion of classes and need runtime binding between abstraction and implementation.
+
+---
+
+## Composite Pattern
+
+### Definition and Purpose
+
+Composite pattern composes objects into tree structures to represent part-whole hierarchies. It lets clients treat individual objects and compositions uniformly.
+
+### Problem it Solves
+
+- Need to represent part-whole hierarchies
+- Want clients to ignore difference between compositions and individual objects
+- Tree-like structures with uniform treatment
+
+### Implementation
+
+```java
+// Component interface
+interface FileSystemComponent {
+    void showDetails();
+    default void add(FileSystemComponent component) {
+        throw new UnsupportedOperationException();
+    }
+    default void remove(FileSystemComponent component) {
+        throw new UnsupportedOperationException();
+    }
+}
+
+// Leaf
+class File implements FileSystemComponent {
+    private String name;
+    private long size;
+
+    public File(String name, long size) {
+        this.name = name;
+        this.size = size;
+    }
+
+    public void showDetails() {
+        System.out.println("File: " + name + " (" + size + " bytes)");
+    }
+}
+
+// Composite
+class Directory implements FileSystemComponent {
+    private String name;
+    private List<FileSystemComponent> components = new ArrayList<>();
+
+    public Directory(String name) {
+        this.name = name;
+    }
+
+    public void add(FileSystemComponent component) {
+        components.add(component);
+    }
+
+    public void remove(FileSystemComponent component) {
+        components.remove(component);
+    }
+
+    public void showDetails() {
+        System.out.println("Directory: " + name);
+        for (FileSystemComponent component : components) {
+            component.showDetails();
+        }
+    }
+}
+
+// Usage
+Directory root = new Directory("root");
+Directory home = new Directory("home");
+Directory user = new Directory("user");
+
+File file1 = new File("document.txt", 1024);
+File file2 = new File("photo.jpg", 2048);
+
+user.add(file1);
+user.add(file2);
+home.add(user);
+root.add(home);
+
+root.showDetails();
+```
+
+### When to Use
+
+- Represent part-whole hierarchies
+- Want uniform treatment of individual and composite objects
+- Tree structures (file systems, UI components, organizational charts)
+
+### Pros and Cons
+
+**Pros:**
+
+- Simplifies client code
+- Easy to add new component types
+- Flexible tree structures
+
+**Cons:**
+
+- Can make design overly general
+- Difficult to restrict component types
+
+### Real-world Examples
+
+- File system structures
+- GUI component hierarchies (Swing/AWT)
+- Organization charts
+- Menu systems
+
+### Interview Questions
+
+1. **Q: How does Composite pattern help with tree structures?**
+   A: It allows uniform treatment of leaf and composite nodes, simplifying client code.
+
+2. **Q: What's the key benefit of Composite pattern?**
+   A: Clients can treat individual objects and compositions uniformly.
+
+---
+
+## Decorator Pattern
+
+### Definition and Purpose
+
+Decorator pattern attaches additional responsibilities to objects dynamically. It provides a flexible alternative to subclassing for extending functionality.
+
+### Problem it Solves
+
+- Need to add responsibilities to objects dynamically
+- Extension by subclassing is impractical
+- Want to add features without altering structure
+
+### Implementation
+
+```java
+// Component interface
+interface Coffee {
+    double getCost();
+    String getDescription();
+}
+
+// Concrete component
+class SimpleCoffee implements Coffee {
+    public double getCost() {
+        return 2.0;
+    }
+
+    public String getDescription() {
+        return "Simple coffee";
+    }
+}
+
+// Base decorator
+abstract class CoffeeDecorator implements Coffee {
+    protected Coffee coffee;
+
+    public CoffeeDecorator(Coffee coffee) {
+        this.coffee = coffee;
+    }
+
+    public double getCost() {
+        return coffee.getCost();
+    }
+
+    public String getDescription() {
+        return coffee.getDescription();
+    }
+}
+
+// Concrete decorators
+class MilkDecorator extends CoffeeDecorator {
+    public MilkDecorator(Coffee coffee) {
+        super(coffee);
+    }
+
+    public double getCost() {
+        return super.getCost() + 0.5;
+    }
+
+    public String getDescription() {
+        return super.getDescription() + ", milk";
+    }
+}
+
+class SugarDecorator extends CoffeeDecorator {
+    public SugarDecorator(Coffee coffee) {
+        super(coffee);
+    }
+
+    public double getCost() {
+        return super.getCost() + 0.2;
+    }
+
+    public String getDescription() {
+        return super.getDescription() + ", sugar";
+    }
+}
+
+// Usage
+Coffee coffee = new SimpleCoffee();
+coffee = new MilkDecorator(coffee);
+coffee = new SugarDecorator(coffee);
+System.out.println(coffee.getDescription() + " costs $" + coffee.getCost());
+```
+
+### When to Use
+
+- Add responsibilities to objects dynamically
+- Extension by subclassing is impractical
+- Want to add features without altering structure
+- Multiple optional features that can be combined
+
+### Pros and Cons
+
+**Pros:**
+
+- More flexible than inheritance
+- Responsibilities can be added/removed at runtime
+- Avoids feature-laden classes high up in hierarchy
+
+**Cons:**
+
+- Can result in many small objects
+- Decorators and components aren't identical
+- Complex to configure
+
+### Real-world Examples
+
+- Java I/O streams (`BufferedReader`, `FileReader`)
+- GUI component decorators
+- Web request/response filters
+- Caching decorators
+
+### Interview Questions
+
+1. **Q: How does Decorator differ from inheritance?**
+   A: Decorator adds behavior at runtime; inheritance adds behavior at compile time.
+
+2. **Q: When would you use Decorator over subclassing?**
+   A: When you need dynamic behavior addition or have many optional features.
+
+---
+
+## Facade Pattern
+
+### Definition and Purpose
+
+Facade pattern provides a unified interface to a set of interfaces in a subsystem. It defines a higher-level interface that makes the subsystem easier to use.
+
+### Problem it Solves
+
+- Complex subsystem with many interfaces
+- Want to provide simple interface to complex functionality
+- Decouple clients from subsystem components
+
+### Implementation
+
+```java
+// Subsystem classes
+class CPU {
+    public void freeze() { System.out.println("CPU frozen"); }
+    public void jump(long position) { System.out.println("CPU jumped to " + position); }
+    public void execute() { System.out.println("CPU executing"); }
+}
+
+class Memory {
+    public void load(long position, byte[] data) {
+        System.out.println("Memory loaded at " + position);
+    }
+}
+
+class HardDrive {
+    public byte[] read(long lba, int size) {
+        System.out.println("HardDrive read " + size + " bytes from " + lba);
+        return new byte[size];
+    }
+}
+
+// Facade
+class ComputerFacade {
+    private CPU cpu;
+    private Memory memory;
+    private HardDrive hardDrive;
+
+    public ComputerFacade() {
+        this.cpu = new CPU();
+        this.memory = new Memory();
+        this.hardDrive = new HardDrive();
+    }
+
+    public void start() {
+        cpu.freeze();
+        memory.load(0, hardDrive.read(0, 1024));
+        cpu.jump(0);
+        cpu.execute();
+        System.out.println("Computer started successfully!");
+    }
+}
+
+// Client
+public class Client {
+    public static void main(String[] args) {
+        ComputerFacade computer = new ComputerFacade();
+        computer.start(); // Simple interface to complex subsystem
+    }
+}
+```
+
+### When to Use
+
+- Provide simple interface to complex subsystem
+- Layer your subsystems
+- Decouple clients from subsystem components
+- Wrap poorly designed APIs
+
+### Pros and Cons
+
+**Pros:**
+
+- Simplifies interface to complex subsystem
+- Promotes loose coupling
+- Easier to use and understand
+
+**Cons:**
+
+- Can become a god object
+- May limit access to advanced features
+
+### Real-world Examples
+
+- Database access layers
+- API wrappers
+- Service layers in enterprise applications
+- Framework facades (Spring's JdbcTemplate)
+
+### Interview Questions
+
+1. **Q: How does Facade differ from Adapter?**
+   A: Facade simplifies interface to complex subsystem; Adapter makes incompatible interfaces compatible.
+
+2. **Q: Can Facade limit functionality?**
+   A: Yes, it may hide advanced features for the sake of simplicity.
+
+---
+
+## Flyweight Pattern
+
+### Definition and Purpose
+
+Flyweight pattern minimizes memory usage by sharing efficiently among similar objects. It separates intrinsic (shared) state from extrinsic (context-specific) state.
+
+### Problem it Solves
+
+- Large numbers of similar objects consume too much memory
+- Object creation is expensive
+- Most object state can be made extrinsic
+
+### Implementation
+
+```java
+// Flyweight interface
+interface TreeType {
+    void render(int x, int y, String color);
+}
+
+// Concrete flyweight
+class TreeTypeFlyweight implements TreeType {
+    private String name;
+    private String sprite; // Intrinsic state
+
+    public TreeTypeFlyweight(String name, String sprite) {
+        this.name = name;
+        this.sprite = sprite;
+    }
+
+    public void render(int x, int y, String color) {
+        System.out.println("Rendering " + name + " tree at (" + x + "," + y + ") with color " + color);
+    }
+}
+
+// Flyweight factory
+class TreeTypeFactory {
+    private static Map<String, TreeType> treeTypes = new HashMap<>();
+
+    public static TreeType getTreeType(String name, String sprite) {
+        TreeType treeType = treeTypes.get(name);
+        if (treeType == null) {
+            treeType = new TreeTypeFlyweight(name, sprite);
+            treeTypes.put(name, treeType);
+            System.out.println("Created new tree type: " + name);
+        }
+        return treeType;
+    }
+
+    public static int getCreatedTreeTypesCount() {
+        return treeTypes.size();
+    }
+}
+
+// Context
+class Tree {
+    private int x, y; // Extrinsic state
+    private String color; // Extrinsic state
+    private TreeType treeType; // Reference to flyweight
+
+    public Tree(int x, int y, String color, TreeType treeType) {
+        this.x = x;
+        this.y = y;
+        this.color = color;
+        this.treeType = treeType;
+    }
+
+    public void render() {
+        treeType.render(x, y, color);
+    }
+}
+
+// Forest (client)
+class Forest {
+    private List<Tree> trees = new ArrayList<>();
+
+    public void plantTree(int x, int y, String name, String color, String sprite) {
+        TreeType type = TreeTypeFactory.getTreeType(name, sprite);
+        Tree tree = new Tree(x, y, color, type);
+        trees.add(tree);
+    }
+
+    public void render() {
+        for (Tree tree : trees) {
+            tree.render();
+        }
+    }
+}
+```
+
+### When to Use
+
+- Application uses large numbers of similar objects
+- Storage costs are high due to object quantity
+- Most object state can be made extrinsic
+- Object groups can be replaced by few shared objects
+
+### Pros and Cons
+
+**Pros:**
+
+- Reduces memory consumption
+- Improves performance with large object numbers
+- Centralizes state management
+
+**Cons:**
+
+- Increases complexity
+- May introduce runtime costs for calculating extrinsic state
+
+### Real-world Examples
+
+- Text editors (character objects)
+- Game development (particle systems, terrain)
+- String pools in programming languages
+- GUI component libraries
+
+### Interview Questions
+
+1. **Q: What's the difference between intrinsic and extrinsic state?**
+   A: Intrinsic state is shared among flyweights; extrinsic state is passed as parameters.
+
+2. **Q: When would you use Flyweight pattern?**
+   A: When you have many similar objects consuming too much memory.
+
+---
+
+## Proxy Pattern
+
+### Definition and Purpose
+
+Proxy pattern provides a placeholder or surrogate for another object to control access to it.
+
+### Problem it Solves
+
+- Control access to another object
+- Add additional behavior when accessing an object
+- Lazy initialization, access control, caching, logging
+
+### Implementation
+
+```java
+// Subject interface
+interface Image {
+    void display();
+}
+
+// Real subject
+class RealImage implements Image {
+    private String filename;
+
+    public RealImage(String filename) {
+        this.filename = filename;
+        loadFromDisk();
+    }
+
+    private void loadFromDisk() {
+        System.out.println("Loading image: " + filename);
+    }
+
+    public void display() {
+        System.out.println("Displaying image: " + filename);
+    }
+}
+
+// Proxy
+class ProxyImage implements Image {
+    private RealImage realImage;
+    private String filename;
+
+    public ProxyImage(String filename) {
+        this.filename = filename;
+    }
+
+    public void display() {
+        if (realImage == null) {
+            realImage = new RealImage(filename); // Lazy loading
+        }
+        realImage.display();
+    }
+}
+
+// Client
+public class Client {
+    public static void main(String[] args) {
+        Image image = new ProxyImage("photo.jpg");
+
+        // Image loaded only when needed
+        image.display(); // Loading + Displaying
+        image.display(); // Only displaying
+    }
+}
+```
+
+### Types of Proxies
+
+1. **Virtual Proxy**: Lazy initialization
+2. **Protection Proxy**: Access control
+3. **Remote Proxy**: Remote object access
+4. **Caching Proxy**: Cache results
+
+### When to Use
+
+- Expensive object creation (virtual proxy)
+- Access control needed (protection proxy)
+- Remote object access (remote proxy)
+- Caching expensive operations (caching proxy)
+
+### Pros and Cons
+
+**Pros:**
+
+- Controls access to service object
+- Manages service object lifecycle
+- Works even if service object isn't ready
+- Open/Closed Principle
+
+**Cons:**
+
+- Increases complexity
+- Response delay possible
+
+### Real-world Examples
+
+- Java RMI (Remote Method Invocation)
+- Hibernate lazy loading
+- Spring AOP proxies
+- CDN (Content Delivery Network)
+
+### Interview Questions
+
+1. **Q: What are different types of proxies?**
+   A: Virtual (lazy loading), Protection (access control), Remote (remote access), Caching (cache results).
+
+2. **Q: How does Proxy differ from Decorator?**
+   A: Proxy controls access to object; Decorator adds new behavior to object.
+
+---
+
+## Summary
+
+Structural patterns help organize and compose objects and classes:
+
+- **Adapter**: Makes incompatible interfaces work together
+- **Bridge**: Separates abstraction from implementation
+- **Composite**: Treats individual and composite objects uniformly
+- **Decorator**: Adds behavior dynamically
+- **Facade**: Provides simple interface to complex subsystem
+- **Flyweight**: Shares objects efficiently to save memory
+- **Proxy**: Controls access to another object
+
+Choose based on your specific composition and relationship needs.

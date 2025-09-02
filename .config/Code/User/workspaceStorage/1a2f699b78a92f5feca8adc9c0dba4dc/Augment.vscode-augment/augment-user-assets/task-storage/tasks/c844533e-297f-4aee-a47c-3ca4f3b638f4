@@ -1,0 +1,9 @@
+{
+  "uuid": "c844533e-297f-4aee-a47c-3ca4f3b638f4",
+  "name": "Coordinate chat onFinish with action completion",
+  "description": "Modify chat component to wait for all actions to complete before marking chat as truly finished",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755270917008,
+  "lastUpdatedBy": "AGENT"
+}

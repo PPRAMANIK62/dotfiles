@@ -1,0 +1,9 @@
+{
+  "uuid": "367ecbfa-0e0f-446b-b13e-dd4c176890ae",
+  "name": "Reimplement TldrawCanvas",
+  "description": "Rewrite TldrawCanvas to use the new environment system for preview shapes and project management",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755118003523,
+  "lastUpdatedBy": "AGENT"
+}

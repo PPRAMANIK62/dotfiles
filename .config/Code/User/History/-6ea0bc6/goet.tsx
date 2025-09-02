@@ -1,0 +1,362 @@
+import type { Editor, IndexKey } from "tldraw";
+
+import { useStore } from "@nanostores/react";
+import { useEffect, useRef, useState } from "react";
+import { createShapeId, DefaultColorThemePalette, DefaultDashStyle, DefaultFontStyle, Tldraw, toRichText } from "tldraw";
+import "tldraw/tldraw.css";
+
+import { selectedElementStore, selectionModeStore } from "~/lib/stores/selection";
+import { getProjectIdFromUrl } from "~/utils/projectUtils";
+
+import { customShapeUtils } from "./shapes";
+import { customTools } from "./tools";
+import { components, customAssetUrls, customUiOverrides } from "./ui/customizations";
+import { setGlobalEditor } from "./ui/Preview";
+import { loadProjectData, saveProjectData } from "./utils/persistence";
+import { OverlayPrompt } from "./OverlayPrompt";
+
+// Services and handlers
+import { PreviewShapeService } from "./services/PreviewShapeService";
+import { EditorEventHandler } from "./handlers/EditorEventHandler";
+import { KeyboardHandler } from "./handlers/KeyboardHandler";
+import { CritiqueService } from "./services/CritiqueService";
+
+type TldrawCanvasProps = {
+  onMount?: (editor: Editor) => void;
+  onSelectionChange?: (selectedShapes: any[]) => void;
+  isDemo?: boolean;
+  onNodeSelect?: (nodeId: string | null) => void;
+  _sendMessage?: (message: string) => void;
+  _isStreaming?: boolean;
+  initialDimensions?: { width: number; height: number } | null;
+  projectData?: any;
+  onDataChange?: (data: any) => void;
+};
+
+DefaultColorThemePalette.darkMode.grey.solid = '#000000';
+DefaultDashStyle.setDefaultValue('solid');
+DefaultFontStyle.setDefaultValue('mono');
+
+export function TldrawCanvas({
+  onMount,
+  onSelectionChange,
+  onNodeSelect,
+  _sendMessage: __sendMessage,
+  _isStreaming: __isStreaming,
+  projectData,
+  initialDimensions,
+  onDataChange,
+}: TldrawCanvasProps) {
+  const selectionMode = useStore(selectionModeStore.selectionType);
+  const selectedElement = useStore(selectedElementStore.element);
+
+  const [_promptPosition, setPromptPosition] = useState<{ x: number; y: number } | null>(null);
+  const [editor, setEditor] = useState<Editor | null>(null);
+  const [currentProjectId, setCurrentProjectId] = useState<string | null>(null);
+  const [overlayPrompt, setOverlayPrompt] = useState<{
+    x: number;
+    y: number;
+    type: 'spot_edit' | 'animate';
+    nodeId: string;
+    configId?: string;
+    elementId?: string;
+  } | null>(null);
+  const canvasRef = useRef<HTMLDivElement>(null);
+
+  // Handle keyboard events for creating prompt shapes
+  useEffect(() => {
+    if (!editor) return;
+
+    const keyboardHandler = new KeyboardHandler(editor);
+    return keyboardHandler.setupKeyboardEvents();
+  }, [editor]);
+
+  // track project changes to reset canvas when switching projects
+  useEffect(() => {
+    const projectId = getProjectIdFromUrl();
+
+    if (projectId !== currentProjectId) {
+      setCurrentProjectId(projectId);
+
+      // clear the editor when project changes to force a reset
+      if (editor && projectId !== currentProjectId) {
+        editor.store.clear();
+      }
+    }
+  }, [currentProjectId, editor]);
+
+  // function to update prompt position based on current selection
+  const updatePromptPosition = () => {
+    if (!selectionMode) {
+      setPromptPosition(null);
+      return;
+    }
+
+    // prioritize preview element selection over tldraw shape selection
+    if (selectedElement) {
+      // use position from preview element selection
+      const position = {
+        x: selectedElement.position.x + selectedElement.position.width / 3,
+        y: selectedElement.position.y + 120,
+      };
+      setPromptPosition(position);
+      return;
+    }
+    if (editor) {
+      const selectedShapes = editor.getSelectedShapes();
+      if (selectedShapes.length === 0) {
+        setPromptPosition(null);
+        return;
+      }
+
+      const shape = selectedShapes[0];
+      const bounds = editor.getShapePageBounds(shape);
+
+      if (bounds) {
+        const position = {
+          x: bounds.x + bounds.w / 2,
+          y: bounds.y + 120,
+        };
+        setPromptPosition(position);
+      }
+    }
+  };
+
+  // effect to handle prompt positioning when selection mode or element changes
+  useEffect(() => {
+    updatePromptPosition();
+    if ((selectionMode === "animate" || selectionMode === "spot_edit") && selectedElement && canvasRef.current && editor) {
+      // Check if we have a selected PreviewShape
+      const selectedShapes = editor.getSelectedShapes();
+      const selectedPreviewShape = selectedShapes.find(shape => shape.type === "preview");
+
+      let overlayX, overlayY;
+
+      if (selectedPreviewShape) {
+        // Use PreviewShape coordinates (TLDraw page coordinates)
+        const shapeX = selectedPreviewShape.x + (selectedPreviewShape.props as any).w / 2;
+        const shapeY = selectedPreviewShape.y + (selectedPreviewShape.props as any).h;
+        const screenPoint = editor.pageToScreen({ x: shapeX, y: shapeY });
+
+        overlayX = screenPoint.x - 160; // Center the prompt box
+        overlayY = screenPoint.y - 60; // Position above the shape
+      } else {
+        // Use iframe element coordinates (need to convert properly)
+        const pageX = selectedElement.position.x + selectedElement.position.width / 2;
+        const pageY = selectedElement.position.y + selectedElement.position.height;
+        const screenPoint = editor.pageToScreen({ x: pageX, y: pageY });
+
+        overlayX = screenPoint.x;
+        overlayY = screenPoint.y + 30;
+      }
+
+      setOverlayPrompt({
+        x: overlayX,
+        y: overlayY,
+        type: selectionMode,
+        nodeId: selectedElement.nodeId || "unknown",
+        configId: selectedElement.configId || "unknown",
+        elementId: selectedElement.elementId || "unknown",
+      });
+    } else {
+      setOverlayPrompt(null);
+    }
+  }, [selectionMode, selectedElement, editor]);
+
+  const handleMount = (editor: Editor) => {
+    setEditor(editor);
+    setGlobalEditor(editor);
+
+    editor.user.updateUserPreferences({
+      colorScheme: "dark",
+    });
+
+    // load initial project data if provided
+    if (projectData) {
+      const shapes = loadProjectData(projectData);
+      if (shapes.length > 0) {
+        editor.createShapes(shapes);
+      }
+    }
+
+    // Initialize services
+    const previewShapeService = new PreviewShapeService(editor, initialDimensions);
+    const eventHandler = new EditorEventHandler(editor, onSelectionChange, onNodeSelect, onDataChange, updatePromptPosition);
+    const critiqueService = new CritiqueService(editor);
+
+    // Setup preview shapes with one-time initialization
+    const { cleanup } = previewShapeService.setupOneTimeInitialization();
+
+    // Setup critique functionality
+    critiqueService.setupCritiqueFunction();
+
+    // Store cleanup function
+    (editor as any)._fiddleCleanup = cleanup;
+
+    // Track previous shapes for duplication detection
+    let previousShapes = editor.getCurrentPageShapes();
+
+    editor.on("change", () => {
+      eventHandler.handleSelectionChange();
+      eventHandler.handleDataChange();
+
+      // Check for shape duplication
+      const currentShapes = editor.getCurrentPageShapes();
+      const newShapes = currentShapes.filter(shape =>
+        !previousShapes.some(prevShape => prevShape.id === shape.id)
+      );
+
+      if (newShapes.length > 0) {
+        // Check if we have multiple shapes of the same type (indicating duplication)
+        const shapeTypeCounts = currentShapes.reduce((counts, shape) => {
+          counts[shape.type] = (counts[shape.type] || 0) + 1;
+          return counts;
+        }, {} as Record<string, number>);
+
+        const isDuplication = newShapes.some(newShape => {
+          const isNotExcluded = newShape.type !== "prompt"
+            && newShape.type !== "animatePrompt"
+            && newShape.type !== "spotEditPrompt";
+
+          // If we have multiple shapes of the same type and this is not an excluded type
+          const hasMultipleOfSameType = shapeTypeCounts[newShape.type] > 1;
+
+          const isDuplicate = isNotExcluded && hasMultipleOfSameType;
+
+          return isDuplicate;
+        });
+
+        if (isDuplication) {
+          // Import eventBus dynamically to avoid circular dependencies
+          import("~/lib/events/eventBus").then(({ eventBus, eventTypes }) => {
+            eventBus.emit(eventTypes.FRAME_DUPLICATED);
+          });
+        }
+      }
+
+      // Update previous shapes for next comparison
+      previousShapes = currentShapes;
+    });
+
+    // Add triggerCritique function to window for PromptShape to call
+    (window as any).triggerCritique = async (promptType: string, question: string) => {
+      if (!editor) return;
+
+      // Get selected shapes for screenshot
+      const selectedShapes = editor.getSelectedShapes();
+      if (selectedShapes.length === 0) return;
+
+      try {
+        // Capture screenshot of selected shapes
+        const bounds = editor.getSelectionPageBounds();
+        if (!bounds) return;
+
+        const maxSize = 800;
+        const scale = Math.min(1, maxSize / bounds.width, maxSize / bounds.height);
+
+        const { blob } = await editor.toImage(selectedShapes, {
+          scale,
+          background: true,
+          format: "png",
+        });
+
+        if (!blob) return;
+
+        // Convert blob to base64
+        const reader = new FileReader();
+        reader.onload = async () => {
+          const base64Image = reader.result as string;
+
+          // Create text shape for streaming response
+          const responseShapeId = createShapeId('critique-response');
+          const textShapeProps = {
+            color: "white",
+            size: "m",
+            richText: toRichText('Thinking...')
+          };
+
+          editor.createShape({
+            id: responseShapeId,
+            typeName: "shape" as const,
+            type: "text",
+            x: bounds.x + bounds.w + 60,
+            y: bounds.y,
+            rotation: 0,
+            index: "a1" as any,
+            parentId: "page:page" as any,
+            isLocked: false,
+            opacity: 1,
+            meta: {},
+            props: textShapeProps,
+          });
+
+          // Call the make-real API with streaming
+          const response = await fetch('/api/make-real', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              image: base64Image,
+              text: question,
+              promptType,
+              previousPreviews: [],
+              theme: "light",
+            }),
+          });
+
+          if (response.ok) {
+            // Handle JSON response
+            const result = await response.json() as any;
+            editor.updateShape({
+              id: responseShapeId,
+              type: "text",
+              props: {
+                ...textShapeProps,
+                w: 200,
+                richText: toRichText(result.text || "No response received")
+              },
+            });
+          }
+
+          // Remove the prompt shape
+          const shapeManager = new ShapeManager(editor);
+          shapeManager.removePromptShapes();
+        };
+        reader.readAsDataURL(blob);
+      } catch (error) {
+        console.error('Error triggering critique:', error);
+      }
+    };
+
+    onMount?.(editor);
+  };
+
+  return (
+    <div ref={canvasRef} className="w-full h-full relative">
+      <Tldraw
+        shapeUtils={customShapeUtils}
+        tools={customTools}
+        components={components}
+        overrides={customUiOverrides}
+        assetUrls={customAssetUrls}
+        onMount={handleMount}
+        // persistenceKey={currentProjectId ? `fiddle-canvas-v2-${currentProjectId}` : "fiddle-canvas-v2-default"}
+        className="w-full h-full"
+      />
+
+      {/* Overlay prompt input - positioned absolutely above everything */}
+      {overlayPrompt && (
+        <OverlayPrompt
+          x={overlayPrompt.x}
+          y={overlayPrompt.y}
+          type={overlayPrompt.type}
+          nodeId={overlayPrompt.nodeId}
+          configId={overlayPrompt.configId}
+          elementId={overlayPrompt.elementId}
+          onClose={() => setOverlayPrompt(null)}
+        />
+      )}
+    </div>
+  );
+}

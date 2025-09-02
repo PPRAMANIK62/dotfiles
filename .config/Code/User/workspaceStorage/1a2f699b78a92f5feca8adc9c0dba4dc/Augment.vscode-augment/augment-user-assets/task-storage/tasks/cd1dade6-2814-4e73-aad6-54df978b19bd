@@ -1,0 +1,9 @@
+{
+  "uuid": "cd1dade6-2814-4e73-aad6-54df978b19bd",
+  "name": "Enhance Preview Component",
+  "description": "Replace the harsh reload mechanism in Preview.tsx with a progressive hot reload system that tries hot reload → soft reload → harsh reload as fallbacks.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754979008349,
+  "lastUpdatedBy": "AGENT"
+}

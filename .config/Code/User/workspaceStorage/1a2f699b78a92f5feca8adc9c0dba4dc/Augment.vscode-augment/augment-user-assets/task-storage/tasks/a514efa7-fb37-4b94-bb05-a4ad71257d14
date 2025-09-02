@@ -1,0 +1,9 @@
+{
+  "uuid": "a514efa7-fb37-4b94-bb05-a4ad71257d14",
+  "name": "Extract Preview Shape Creation Logic",
+  "description": "Create separate modules for preview shape creation to reduce TldrawCanvas file size",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755159739501,
+  "lastUpdatedBy": "AGENT"
+}

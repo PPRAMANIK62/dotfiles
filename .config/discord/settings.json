@@ -1,0 +1,14 @@
+{
+  "SKIP_HOST_UPDATE": true,
+  "offloadAdmControls": true,
+  "chromiumSwitches": {},
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": false,
+  "WINDOW_BOUNDS": {
+    "x": 184,
+    "y": 97,
+    "width": 1280,
+    "height": 720
+  },
+  "BACKGROUND_COLOR": "#121214"
+}

@@ -1,0 +1,509 @@
+{
+    "entries": [
+        [
+            "patterns/01-array.md",
+            {
+                "mtime": 1754853980055,
+                "name": "2d7f627065459a45d2bbdb7aadaffd7a4f9455be4e6fc464c0ecc81ad4300666"
+            }
+        ],
+        [
+            "patterns/02-backtracking.md",
+            {
+                "mtime": 1754853332960,
+                "name": "438790a0252dd5fc0e2d0f13ec643c71a0ad9c10e8107fa7aba18d9904d76b98"
+            }
+        ],
+        [
+            "patterns/03-dp.md",
+            {
+                "mtime": 1754853454139,
+                "name": "a3f15c890c9158dd66a6edddad102912814ab66c4b55831e5a55360726b46e9e"
+            }
+        ],
+        [
+            "patterns/04-pointers.md",
+            {
+                "mtime": 1754853549801,
+                "name": "2776bc8e81c1d46a6e7e507b415916c4d589313ae885722ef1c3c8b9ed3f339b"
+            }
+        ],
+        [
+            "patterns/05-graph.md",
+            {
+                "mtime": 1755839375508,
+                "name": "13b76c2e34dd90578090b3ec09629042524a1287a5730ebc49a4b4a9fbd9fabd"
+            }
+        ],
+        [
+            "patterns/06-k-way-merge.md",
+            {
+                "mtime": 1755839468134,
+                "name": "3e4613a487ea21232963f5b4999085f5e6f3615be4b1f7013f484a2583477cd3"
+            }
+        ],
+        [
+            "patterns/07-binary-search.md",
+            {
+                "mtime": 1755839524644,
+                "name": "d5854b5b9df3e4d9f637745ecd6dd8e49e5dc5b028c7f22125a160aec675c7db"
+            }
+        ],
+        [
+            "patterns/08-slidinng-window.md",
+            {
+                "mtime": 1755839562976,
+                "name": "44cdf197ae3be1bb4192e498194786a088da9193eba682b8a398fc31841235c6"
+            }
+        ],
+        [
+            "patterns/09-top-k-elements.md",
+            {
+                "mtime": 1755839604634,
+                "name": "c23e74bbf97818f0579b45dd879608e33c365f48b71d689474bea9d8f2d245c0"
+            }
+        ],
+        [
+            "patterns/10-topological-short.md",
+            {
+                "mtime": 1755839731091,
+                "name": "04dd6179d5b87516ca5f7da74e0c2f351f9a89dec8083d426db1fd8af1b987c2"
+            }
+        ],
+        [
+            "patterns/11-bfs-dfs.md",
+            {
+                "mtime": 1755839762592,
+                "name": "a4140457a6dab455cbe9e3e127d85697cee746bf67391ca9c211eb3ef87a5bc3"
+            }
+        ],
+        [
+            "patterns/12-two-pointers.md",
+            {
+                "mtime": 1755839794753,
+                "name": "118c19ab98325a6955a7f83eb39eaf1d03cd949ac979125b8e0b6f156b9760a4"
+            }
+        ],
+        [
+            "solutions/01-array/01_maximum_subarray_sum.cpp",
+            {
+                "mtime": 1755840317644,
+                "name": "3a0d7143d9abd5dc336a636a88fc38def48175672c0d80dcf2c81990140e65d8"
+            }
+        ],
+        [
+            "solutions/01-array/02_merge_sorted_arrays.cpp",
+            {
+                "mtime": 1755840342708,
+                "name": "01d805646db8616eec01490acd072057873a580a19f217ddb5a8bab4876a1d32"
+            }
+        ],
+        [
+            "solutions/01-array/03_rotate_array.cpp",
+            {
+                "mtime": 1755840369174,
+                "name": "c1d21bef9aee5e1609050166a3a9f10bcbcc0bec61a065ef4dc724ef1f4cbff9"
+            }
+        ],
+        [
+            "solutions/01-array/04_two_sum.cpp",
+            {
+                "mtime": 1755840402137,
+                "name": "056a0031c94e4d5cd7a2bcbfc62b372ba74eba8f2146f1a292373e45bf4b7d0f"
+            }
+        ],
+        [
+            "solutions/01-array/05_move_zeros.cpp",
+            {
+                "mtime": 1755840437764,
+                "name": "ffd6c2a28bfb15c1bb821832af02e972ff2b380f9f825865cc4e61e305010653"
+            }
+        ],
+        [
+            "solutions/01-array/06_contains_duplicate.cpp",
+            {
+                "mtime": 1755840474002,
+                "name": "69e60407b610f96d4ad23c51bfc9375f763d7daf6ce24b4fd80e6a5f5fee0dd8"
+            }
+        ],
+        [
+            "solutions/01-array/07_product_except_self.cpp",
+            {
+                "mtime": 1755840509857,
+                "name": "39e745fda94de7e88497abc709b817bebb863d7a0f5701ee55e9b37d8ba09cde"
+            }
+        ],
+        [
+            "practice/01-array/01_maximum_subarray_sum.cpp",
+            {
+                "mtime": 1755840605796,
+                "name": "c25dbe0258bd81ee691368288932861ccb111e83f7561d5499be7e460800bd79"
+            }
+        ],
+        [
+            "practice/01-array/02_merge_sorted_arrays.cpp",
+            {
+                "mtime": 1755840625973,
+                "name": "1c163718af5fdc4b6f92f0e42d4e80e731e62b37307a53486ab47e280f8421e6"
+            }
+        ],
+        [
+            "practice/01-array/03_rotate_array.cpp",
+            {
+                "mtime": 1755840643366,
+                "name": "2d85b07c82bb9185c6aa1955f1afd31adb4da9eb190c66c42116239d1510c3f9"
+            }
+        ],
+        [
+            "practice/01-array/04_two_sum.cpp",
+            {
+                "mtime": 1755840659479,
+                "name": "35f939737e395b915336d163a6880b82d646b36761b81f4e27a9b17c40be3912"
+            }
+        ],
+        [
+            "practice/01-array/05_move_zeros.cpp",
+            {
+                "mtime": 1755840673956,
+                "name": "65a239f719129d901b59114c731f19a62f5d35fd4bb3ca2ef968868749ca5ca5"
+            }
+        ],
+        [
+            "practice/01-array/06_contains_duplicate.cpp",
+            {
+                "mtime": 1755840691002,
+                "name": "c342ed4c9af94e7168790c89ca98ad0dadc921115e7d6c8a65f4579d44e5a5b6"
+            }
+        ],
+        [
+            "practice/01-array/07_product_except_self.cpp",
+            {
+                "mtime": 1755840710049,
+                "name": "398d970900a82d61881b01920d663f809a9973f5be473e187b5f818bf902ac0e"
+            }
+        ],
+        [
+            "test_runner.cpp",
+            {
+                "mtime": 1755844845727,
+                "name": "ee4d9f409b19015516fe06eaa8e5e079c3d0316453f0abd36cfece9b29076055"
+            }
+        ],
+        [
+            "README.md",
+            {
+                "mtime": 1755844134979,
+                "name": "3942c42c4f564418777de7e48ab31f29b51d267ee7c3dbd4891340b05b4b0ad9"
+            }
+        ],
+        [
+            "solutions/08-sliding-window/01_max_sum_subarray_k.cpp",
+            {
+                "mtime": 1755840825149,
+                "name": "2799fa9b23f0563a8210c2dfdc85f28862d151bc935798488e943889e85e8570"
+            }
+        ],
+        [
+            "solutions/08-sliding-window/02_longest_substring_no_repeat.cpp",
+            {
+                "mtime": 1755840860881,
+                "name": "49e89820494c2573a3d42f5484542b65d10c74a06df5719a097348f1a7df4eb4"
+            }
+        ],
+        [
+            "solutions/08-sliding-window/03_minimum_window_substring.cpp",
+            {
+                "mtime": 1755840899386,
+                "name": "94913f152494ea773ad65fa2e6ef2b240376dd7a77db2e0f9315469bb2515ea6"
+            }
+        ],
+        [
+            "practice/08-sliding-window/01_max_sum_subarray_k.cpp",
+            {
+                "mtime": 1755840962539,
+                "name": "b9a851d275b18770cf5f8384adcd006a5041411514ee7651e9ff852f47f0da79"
+            }
+        ],
+        [
+            "practice/08-sliding-window/02_longest_substring_no_repeat.cpp",
+            {
+                "mtime": 1755840980200,
+                "name": "61f166a64853ad70752ea4cd8be16b56988ab6d7ad4ec2fa8e486575ce23c9fc"
+            }
+        ],
+        [
+            "practice/08-sliding-window/03_minimum_window_substring.cpp",
+            {
+                "mtime": 1755841000651,
+                "name": "92062b38e93f013b932203594ebe6d9dcf8fdb67b260af2cc1524010a2ea7dc8"
+            }
+        ],
+        [
+            "solutions/03-dp/01_fibonacci.cpp",
+            {
+                "mtime": 1755841536098,
+                "name": "50279fe4d89f6ebdc4b728448b88cbc976e2d0eefff8ce4b899b954aae7e67ca"
+            }
+        ],
+        [
+            "solutions/03-dp/02_knapsack_01.cpp",
+            {
+                "mtime": 1755841572737,
+                "name": "72155b2c50f837e2269028ac4cf3b6c302c4423d9a329c8984a3a07852d372c1"
+            }
+        ],
+        [
+            "solutions/03-dp/03_longest_increasing_subsequence.cpp",
+            {
+                "mtime": 1755841617899,
+                "name": "a7daadb6f746d26f80da66b310be42edbefeb37f2da6e2c8d0b81a702050c37b"
+            }
+        ],
+        [
+            "solutions/03-dp/04_unique_paths.cpp",
+            {
+                "mtime": 1755841659919,
+                "name": "36610493b9d18f648dc33f29e3476abf22bf1afc97c7602c3f4417bfe88b08ec"
+            }
+        ],
+        [
+            "solutions/03-dp/05_coin_change.cpp",
+            {
+                "mtime": 1755841714960,
+                "name": "182abad603e8f6dfec608314ecc22f0ae392b050c165ce1cbbba0b92773edf42"
+            }
+        ],
+        [
+            "practice/03-dp/01_fibonacci.cpp",
+            {
+                "mtime": 1755841787389,
+                "name": "5c9f64c0e8e930eb20431cdbcad17399ab49ff05694dbd9f5666688d619c2ddd"
+            }
+        ],
+        [
+            "practice/03-dp/02_knapsack_01.cpp",
+            {
+                "mtime": 1755841824544,
+                "name": "de630ae1d4251094e3bad82c4f9e601de4b2a14657e38e35e52c657eeefc5818"
+            }
+        ],
+        [
+            "solutions/12-two-pointers/01_two_sum_sorted.cpp",
+            {
+                "mtime": 1755841881736,
+                "name": "64b05ecd767c1635f6222b19b6228023a739332c3eb01cb8b037f6c9384a0fab"
+            }
+        ],
+        [
+            "solutions/12-two-pointers/02_container_with_most_water.cpp",
+            {
+                "mtime": 1755841922100,
+                "name": "9ffff52b187f3834b28b6cfd37b8ac6c164f00cdb0d61ea7870cae0d4d3f63c2"
+            }
+        ],
+        [
+            "solutions/12-two-pointers/03_valid_palindrome.cpp",
+            {
+                "mtime": 1755841960227,
+                "name": "d4deab49a0766b0ee0e4634eee7b4ddb94c24435fbdad005f09d9e981cb84a5c"
+            }
+        ],
+        [
+            "practice/12-two-pointers/01_two_sum_sorted.cpp",
+            {
+                "mtime": 1755842027003,
+                "name": "c002c065352da859b9b9440886927425fce19ec328d22e23ce360f995b485e98"
+            }
+        ],
+        [
+            "solutions/07-binary-search/01_binary_search_basic.cpp",
+            {
+                "mtime": 1755842073840,
+                "name": "46b92427ce7621c57842ab5bd7258a7bae7f2ec966bb1d112a70570b16245f1c"
+            }
+        ],
+        [
+            "solutions/07-binary-search/02_search_2d_matrix.cpp",
+            {
+                "mtime": 1755842117360,
+                "name": "0942e697d27670079e37c26b00911000b42f0b211bf360a0af7c4001376225b7"
+            }
+        ],
+        [
+            "practice/07-binary-search/01_binary_search_basic.cpp",
+            {
+                "mtime": 1755842187918,
+                "name": "bb2664db67494a0e4a706f1d3fea7271fa9a0f3635d9f9c786fef8cfc148e468"
+            }
+        ],
+        [
+            "solutions/02-backtracking/01_subsets.cpp",
+            {
+                "mtime": 1755842242782,
+                "name": "ef2ba057629e5566894c3f7af9bad922235a300bdb0e1ecb4a458df0fd85a15b"
+            }
+        ],
+        [
+            "solutions/02-backtracking/02_permutations.cpp",
+            {
+                "mtime": 1755842283269,
+                "name": "c9acb322c86735c830260c60af3ecaf52405b5ec94ab8b6652127c9c9780965c"
+            }
+        ],
+        [
+            "solutions/05-graph/01_graph_traversal.cpp",
+            {
+                "mtime": 1755842517835,
+                "name": "cd78f5cde843d8e2b0a60901ec0da8d6712f5da6c7c319c79d0e6c38ea1a5ee8"
+            }
+        ],
+        [
+            "solutions/05-graph/02_shortest_path.cpp",
+            {
+                "mtime": 1755842558501,
+                "name": "c565643bafb7e44649535e2d2939e2a2aa9dbba74d1e1808bc11d72a1a9dd0b2"
+            }
+        ],
+        [
+            "practice/05-graph/01_graph_traversal.cpp",
+            {
+                "mtime": 1755842627226,
+                "name": "ed9ac30699c5cea4aab0cd52bb22191e86233a517d7b104a77fe216c643834ff"
+            }
+        ],
+        [
+            "solutions/09-top-k-elements/01_kth_largest_element.cpp",
+            {
+                "mtime": 1755842680366,
+                "name": "42562dbf963dfffd9957b74975482cf380ecb57fdbbe675da808bf7e36edc7b3"
+            }
+        ],
+        [
+            "solutions/09-top-k-elements/02_merge_k_sorted_lists.cpp",
+            {
+                "mtime": 1755842719551,
+                "name": "b7d3cf39b5571b79f7905b7800d9a15434315fa11cf86b0e305b82519196cf6b"
+            }
+        ],
+        [
+            "solutions/04-pointers/01_cycle_detection.cpp",
+            {
+                "mtime": 1755842820857,
+                "name": "189f57e0733fea3cddae407e59a1b137d086d6b64067970fb68ad3a897d3bd65"
+            }
+        ],
+        [
+            "solutions/11-bfs-dfs/01_binary_tree_traversal.cpp",
+            {
+                "mtime": 1755842922262,
+                "name": "32cbd8cf3a693d3d3f7b5454fcca06c304c7d845219232e967acf9a349694b63"
+            }
+        ],
+        [
+            "solutions/10-topological-sort/01_course_schedule.cpp",
+            {
+                "mtime": 1755842971519,
+                "name": "465add416af2126e5234ad673b4794f8b0989d0cffc1c65a5619fea1dd2980e8"
+            }
+        ],
+        [
+            "solutions/06-k-way-merge/01_merge_k_sorted_arrays.cpp",
+            {
+                "mtime": 1755843026726,
+                "name": "78d59e1c85892d3383cb6bcf758fca1de2ac29af413284dd327cf4003b5e8d34"
+            }
+        ],
+        [
+            "practice/03-dp/03_longest_increasing_subsequence.cpp",
+            {
+                "mtime": 1755843275909,
+                "name": "55cf3d3760a7cb0e304d3ce14ca1e3718f9f5b680870aa8f8a763914957f27a9"
+            }
+        ],
+        [
+            "practice/03-dp/04_unique_paths.cpp",
+            {
+                "mtime": 1755843302297,
+                "name": "65ef94299b8c999972d831e632ec22e5b196a8943758dbfc0580158a20080508"
+            }
+        ],
+        [
+            "practice/03-dp/05_coin_change.cpp",
+            {
+                "mtime": 1755843330469,
+                "name": "cef04689c7b937e58caa4b14e96e2205929a8386e962094ad34c5f39be0eb510"
+            }
+        ],
+        [
+            "practice/12-two-pointers/02_container_with_most_water.cpp",
+            {
+                "mtime": 1755843362343,
+                "name": "fac9fff6f4b19e7375426ad3459fb613e97b17d3fa8d1bf4806b6ea5e0f96f96"
+            }
+        ],
+        [
+            "practice/12-two-pointers/03_valid_palindrome.cpp",
+            {
+                "mtime": 1755843391113,
+                "name": "8ee6ac08853ea68b4b4aff2e1cf6b61d0702e5b5b84f54d9299960b50911d1a9"
+            }
+        ],
+        [
+            "practice/04-pointers/01_cycle_detection.cpp",
+            {
+                "mtime": 1755843421899,
+                "name": "31cc47b043a3f48d94aecb9a1bd22735d175dfa91eb9c8fb387222d9d612cd06"
+            }
+        ],
+        [
+            "practice/09-top-k-elements/01_kth_largest_element.cpp",
+            {
+                "mtime": 1755843455996,
+                "name": "8ff746ea4763bdafa33c3c64f22a8ae0dba3d31ea67d3b53dc171c88441a71fa"
+            }
+        ],
+        [
+            "practice/09-top-k-elements/02_merge_k_sorted_lists.cpp",
+            {
+                "mtime": 1755843485691,
+                "name": "08f39500a5de458092b0c01ce53f62a6d6918fc73385e44733b8a346030bc0d7"
+            }
+        ],
+        [
+            "practice/10-topological-sort/01_course_schedule.cpp",
+            {
+                "mtime": 1755843516598,
+                "name": "b6c8a7ddb3696975bf9eb95fcd7596d1fa8b3b600e45c9ddb804a257e1865e5f"
+            }
+        ],
+        [
+            "practice/11-bfs-dfs/01_binary_tree_traversal.cpp",
+            {
+                "mtime": 1755843554309,
+                "name": "7128280d5e536e2c63cfe9b6fe365ae40bdac74532923457559d9f7dd82b9a3f"
+            }
+        ],
+        [
+            "practice/06-k-way-merge/01_merge_k_sorted_arrays.cpp",
+            {
+                "mtime": 1755843589110,
+                "name": "d3f22303eec847bf5dd621d9fc6b9d6931e0bacae589e3f93614a09b4abeb6be"
+            }
+        ],
+        [
+            "practice/02-backtracking/01_subsets.cpp",
+            {
+                "mtime": 1755843763022,
+                "name": "c306e08c50182a0e7e2781ad9a4b368da854f5450e49b5e2b320a2f870a03e32"
+            }
+        ],
+        [
+            "practice/02-backtracking/02_permutations.cpp",
+            {
+                "mtime": 1755843793162,
+                "name": "b86aefd674e7ef38063d6b47b78a11911d61519340bb8c01f70264c4c76e0e60"
+            }
+        ]
+    ],
+    "namingVersion": 2023102300
+}

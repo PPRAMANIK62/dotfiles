@@ -1,0 +1,550 @@
+import type { MapStore, ReadableAtom, WritableAtom } from "nanostores";
+
+import { atom, map } from "nanostores";
+
+import type { EditorDocument, ScrollPosition } from "~/components/editor/codemirror/CodeMirrorEditor";
+import type { ActionCallbackData, ArtifactCallbackData } from "~/lib/runtime/message-parser";
+import type { ActionAlert } from "~/types/actions";
+import type { ITerminal } from "~/types/terminal";
+
+import { fixExistingHTMLFiles, getE2BSandbox } from "~/lib/e2b";
+import { ActionRunner } from "~/lib/runtime/action-runner";
+import { getProjectIdFromUrl } from "~/utils/projectUtils";
+import { unreachable } from "~/utils/unreachable";
+
+import type { FileMap } from "./files";
+
+import { EditorStore } from "./editor";
+import { FilesStore } from "./files";
+import { PreviewsStore } from "./previews";
+import { TerminalStore } from "./terminal";
+import { environmentFactory } from "../environments";
+import { projectTypeManager, ProjectType } from "../project-types";
+
+export type ArtifactState = {
+  id: string;
+  title: string;
+  type?: string;
+  closed: boolean;
+  runner: ActionRunner;
+};
+
+export type ArtifactUpdateState = Pick<ArtifactState, "title" | "closed">;
+
+type Artifacts = MapStore<Record<string, ArtifactState>>;
+
+export type WorkbenchViewType = "code" | "preview";
+
+type StorybookStory = {
+  id: string;
+  name: string;
+  title: string;
+  importPath: string;
+  type: "story";
+};
+
+export class WorkbenchStore {
+  #previewsStore = new PreviewsStore();
+  #filesStore: FilesStore;
+  #editorStore: EditorStore;
+  #terminalStore = new TerminalStore();
+  #errorHandlers: ((error: string) => void)[] = [];
+
+  // Grid layout constants
+  #GRID_COLUMNS = 4;
+  #NODE_WIDTH = 1200;
+  #NODE_HEIGHT = 800;
+  #GRID_PADDING = 100;
+
+  selectedNodeId: WritableAtom<string[]> = import.meta.hot?.data.selectedNodeId ?? atom([]);
+  artifacts: Artifacts = import.meta.hot?.data.artifacts ?? map({});
+  showWorkbench: WritableAtom<boolean> = import.meta.hot?.data.showWorkbench ?? atom(false);
+  currentView: WritableAtom<WorkbenchViewType> = import.meta.hot?.data.currentView ?? atom("code");
+  unsavedFiles: WritableAtom<Set<string>> = import.meta.hot?.data.unsavedFiles ?? atom(new Set<string>());
+  modifiedFiles = new Set<string>();
+  artifactIdList: string[] = [];
+  nodeFiles = new Map<string, FileMap>();
+  nodes: WritableAtom<any[]> = import.meta.hot?.data.nodes ?? atom([]);
+  actionAlert: WritableAtom<ActionAlert | undefined>
+    = import.meta.hot?.data.unsavedFiles ?? atom<ActionAlert | undefined>(undefined);
+  storybookStories: WritableAtom<StorybookStory[]> = import.meta.hot?.data.storybookStories ?? atom([]);
+
+  constructor(_e2bSandboxPromise?: Promise<any>) {
+    // Initialize FilesStore and EditorStore
+    this.#filesStore = new FilesStore();
+    this.#editorStore = new EditorStore(this.#filesStore);
+
+    if (typeof window !== 'undefined') {
+      window.addEventListener('message', (event) => {
+        if (event.data.type === 'STORYBOOK_STORIES_LOADED') {
+          const stories = event.data.stories;
+          this.storybookStories.set(stories);
+          const existingNodes = this.nodes.get();
+          const existingNodeMap = new Map(existingNodes.map((node) => [node.id, node]));
+          if (stories.length > 0) {
+            const firstStory = stories[0];
+            const defaultPreview = document.querySelector('iframe[data-node-id="preview-0"]');
+            if (defaultPreview instanceof HTMLIFrameElement) {
+              const baseUrl = defaultPreview.src.split('/iframe.html')[0].replace(/\/+$/, '');
+              const newUrl = `${baseUrl}/iframe.html?args=&id=${firstStory.id}`;
+              if (defaultPreview.src !== newUrl) {
+                defaultPreview.src = newUrl;
+              }
+            }
+          }
+          const storyNodes = stories.map((story: any, index: any) => {
+            const previewNum = index;
+            const nodeId = `preview-${previewNum}`;
+            const existingNode = existingNodeMap.get(nodeId);
+            const col = previewNum % this.#GRID_COLUMNS;
+            const row = Math.floor(previewNum / this.#GRID_COLUMNS);
+            const newNode = {
+              id: nodeId,
+              type: 'previewNode',
+              position: existingNode?.position || {
+                x: this.#GRID_PADDING + col * (this.#NODE_WIDTH + this.#GRID_PADDING),
+                y: this.#GRID_PADDING + row * (this.#NODE_HEIGHT + this.#GRID_PADDING),
+              },
+              data: {
+                storyId: story.id,
+                title: `${story.title} - ${story.name}`,
+                variant: previewNum,
+              },
+            };
+            return newNode;
+          });
+          this.nodes.set(storyNodes);
+        }
+      });
+    }
+
+    if (import.meta.hot) {
+      import.meta.hot.data.artifacts = this.artifacts;
+      import.meta.hot.data.selectedNodeId = this.selectedNodeId;
+      import.meta.hot.data.unsavedFiles = this.unsavedFiles;
+      import.meta.hot.data.showWorkbench = this.showWorkbench;
+      import.meta.hot.data.currentView = this.currentView;
+      import.meta.hot.data.nodes = this.nodes;
+      import.meta.hot.data.actionAlert = this.actionAlert;
+      import.meta.hot.data.storybookStories = this.storybookStories;
+    }
+  }
+
+  async loadProjectFiles(projectId: string | null, fileTree: any, nodes: any[] = []) {
+    if (!projectId || projectId === "new") {
+      return;
+    }
+
+    this.setDocuments(fileTree);
+    this.nodes.set(nodes || []);
+
+    // Setup preview URLs for demo projects (especially demo-storybook)
+    try {
+      // For demo-storybook and demo-react, we need to setup Storybook preview on port 6006
+      if (projectId === "516" || projectId === "545" || projectId === "546") {
+        const { getPreviewUrl } = await import("~/lib/e2b");
+        const storybookUrl = await getPreviewUrl(6006);
+        this.#previewsStore.addPreview(6006, storybookUrl);
+      } else {
+        await this.setupPreviewsForDetectedVariants();
+      }
+    } catch (error) {
+      console.warn("Failed to setup previews for project:", error);
+    }
+  }
+
+  get previews() {
+    return this.#previewsStore.previews;
+  }
+
+  get files() {
+    return this.#filesStore.files;
+  }
+
+  get currentDocument(): ReadableAtom<EditorDocument | undefined> {
+    return this.#editorStore.currentDocument;
+  }
+
+  get selectedFile(): ReadableAtom<string | undefined> {
+    return this.#editorStore.selectedFile;
+  }
+
+  get firstArtifact(): ArtifactState | undefined {
+    return this.#getArtifact(this.artifactIdList[0]);
+  }
+
+  get filesCount(): number {
+    return this.#filesStore.filesCount;
+  }
+
+  get showTerminal() {
+    return this.#terminalStore.showTerminal;
+  }
+
+  get alert() {
+    return this.actionAlert;
+  }
+
+  toggleTerminal(value?: boolean) {
+    this.#terminalStore.toggleTerminal(value);
+  }
+
+  attachTerminal(terminal: ITerminal) {
+    this.#terminalStore.attachTerminal(terminal);
+  }
+
+  onTerminalResize(cols: number, rows: number) {
+    this.#terminalStore.onTerminalResize(cols, rows);
+  }
+
+  setDocuments(files: FileMap) {
+    this.#editorStore.setDocuments(files);
+
+    if (this.#filesStore.filesCount > 0 && this.currentDocument.get() === undefined) {
+      for (const [filePath, dirent] of Object.entries(files)) {
+        if (dirent?.type === "file") {
+          this.setSelectedFile(filePath);
+          break;
+        }
+      }
+    }
+  }
+
+  setShowWorkbench(show: boolean) {
+    this.showWorkbench.set(show);
+  }
+
+  setCurrentDocumentContent(newContent: string) {
+    const projectId = getProjectIdFromUrl();
+    const currentDocument = this.currentDocument.get();
+
+    if (!projectId || !currentDocument) {
+      return;
+    }
+
+    const filePath = currentDocument.filePath;
+    const originalContent = this.#filesStore.getFile(filePath)?.content;
+    const unsavedChanges = originalContent !== undefined && originalContent !== newContent;
+
+    // eslint-disable-next-line unused-imports/no-unused-vars
+    const fileTree = this.#filesStore.getFileTree();
+
+    this.#editorStore.updateFile(filePath, newContent);
+
+    if (currentDocument) {
+      const previousUnsavedFiles = this.unsavedFiles.get();
+
+      if (unsavedChanges && previousUnsavedFiles.has(currentDocument.filePath)) {
+        return;
+      }
+
+      const newUnsavedFiles = new Set(previousUnsavedFiles);
+
+      if (unsavedChanges) {
+        newUnsavedFiles.add(currentDocument.filePath);
+      }
+      else {
+        newUnsavedFiles.delete(currentDocument.filePath);
+      }
+
+      this.unsavedFiles.set(newUnsavedFiles);
+    }
+  }
+
+  setCurrentDocumentScrollPosition(position: ScrollPosition) {
+    const editorDocument = this.currentDocument.get();
+
+    if (!editorDocument) {
+      return;
+    }
+
+    const { filePath } = editorDocument;
+
+    this.#editorStore.updateScrollPosition(filePath, position);
+  }
+
+  setSelectedFile(filePath: string | undefined) {
+    this.#editorStore.setSelectedFile(filePath);
+  }
+
+  async saveFile(filePath: string) {
+    const documents = this.#editorStore.documents.get();
+    const document = documents[filePath];
+
+    if (document === undefined) {
+      return;
+    }
+
+    await this.#filesStore.saveFile(filePath, document.value);
+
+    const newUnsavedFiles = new Set(this.unsavedFiles.get());
+    newUnsavedFiles.delete(filePath);
+
+    this.unsavedFiles.set(newUnsavedFiles);
+  }
+
+  async saveCurrentDocument() {
+    const currentDocument = this.currentDocument.get();
+
+    if (currentDocument === undefined) {
+      return;
+    }
+
+    await this.saveFile(currentDocument.filePath);
+  }
+
+  resetCurrentDocument() {
+    const currentDocument = this.currentDocument.get();
+
+    if (currentDocument === undefined) {
+      return;
+    }
+
+    const { filePath } = currentDocument;
+    const file = this.#filesStore.getFile(filePath);
+
+    if (!file) {
+      return;
+    }
+
+    this.setCurrentDocumentContent(file.content);
+  }
+
+  async saveAllFiles() {
+    const unsavedFiles = this.unsavedFiles.get();
+
+    for (const filePath of unsavedFiles) {
+      await this.saveFile(filePath);
+    }
+  }
+
+  getFileModifcations() {
+    return this.#filesStore.getFileModifications();
+  }
+
+  resetAllFileModifications() {
+    this.#filesStore.resetFileModifications();
+  }
+
+  async syncFilesFromSandbox() {
+    await this.#filesStore.syncFilesFromSandbox();
+  }
+
+  abortAllActions() {
+    // TODO: what do we wanna do and how do we wanna recover from this?
+  }
+
+  setErrorHandler(handler: ((error: string) => void) | null) {
+    if (handler) {
+      this.#errorHandlers = [handler];
+    }
+    else {
+      this.#errorHandlers = [];
+    }
+  }
+
+  addErrorHandler(handler: (error: string) => void) {
+    this.#errorHandlers.push(handler);
+  }
+
+  #triggerError(error: string) {
+    this.#errorHandlers.forEach(handler => handler(error));
+  }
+
+  clearAlert() {
+    this.actionAlert.set(undefined);
+  }
+
+  addArtifact({ messageId, title, id }: ArtifactCallbackData) {
+    const artifact = this.#getArtifact(messageId);
+
+    if (artifact) {
+      return;
+    }
+
+    if (!this.artifactIdList.includes(messageId)) {
+      this.artifactIdList.push(messageId);
+    }
+
+    this.artifacts.setKey(messageId, {
+      id,
+      title,
+      closed: false,
+      runner: new ActionRunner(Promise.resolve(null), (error: string) => {
+        this.actionAlert.set({
+          type: "error",
+          title: "Action Error",
+          description: error,
+          content: error,
+        });
+      }),
+    });
+  }
+
+  updateArtifact({ messageId }: ArtifactCallbackData, state: Partial<ArtifactUpdateState>) {
+    const artifact = this.#getArtifact(messageId);
+
+    if (!artifact) {
+      return;
+    }
+
+    this.artifacts.setKey(messageId, { ...artifact, ...state });
+  }
+
+  async addAction(data: ActionCallbackData) {
+    const { messageId } = data;
+
+    const artifact = this.#getArtifact(messageId);
+
+    if (!artifact) {
+      unreachable("Artifact not found");
+    }
+
+    artifact.runner.addAction(data);
+  }
+
+  async runAction(data: ActionCallbackData) {
+    const { messageId } = data;
+
+    const artifact = this.#getArtifact(messageId);
+
+    if (!artifact) {
+      unreachable("Artifact not found");
+    }
+
+    artifact.runner.runAction(data);
+  }
+
+  #getArtifact(id: string) {
+    const artifacts = this.artifacts.get();
+    return artifacts[id];
+  }
+
+  setSelectedNodeId(nodeIds: string[]) {
+    this.selectedNodeId.set(nodeIds);
+  }
+
+  getSelectedNodeId() {
+    return this.selectedNodeId.get();
+  }
+
+  async duplicateVariant(sourceVariant: string, newPreviewId: string) {
+    const sourceNumber = Number.parseInt(sourceVariant.replace("variant", ""));
+    const targetNumber = Number.parseInt(newPreviewId.split("-")[1]);
+
+    if (Number.isNaN(sourceNumber) || Number.isNaN(targetNumber)) {
+      throw new TypeError(`Invalid variant numbers: source=${sourceNumber}, target=${targetNumber}`);
+    }
+
+    const targetVariant = `variant${targetNumber}`;
+
+    try {
+      const sourceFiles = Object.entries(this.files.get())
+        .filter(([path]) => path.includes(`variant${sourceNumber}`))
+        .reduce(
+          (acc, [path, content]) => {
+            const newPath = path.replace(`variant${sourceNumber}`, targetVariant);
+            acc[newPath] = content;
+
+            return acc;
+          },
+          {} as Record<string, any>,
+        );
+
+      for (const [path, content] of Object.entries(sourceFiles)) {
+        if (content.type === "file") {
+          this.files.setKey(path, {
+            type: "file",
+            content: content.content,
+            isBinary: false,
+          });
+
+          await this.#filesStore.saveFile(path, content.content);
+        }
+      }
+
+      // Add preview for the new variant
+      await this.#previewsStore.addPreviewForVariant(targetNumber);
+
+      return true;
+    }
+    catch (error) {
+      console.error("Failed to duplicate variant:", error);
+      throw error;
+    }
+  }
+
+  /**
+   * Returns an array of variant folder names found in the file system.
+   * Variants are folders that match the pattern 'variant\d+'.
+   */
+  getVariants(): string[] {
+    const fileTree = this.#filesStore.getFileTree();
+    const variants: Set<string> = new Set();
+
+    for (const path in fileTree) {
+      const normalizedFilePath = path.replace(/^\/home\/user\//, "");
+
+      // Check if the path starts with variant followed by numbers
+      const variantMatch = normalizedFilePath.match(/^(variant\d+)/);
+      if (variantMatch) {
+        variants.add(variantMatch[1]);
+      }
+    }
+
+    return Array.from(variants);
+  }
+
+  /**
+   * Setup preview URLs for all detected variants in the sandbox
+   */
+  async setupPreviewsForDetectedVariants() {
+    return this.#previewsStore.setupPreviewsForDetectedVariants();
+  }
+
+  getNextVariantNumber(): number {
+    const variants = this.getVariants();
+    const variantNumbers = variants
+      .map(variant => Number.parseInt(variant.replace("variant", "")))
+      .filter(num => !Number.isNaN(num));
+
+    const nextNumber = variantNumbers.length > 0 ? Math.max(...variantNumbers) + 1 : 1;
+    return nextNumber;
+  }
+
+  addPreviewForVariant(variantNumber: number) {
+    return this.#previewsStore.addPreviewForVariant(variantNumber);
+  }
+
+  markPreviewReady(port: number) {
+    return this.#previewsStore.markPreviewReady(port);
+  }
+
+  /**
+   * Fix existing HTML files to ensure they have injection listeners
+   */
+  async fixHTMLInjection() {
+    return fixExistingHTMLFiles();
+  }
+}
+
+export const workbenchStore = new WorkbenchStore(getE2BSandbox());
+
+// eslint-disable-next-line unused-imports/no-unused-vars
+function flattenFiles(obj: any, prefix = ""): Record<string, string> {
+  let files: Record<string, string> = {};
+
+  for (const [key, value] of Object.entries(obj)) {
+    if (value && typeof value === "object" && "file" in value) {
+      const fileValue = value as { file: { contents: string } };
+      files[prefix + key] = fileValue.file.contents;
+    }
+    else if (value && typeof value === "object" && "directory" in value) {
+      const dirValue = value as { directory: any };
+      const nestedFiles = flattenFiles(dirValue.directory, `${prefix + key}/`);
+      files = { ...files, ...nestedFiles };
+    }
+  }
+
+  return files;
+}

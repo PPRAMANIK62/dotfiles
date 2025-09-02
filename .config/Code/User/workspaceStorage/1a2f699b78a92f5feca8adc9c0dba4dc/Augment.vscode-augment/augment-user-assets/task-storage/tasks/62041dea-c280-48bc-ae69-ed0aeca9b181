@@ -1,0 +1,9 @@
+{
+  "uuid": "62041dea-c280-48bc-ae69-ed0aeca9b181",
+  "name": "Update Workbench Store Integration",
+  "description": "Refactor workbench store to use new environment managers instead of mixed conditional logic",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755108942400,
+  "lastUpdatedBy": "AGENT"
+}

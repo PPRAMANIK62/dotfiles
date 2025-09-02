@@ -1,0 +1,9 @@
+{
+  "uuid": "d5ad49fa-6591-48d9-8214-6631355fa000",
+  "name": "Implement Francis Turbine calculator UI",
+  "description": "Create form interface for Francis Turbine calculations with validation",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755418951055,
+  "lastUpdatedBy": "AGENT"
+}

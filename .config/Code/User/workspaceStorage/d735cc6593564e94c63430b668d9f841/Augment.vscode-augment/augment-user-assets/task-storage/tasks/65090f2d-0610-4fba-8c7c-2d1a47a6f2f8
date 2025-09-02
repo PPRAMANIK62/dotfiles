@@ -1,0 +1,9 @@
+{
+  "uuid": "65090f2d-0610-4fba-8c7c-2d1a47a6f2f8",
+  "name": "Implement Pelton Wheel calculator UI",
+  "description": "Create form interface for Pelton Wheel calculations with validation",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755418981895,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,9 @@
+{
+  "uuid": "7c908a93-452e-45a6-a9e6-a812e346e07e",
+  "name": "Complete Topological Sort pattern",
+  "description": "Implement dependency resolution problems using topological sorting with Kahn's algorithm and DFS approaches",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755842471479,
+  "lastUpdatedBy": "USER"
+}

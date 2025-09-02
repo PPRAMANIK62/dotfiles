@@ -1,0 +1,9 @@
+{
+  "uuid": "01497947-95c9-48da-a648-43d0234f8cba",
+  "name": "3. Lightweight Dev Server",
+  "description": "Build minimal Vite-based server to serve generated stories and maintain iframe isolation",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754809249753,
+  "lastUpdatedBy": "AGENT"
+}

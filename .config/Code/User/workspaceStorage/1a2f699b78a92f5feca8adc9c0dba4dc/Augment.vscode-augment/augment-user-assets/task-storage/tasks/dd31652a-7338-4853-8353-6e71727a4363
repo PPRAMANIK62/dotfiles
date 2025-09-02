@@ -1,0 +1,9 @@
+{
+  "uuid": "dd31652a-7338-4853-8353-6e71727a4363",
+  "name": "Design Project Type Detection System",
+  "description": "Create a centralized system to detect project types (Next.js+Storybook, React+Storybook, Legacy Variants, Vanilla JS) based on file structure and configuration",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755108505327,
+  "lastUpdatedBy": "AGENT"
+}

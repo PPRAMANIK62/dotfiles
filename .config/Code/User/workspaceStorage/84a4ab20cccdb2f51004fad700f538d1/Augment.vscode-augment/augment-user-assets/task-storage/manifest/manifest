@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lastUpdated": 1755778952980,
+  "tasks": {
+    "c2797a3b-2e94-4c9d-9b5c-049c280a2961": {
+      "uuid": "c2797a3b-2e94-4c9d-9b5c-049c280a2961",
+      "name": "Current Task List",
+      "lastUpdated": 1755778952803,
+      "state": "NOT_STARTED"
+    }
+  }
+}

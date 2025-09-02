@@ -1,0 +1,9 @@
+{
+  "uuid": "056eb3e0-f415-4eee-a24e-51e7d7b6ea57",
+  "name": "Remove Legacy Preview System Code",
+  "description": "Remove old mixed preview logic from PreviewsStore that's been replaced by environment-specific preview strategies",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755115317879,
+  "lastUpdatedBy": "AGENT"
+}

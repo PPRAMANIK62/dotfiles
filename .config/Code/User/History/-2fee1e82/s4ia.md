@@ -1,0 +1,1426 @@
+# Behavioral Design Patterns
+
+Behavioral patterns focus on communication between objects and the assignment of responsibilities. They help define how objects interact and distribute responsibilities among them.
+
+## Table of Contents
+
+1. [Chain of Responsibility Pattern](#chain-of-responsibility-pattern)
+2. [Command Pattern](#command-pattern)
+3. [Iterator Pattern](#iterator-pattern)
+4. [Mediator Pattern](#mediator-pattern)
+5. [Memento Pattern](#memento-pattern)
+6. [Observer Pattern](#observer-pattern)
+7. [State Pattern](#state-pattern)
+8. [Strategy Pattern](#strategy-pattern)
+9. [Template Method Pattern](#template-method-pattern)
+10. [Visitor Pattern](#visitor-pattern)
+
+---
+
+## Chain of Responsibility Pattern
+
+### Definition and Purpose
+
+Chain of Responsibility passes requests along a chain of handlers. Each handler decides either to process the request or pass it to the next handler in the chain.
+
+### Problem it Solves
+
+- Avoid coupling sender of request to its receiver
+- Multiple objects may handle a request
+- Set of objects that can handle request isn't known a priori
+
+### Implementation
+
+```typescript
+// Handler interface
+abstract class SupportHandler {
+  protected nextHandler: SupportHandler | null = null;
+
+  public setNext(nextHandler: SupportHandler): SupportHandler {
+    this.nextHandler = nextHandler;
+    return nextHandler; // Allow chaining
+  }
+
+  public abstract handleRequest(issue: string, priority: number): void;
+}
+
+// Concrete handlers
+class Level1Support extends SupportHandler {
+  public handleRequest(issue: string, priority: number): void {
+    if (priority <= 1) {
+      console.log(`Level 1 Support handled: ${issue}`);
+    } else if (this.nextHandler) {
+      this.nextHandler.handleRequest(issue, priority);
+    }
+  }
+}
+
+class Level2Support extends SupportHandler {
+  public handleRequest(issue: string, priority: number): void {
+    if (priority <= 2) {
+      console.log(`Level 2 Support handled: ${issue}`);
+    } else if (this.nextHandler) {
+      this.nextHandler.handleRequest(issue, priority);
+    }
+  }
+}
+
+class Level3Support extends SupportHandler {
+  public handleRequest(issue: string, priority: number): void {
+    if (priority <= 3) {
+      console.log(`Level 3 Support handled: ${issue}`);
+    } else {
+      console.log(`Issue escalated beyond support: ${issue}`);
+    }
+  }
+}
+
+// Usage
+const level1 = new Level1Support();
+const level2 = new Level2Support();
+const level3 = new Level3Support();
+
+level1.setNext(level2).setNext(level3);
+
+level1.handleRequest("Password reset", 1);
+level1.handleRequest("Server crash", 3);
+```
+
+### When to Use
+
+- Multiple objects can handle a request
+- Set of handlers isn't known at compile time
+- Want to issue request without specifying receiver explicitly
+- Handler set should be specified dynamically
+
+### Pros and Cons
+
+**Pros:**
+
+- Decouples sender and receiver
+- Flexible chain composition
+- Single Responsibility Principle
+
+**Cons:**
+
+- No guarantee request will be handled
+- Performance concerns with long chains
+- Debugging can be difficult
+
+### Real-world Examples
+
+- Exception handling in programming languages
+- Event handling in GUI frameworks
+- Servlet filters in web applications
+- Middleware in web frameworks
+
+### Interview Questions
+
+1. **Q: How does Chain of Responsibility promote loose coupling?**
+   A: Sender doesn't need to know which specific handler will process the request.
+
+2. **Q: What happens if no handler can process the request?**
+   A: Request goes unhandled unless you implement a default handler at the end.
+
+---
+
+## Command Pattern
+
+### Definition and Purpose
+
+Command pattern encapsulates a request as an object, allowing you to parameterize clients with different requests, queue operations, and support undo operations.
+
+### Problem it Solves
+
+- Parameterize objects with operations
+- Queue, log, and support undo of operations
+- Support macro recording and playback
+
+### Implementation
+
+```typescript
+// Command interface
+interface Command {
+  execute(): void;
+  undo(): void;
+}
+
+// Receiver
+class Light {
+  private isOn: boolean = false;
+
+  public turnOn(): void {
+    this.isOn = true;
+    console.log("Light is ON");
+  }
+
+  public turnOff(): void {
+    this.isOn = false;
+    console.log("Light is OFF");
+  }
+
+  public getState(): boolean {
+    return this.isOn;
+  }
+}
+
+// Concrete commands
+class LightOnCommand implements Command {
+  private light: Light;
+
+  constructor(light: Light) {
+    this.light = light;
+  }
+
+  public execute(): void {
+    this.light.turnOn();
+  }
+
+  public undo(): void {
+    this.light.turnOff();
+  }
+}
+
+class LightOffCommand implements Command {
+  private light: Light;
+
+  constructor(light: Light) {
+    this.light = light;
+  }
+
+  public execute(): void {
+    this.light.turnOff();
+  }
+
+  public undo(): void {
+    this.light.turnOn();
+  }
+}
+
+// Null object pattern
+class NoCommand implements Command {
+  public execute(): void {}
+  public undo(): void {}
+}
+
+// Invoker
+class RemoteControl {
+  private onCommands: Command[];
+  private offCommands: Command[];
+  private undoCommand: Command;
+
+  constructor() {
+    this.onCommands = new Array(7);
+    this.offCommands = new Array(7);
+
+    const noCommand = new NoCommand();
+    for (let i = 0; i < 7; i++) {
+      this.onCommands[i] = noCommand;
+      this.offCommands[i] = noCommand;
+    }
+    this.undoCommand = noCommand;
+  }
+
+  public setCommand(
+    slot: number,
+    onCommand: Command,
+    offCommand: Command
+  ): void {
+    this.onCommands[slot] = onCommand;
+    this.offCommands[slot] = offCommand;
+  }
+
+  public onButtonPressed(slot: number): void {
+    this.onCommands[slot].execute();
+    this.undoCommand = this.onCommands[slot];
+  }
+
+  public offButtonPressed(slot: number): void {
+    this.offCommands[slot].execute();
+    this.undoCommand = this.offCommands[slot];
+  }
+
+  public undoButtonPressed(): void {
+    this.undoCommand.undo();
+  }
+}
+
+// Usage
+const light = new Light();
+const lightOn = new LightOnCommand(light);
+const lightOff = new LightOffCommand(light);
+
+const remote = new RemoteControl();
+remote.setCommand(0, lightOn, lightOff);
+
+remote.onButtonPressed(0); // Light is ON
+remote.undoButtonPressed(); // Light is OFF
+```
+
+### When to Use
+
+- Parameterize objects with operations
+- Queue operations, schedule their execution, or execute them remotely
+- Support undo operations
+- Support logging and crash recovery
+
+### Pros and Cons
+
+**Pros:**
+
+- Decouples invoker from receiver
+- Allows undo/redo operations
+- Supports macro commands
+- Easy to add new commands
+
+**Cons:**
+
+- Increases number of classes
+- Can be overkill for simple operations
+
+### Real-world Examples
+
+- GUI buttons and menu items
+- Macro recording in applications
+- Database transactions
+- Thread pools and job queues
+
+### Interview Questions
+
+1. **Q: How does Command pattern support undo operations?**
+   A: Each command stores state needed to reverse its operation in the undo() method.
+
+2. **Q: What's the difference between Command and Strategy patterns?**
+   A: Command encapsulates requests as objects; Strategy encapsulates algorithms.
+
+---
+
+## Iterator Pattern
+
+### Definition and Purpose
+
+Iterator pattern provides a way to access elements of a collection sequentially without exposing its underlying representation.
+
+### Problem it Solves
+
+- Access elements of collection without exposing internal structure
+- Support multiple traversals of collection
+- Provide uniform interface for traversing different collections
+
+### Implementation
+
+```typescript
+// Iterator interface
+interface Iterator<T> {
+  hasNext(): boolean;
+  next(): T | null;
+}
+
+// Aggregate interface
+interface Iterable<T> {
+  createIterator(): Iterator<T>;
+}
+
+// Concrete collection
+class BookCollection implements Iterable<string> {
+  private books: string[];
+  private count: number = 0;
+
+  constructor(size: number) {
+    this.books = new Array(size);
+  }
+
+  public addBook(book: string): void {
+    if (this.count < this.books.length) {
+      this.books[this.count++] = book;
+    }
+  }
+
+  public createIterator(): Iterator<string> {
+    return new BookIterator(this.books, this.count);
+  }
+}
+
+// Concrete iterator
+class BookIterator implements Iterator<string> {
+  private books: string[];
+  private count: number;
+  private position: number = 0;
+
+  constructor(books: string[], count: number) {
+    this.books = books;
+    this.count = count;
+  }
+
+  public hasNext(): boolean {
+    return this.position < this.count;
+  }
+
+  public next(): string | null {
+    if (this.hasNext()) {
+      return this.books[this.position++];
+    }
+    return null;
+  }
+}
+
+// Usage
+const books = new BookCollection(5);
+books.addBook("Design Patterns");
+books.addBook("Clean Code");
+books.addBook("Effective Java");
+
+const iterator = books.createIterator();
+while (iterator.hasNext()) {
+  console.log(iterator.next());
+}
+
+// Alternative: Using TypeScript's built-in iterator protocol
+class ModernBookCollection implements Iterable<string> {
+  private books: string[] = [];
+
+  public addBook(book: string): void {
+    this.books.push(book);
+  }
+
+  // Implement Symbol.iterator for for...of loops
+  *[Symbol.iterator](): Generator<string, void, unknown> {
+    for (const book of this.books) {
+      yield book;
+    }
+  }
+
+  public createIterator(): Iterator<string> {
+    return new BookIterator(this.books, this.books.length);
+  }
+}
+
+// Modern usage with for...of
+const modernBooks = new ModernBookCollection();
+modernBooks.addBook("TypeScript Handbook");
+modernBooks.addBook("JavaScript: The Good Parts");
+
+for (const book of modernBooks) {
+  console.log(book);
+}
+```
+
+### When to Use
+
+- Access collection elements without exposing internal structure
+- Support multiple simultaneous traversals
+- Provide uniform interface for different collection types
+
+### Pros and Cons
+
+**Pros:**
+
+- Single Responsibility Principle
+- Open/Closed Principle
+- Can iterate over same collection in parallel
+- Can delay iteration and continue when needed
+
+**Cons:**
+
+- Overkill for simple collections
+- Less efficient than direct access for some collections
+
+### Real-world Examples
+
+- Java Collections Framework
+- Database result sets
+- File system traversal
+- Tree and graph traversals
+
+### Interview Questions
+
+1. **Q: How does Iterator pattern support multiple traversals?**
+   A: Each iterator maintains its own traversal state independently.
+
+2. **Q: What's the benefit of Iterator over direct collection access?**
+   A: Encapsulation of traversal logic and uniform interface across different collections.
+
+---
+
+## Mediator Pattern
+
+### Definition and Purpose
+
+Mediator pattern defines how a set of objects interact with each other. It promotes loose coupling by preventing objects from referring to each other explicitly.
+
+### Problem it Solves
+
+- Complex communication between related objects
+- Reusable object behavior difficult due to tight coupling
+- Behavior distributed among several objects
+
+### Implementation
+
+```typescript
+// Mediator interface
+interface ChatMediator {
+  sendMessage(message: string, user: User): void;
+  addUser(user: User): void;
+}
+
+// Concrete mediator
+class ChatRoom implements ChatMediator {
+  private users: User[] = [];
+
+  public addUser(user: User): void {
+    this.users.push(user);
+  }
+
+  public sendMessage(message: string, sender: User): void {
+    this.users.forEach((user) => {
+      if (user !== sender) {
+        user.receive(message, sender.getName());
+      }
+    });
+  }
+}
+
+// Colleague abstract class
+abstract class User {
+  protected mediator: ChatMediator;
+  protected name: string;
+
+  constructor(mediator: ChatMediator, name: string) {
+    this.mediator = mediator;
+    this.name = name;
+  }
+
+  public getName(): string {
+    return this.name;
+  }
+
+  public abstract send(message: string): void;
+  public abstract receive(message: string, senderName: string): void;
+}
+
+// Concrete colleagues
+class ConcreteUser extends User {
+  constructor(mediator: ChatMediator, name: string) {
+    super(mediator, name);
+  }
+
+  public send(message: string): void {
+    console.log(`${this.name} sends: ${message}`);
+    this.mediator.sendMessage(message, this);
+  }
+
+  public receive(message: string, senderName: string): void {
+    console.log(`${this.name} receives from ${senderName}: ${message}`);
+  }
+}
+
+// Usage
+const chatRoom = new ChatRoom();
+
+const user1 = new ConcreteUser(chatRoom, "Alice");
+const user2 = new ConcreteUser(chatRoom, "Bob");
+const user3 = new ConcreteUser(chatRoom, "Charlie");
+
+chatRoom.addUser(user1);
+chatRoom.addUser(user2);
+chatRoom.addUser(user3);
+
+user1.send("Hello everyone!");
+
+// Advanced example with typed events
+interface ChatEvent {
+  type: "message" | "join" | "leave";
+  data: any;
+  sender: User;
+}
+
+class AdvancedChatRoom implements ChatMediator {
+  private users: Map<string, User> = new Map();
+  private eventHandlers: Map<string, Function[]> = new Map();
+
+  public addUser(user: User): void {
+    this.users.set(user.getName(), user);
+    this.notifyEvent({
+      type: "join",
+      data: { userName: user.getName() },
+      sender: user,
+    });
+  }
+
+  public sendMessage(message: string, sender: User): void {
+    this.notifyEvent({
+      type: "message",
+      data: { message },
+      sender,
+    });
+  }
+
+  private notifyEvent(event: ChatEvent): void {
+    this.users.forEach((user) => {
+      if (user !== event.sender) {
+        if (event.type === "message") {
+          user.receive(event.data.message, event.sender.getName());
+        }
+      }
+    });
+  }
+}
+```
+
+### When to Use
+
+- Set of objects communicate in complex but well-defined ways
+- Reusing object is difficult due to tight coupling
+- Behavior distributed among several classes should be customizable
+
+### Pros and Cons
+
+**Pros:**
+
+- Single Responsibility Principle
+- Open/Closed Principle
+- Reduces coupling between components
+- Reusable components
+
+**Cons:**
+
+- Mediator can become a god object
+- Increased complexity
+
+### Real-world Examples
+
+- Air traffic control systems
+- Chat applications
+- GUI dialog boxes
+- Workflow engines
+
+### Interview Questions
+
+1. **Q: How does Mediator reduce coupling?**
+   A: Objects don't reference each other directly; they communicate through the mediator.
+
+2. **Q: What's the risk of using Mediator pattern?**
+   A: The mediator can become overly complex and turn into a god object.
+
+---
+
+## Memento Pattern
+
+### Definition and Purpose
+
+Memento pattern captures and externalizes an object's internal state without violating encapsulation, so the object can be restored to this state later.
+
+### Problem it Solves
+
+- Need to save and restore object state
+- Direct access to state would violate encapsulation
+- Want to implement undo/redo functionality
+
+### Implementation
+
+```java
+// Memento
+class EditorMemento {
+    private final String content;
+    private final int cursorPosition;
+
+    public EditorMemento(String content, int cursorPosition) {
+        this.content = content;
+        this.cursorPosition = cursorPosition;
+    }
+
+    public String getContent() {
+        return content;
+    }
+
+    public int getCursorPosition() {
+        return cursorPosition;
+    }
+}
+
+// Originator
+class TextEditor {
+    private String content;
+    private int cursorPosition;
+
+    public void write(String text) {
+        content = (content == null) ? text : content + text;
+        cursorPosition = content.length();
+    }
+
+    public void setCursor(int position) {
+        this.cursorPosition = position;
+    }
+
+    public String getContent() {
+        return content;
+    }
+
+    public int getCursorPosition() {
+        return cursorPosition;
+    }
+
+    // Create memento
+    public EditorMemento save() {
+        return new EditorMemento(content, cursorPosition);
+    }
+
+    // Restore from memento
+    public void restore(EditorMemento memento) {
+        this.content = memento.getContent();
+        this.cursorPosition = memento.getCursorPosition();
+    }
+}
+
+// Caretaker
+class EditorHistory {
+    private Stack<EditorMemento> history = new Stack<>();
+
+    public void save(TextEditor editor) {
+        history.push(editor.save());
+    }
+
+    public void undo(TextEditor editor) {
+        if (!history.isEmpty()) {
+            editor.restore(history.pop());
+        }
+    }
+}
+
+// Usage
+TextEditor editor = new TextEditor();
+EditorHistory history = new EditorHistory();
+
+editor.write("Hello ");
+history.save(editor);
+
+editor.write("World!");
+history.save(editor);
+
+System.out.println(editor.getContent()); // "Hello World!"
+
+history.undo(editor);
+System.out.println(editor.getContent()); // "Hello "
+```
+
+### When to Use
+
+- Need to save snapshots of object state
+- Direct access to state would violate encapsulation
+- Want to implement undo/redo functionality
+- Need to maintain history of state changes
+
+### Pros and Cons
+
+**Pros:**
+
+- Preserves encapsulation boundaries
+- Simplifies originator
+- Easy to implement undo/redo
+
+**Cons:**
+
+- Memory intensive if mementos are large
+- Caretaker must track memento lifecycle
+- Dynamic languages might break encapsulation
+
+### Real-world Examples
+
+- Text editors (undo/redo)
+- Database transactions
+- Game save states
+- Browser history
+
+### Interview Questions
+
+1. **Q: How does Memento preserve encapsulation?**
+   A: Only the originator can access memento's internal state; caretaker treats it as opaque.
+
+2. **Q: What are the memory implications of Memento pattern?**
+   A: Can be memory intensive if state is large or many mementos are stored.
+
+---
+
+## Observer Pattern
+
+### Definition and Purpose
+
+Observer pattern defines a one-to-many dependency between objects so that when one object changes state, all dependents are notified automatically.
+
+### Problem it Solves
+
+- Need to notify multiple objects about state changes
+- Want loose coupling between subject and observers
+- Number of observers may vary at runtime
+
+### Implementation
+
+```java
+// Observer interface
+interface Observer {
+    void update(String message);
+}
+
+// Subject interface
+interface Subject {
+    void attach(Observer observer);
+    void detach(Observer observer);
+    void notifyObservers();
+}
+
+// Concrete subject
+class NewsAgency implements Subject {
+    private List<Observer> observers = new ArrayList<>();
+    private String news;
+
+    public void attach(Observer observer) {
+        observers.add(observer);
+    }
+
+    public void detach(Observer observer) {
+        observers.remove(observer);
+    }
+
+    public void notifyObservers() {
+        for (Observer observer : observers) {
+            observer.update(news);
+        }
+    }
+
+    public void setNews(String news) {
+        this.news = news;
+        notifyObservers();
+    }
+}
+
+// Concrete observers
+class NewsChannel implements Observer {
+    private String name;
+
+    public NewsChannel(String name) {
+        this.name = name;
+    }
+
+    public void update(String news) {
+        System.out.println(name + " received news: " + news);
+    }
+}
+
+// Usage
+NewsAgency agency = new NewsAgency();
+
+NewsChannel cnn = new NewsChannel("CNN");
+NewsChannel bbc = new NewsChannel("BBC");
+
+agency.attach(cnn);
+agency.attach(bbc);
+
+agency.setNews("Breaking: New design pattern discovered!");
+```
+
+### When to Use
+
+- Change to one object requires changing many others
+- Object should notify others without knowing who they are
+- Set of observers should be configurable at runtime
+
+### Pros and Cons
+
+**Pros:**
+
+- Open/Closed Principle
+- Establishes relations between objects at runtime
+- Loose coupling between subject and observers
+
+**Cons:**
+
+- Observers are notified in random order
+- Memory leaks if observers aren't properly detached
+- Can cause performance issues with many observers
+
+### Real-world Examples
+
+- Model-View-Controller (MVC) architecture
+- Event handling systems
+- Stock price monitoring
+- Social media notifications
+
+### Interview Questions
+
+1. **Q: How does Observer pattern promote loose coupling?**
+   A: Subject only knows observers implement the Observer interface, not their concrete types.
+
+2. **Q: What's the difference between Observer and Mediator?**
+   A: Observer is one-to-many communication; Mediator handles many-to-many communication.
+
+---
+
+## State Pattern
+
+### Definition and Purpose
+
+State pattern allows an object to alter its behavior when its internal state changes. The object appears to change its class.
+
+### Problem it Solves
+
+- Object behavior depends on its state
+- Operations have large conditional statements depending on state
+- State-specific behavior should be defined independently
+
+### Implementation
+
+```java
+// State interface
+interface State {
+    void insertCoin(VendingMachine machine);
+    void selectProduct(VendingMachine machine);
+    void dispense(VendingMachine machine);
+}
+
+// Context
+class VendingMachine {
+    private State noCoinState;
+    private State hasCoinState;
+    private State soldState;
+    private State currentState;
+
+    public VendingMachine() {
+        noCoinState = new NoCoinState();
+        hasCoinState = new HasCoinState();
+        soldState = new SoldState();
+        currentState = noCoinState;
+    }
+
+    public void setState(State state) {
+        this.currentState = state;
+    }
+
+    public State getNoCoinState() { return noCoinState; }
+    public State getHasCoinState() { return hasCoinState; }
+    public State getSoldState() { return soldState; }
+
+    public void insertCoin() {
+        currentState.insertCoin(this);
+    }
+
+    public void selectProduct() {
+        currentState.selectProduct(this);
+    }
+
+    public void dispense() {
+        currentState.dispense(this);
+    }
+}
+
+// Concrete states
+class NoCoinState implements State {
+    public void insertCoin(VendingMachine machine) {
+        System.out.println("Coin inserted");
+        machine.setState(machine.getHasCoinState());
+    }
+
+    public void selectProduct(VendingMachine machine) {
+        System.out.println("Insert coin first");
+    }
+
+    public void dispense(VendingMachine machine) {
+        System.out.println("Insert coin first");
+    }
+}
+
+class HasCoinState implements State {
+    public void insertCoin(VendingMachine machine) {
+        System.out.println("Coin already inserted");
+    }
+
+    public void selectProduct(VendingMachine machine) {
+        System.out.println("Product selected");
+        machine.setState(machine.getSoldState());
+    }
+
+    public void dispense(VendingMachine machine) {
+        System.out.println("Select product first");
+    }
+}
+
+class SoldState implements State {
+    public void insertCoin(VendingMachine machine) {
+        System.out.println("Please wait, dispensing product");
+    }
+
+    public void selectProduct(VendingMachine machine) {
+        System.out.println("Please wait, dispensing product");
+    }
+
+    public void dispense(VendingMachine machine) {
+        System.out.println("Product dispensed");
+        machine.setState(machine.getNoCoinState());
+    }
+}
+```
+
+### When to Use
+
+- Object behavior depends on its state
+- Operations have large conditional statements on object state
+- State-specific behavior should be independent
+
+### Pros and Cons
+
+**Pros:**
+
+- Single Responsibility Principle
+- Open/Closed Principle
+- Eliminates bulky conditionals
+- Explicit state transitions
+
+**Cons:**
+
+- Overkill for simple state machines
+- Increases number of classes
+
+### Real-world Examples
+
+- TCP connection states
+- Game character states
+- Order processing workflows
+- Media player states
+
+### Interview Questions
+
+1. **Q: How does State pattern eliminate conditional statements?**
+   A: Each state handles its own behavior instead of having conditionals in the context.
+
+2. **Q: When would you use State over Strategy?**
+   A: When behavior changes based on internal state rather than external algorithm choice.
+
+---
+
+## Strategy Pattern
+
+### Definition and Purpose
+
+Strategy pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable. Strategy lets the algorithm vary independently from clients.
+
+### Problem it Solves
+
+- Multiple ways to perform a task
+- Want to switch algorithms at runtime
+- Avoid conditional statements for algorithm selection
+
+### Implementation
+
+```java
+// Strategy interface
+interface PaymentStrategy {
+    void pay(double amount);
+}
+
+// Concrete strategies
+class CreditCardPayment implements PaymentStrategy {
+    private String cardNumber;
+
+    public CreditCardPayment(String cardNumber) {
+        this.cardNumber = cardNumber;
+    }
+
+    public void pay(double amount) {
+        System.out.println("Paid $" + amount + " using Credit Card: " + cardNumber);
+    }
+}
+
+class PayPalPayment implements PaymentStrategy {
+    private String email;
+
+    public PayPalPayment(String email) {
+        this.email = email;
+    }
+
+    public void pay(double amount) {
+        System.out.println("Paid $" + amount + " using PayPal: " + email);
+    }
+}
+
+class BitcoinPayment implements PaymentStrategy {
+    private String walletAddress;
+
+    public BitcoinPayment(String walletAddress) {
+        this.walletAddress = walletAddress;
+    }
+
+    public void pay(double amount) {
+        System.out.println("Paid $" + amount + " using Bitcoin: " + walletAddress);
+    }
+}
+
+// Context
+class ShoppingCart {
+    private PaymentStrategy paymentStrategy;
+
+    public void setPaymentStrategy(PaymentStrategy paymentStrategy) {
+        this.paymentStrategy = paymentStrategy;
+    }
+
+    public void checkout(double amount) {
+        paymentStrategy.pay(amount);
+    }
+}
+
+// Usage
+ShoppingCart cart = new ShoppingCart();
+
+cart.setPaymentStrategy(new CreditCardPayment("1234-5678-9012-3456"));
+cart.checkout(100.0);
+
+cart.setPaymentStrategy(new PayPalPayment("user@example.com"));
+cart.checkout(50.0);
+```
+
+### When to Use
+
+- Multiple ways to perform a task
+- Want to switch algorithms at runtime
+- Avoid conditional statements for algorithm selection
+- Isolate algorithm implementation details
+
+### Pros and Cons
+
+**Pros:**
+
+- Open/Closed Principle
+- Runtime algorithm switching
+- Isolates algorithm implementation
+- Eliminates conditional statements
+
+**Cons:**
+
+- Clients must be aware of different strategies
+- Increases number of objects
+- Communication overhead between strategy and context
+
+### Real-world Examples
+
+- Sorting algorithms
+- Compression algorithms
+- Payment processing
+- Validation strategies
+
+### Interview Questions
+
+1. **Q: How does Strategy differ from State pattern?**
+   A: Strategy chooses algorithm externally; State changes behavior based on internal state.
+
+2. **Q: When would you use Strategy over inheritance?**
+   A: When you need runtime algorithm switching and want to avoid class explosion.
+
+---
+
+## Template Method Pattern
+
+### Definition and Purpose
+
+Template Method defines the skeleton of an algorithm in a base class, letting subclasses override specific steps without changing the algorithm's structure.
+
+### Problem it Solves
+
+- Common algorithm structure with varying implementations
+- Want to control which parts of algorithm can be overridden
+- Avoid code duplication in similar algorithms
+
+### Implementation
+
+```java
+// Abstract class with template method
+abstract class DataProcessor {
+
+    // Template method
+    public final void process() {
+        readData();
+        processData();
+        writeData();
+    }
+
+    // Abstract methods to be implemented by subclasses
+    protected abstract void readData();
+    protected abstract void processData();
+
+    // Concrete method with default implementation
+    protected void writeData() {
+        System.out.println("Writing processed data to output");
+    }
+
+    // Hook method (optional override)
+    protected boolean shouldValidate() {
+        return true;
+    }
+}
+
+// Concrete implementations
+class CSVDataProcessor extends DataProcessor {
+    protected void readData() {
+        System.out.println("Reading data from CSV file");
+    }
+
+    protected void processData() {
+        System.out.println("Processing CSV data");
+    }
+}
+
+class XMLDataProcessor extends DataProcessor {
+    protected void readData() {
+        System.out.println("Reading data from XML file");
+    }
+
+    protected void processData() {
+        System.out.println("Processing XML data");
+    }
+
+    // Override hook method
+    protected boolean shouldValidate() {
+        return false;
+    }
+}
+
+class DatabaseDataProcessor extends DataProcessor {
+    protected void readData() {
+        System.out.println("Reading data from database");
+    }
+
+    protected void processData() {
+        System.out.println("Processing database data");
+    }
+
+    // Override concrete method
+    protected void writeData() {
+        System.out.println("Writing data back to database");
+    }
+}
+
+// Usage
+DataProcessor csvProcessor = new CSVDataProcessor();
+csvProcessor.process();
+
+DataProcessor xmlProcessor = new XMLDataProcessor();
+xmlProcessor.process();
+```
+
+### When to Use
+
+- Multiple classes have similar algorithms with minor differences
+- Want to control which parts of algorithm can be overridden
+- Common behavior should be factored out to avoid duplication
+
+### Pros and Cons
+
+**Pros:**
+
+- Code reuse through inheritance
+- Controls which parts can be overridden
+- Follows Hollywood Principle ("Don't call us, we'll call you")
+
+**Cons:**
+
+- Limited flexibility compared to composition
+- Inheritance-based approach
+- Difficult to maintain with complex hierarchies
+
+### Real-world Examples
+
+- Framework lifecycle methods
+- Data processing pipelines
+- Testing frameworks (setup, test, teardown)
+- Servlet lifecycle methods
+
+### Interview Questions
+
+1. **Q: How does Template Method promote code reuse?**
+   A: Common algorithm structure is defined once in base class, only varying parts are implemented in subclasses.
+
+2. **Q: What's the difference between Template Method and Strategy?**
+   A: Template Method uses inheritance to vary parts of algorithm; Strategy uses composition to vary entire algorithm.
+
+---
+
+## Visitor Pattern
+
+### Definition and Purpose
+
+Visitor pattern represents an operation to be performed on elements of an object structure. It lets you define new operations without changing the classes of elements.
+
+### Problem it Solves
+
+- Need to perform operations on objects of different types
+- Want to add new operations without modifying existing classes
+- Operations are not related to the objects they operate on
+
+### Implementation
+
+```java
+// Visitor interface
+interface ShapeVisitor {
+    void visit(Circle circle);
+    void visit(Rectangle rectangle);
+    void visit(Triangle triangle);
+}
+
+// Element interface
+interface Shape {
+    void accept(ShapeVisitor visitor);
+}
+
+// Concrete elements
+class Circle implements Shape {
+    private double radius;
+
+    public Circle(double radius) {
+        this.radius = radius;
+    }
+
+    public double getRadius() {
+        return radius;
+    }
+
+    public void accept(ShapeVisitor visitor) {
+        visitor.visit(this);
+    }
+}
+
+class Rectangle implements Shape {
+    private double width, height;
+
+    public Rectangle(double width, double height) {
+        this.width = width;
+        this.height = height;
+    }
+
+    public double getWidth() { return width; }
+    public double getHeight() { return height; }
+
+    public void accept(ShapeVisitor visitor) {
+        visitor.visit(this);
+    }
+}
+
+class Triangle implements Shape {
+    private double base, height;
+
+    public Triangle(double base, double height) {
+        this.base = base;
+        this.height = height;
+    }
+
+    public double getBase() { return base; }
+    public double getHeight() { return height; }
+
+    public void accept(ShapeVisitor visitor) {
+        visitor.visit(this);
+    }
+}
+
+// Concrete visitors
+class AreaCalculator implements ShapeVisitor {
+    public void visit(Circle circle) {
+        double area = Math.PI * circle.getRadius() * circle.getRadius();
+        System.out.println("Circle area: " + area);
+    }
+
+    public void visit(Rectangle rectangle) {
+        double area = rectangle.getWidth() * rectangle.getHeight();
+        System.out.println("Rectangle area: " + area);
+    }
+
+    public void visit(Triangle triangle) {
+        double area = 0.5 * triangle.getBase() * triangle.getHeight();
+        System.out.println("Triangle area: " + area);
+    }
+}
+
+class PerimeterCalculator implements ShapeVisitor {
+    public void visit(Circle circle) {
+        double perimeter = 2 * Math.PI * circle.getRadius();
+        System.out.println("Circle perimeter: " + perimeter);
+    }
+
+    public void visit(Rectangle rectangle) {
+        double perimeter = 2 * (rectangle.getWidth() + rectangle.getHeight());
+        System.out.println("Rectangle perimeter: " + perimeter);
+    }
+
+    public void visit(Triangle triangle) {
+        // Simplified - assumes equilateral triangle
+        double perimeter = 3 * triangle.getBase();
+        System.out.println("Triangle perimeter: " + perimeter);
+    }
+}
+
+// Usage
+List<Shape> shapes = Arrays.asList(
+    new Circle(5),
+    new Rectangle(4, 6),
+    new Triangle(3, 4)
+);
+
+ShapeVisitor areaCalculator = new AreaCalculator();
+ShapeVisitor perimeterCalculator = new PerimeterCalculator();
+
+for (Shape shape : shapes) {
+    shape.accept(areaCalculator);
+    shape.accept(perimeterCalculator);
+}
+```
+
+### When to Use
+
+- Object structure contains many classes with differing interfaces
+- Need to perform many distinct operations on objects
+- Want to add new operations without changing existing classes
+- Operations are not related to the objects they operate on
+
+### Pros and Cons
+
+**Pros:**
+
+- Open/Closed Principle
+- Single Responsibility Principle
+- Can accumulate state while visiting elements
+- Can work with objects of different types
+
+**Cons:**
+
+- Adding new element types is difficult
+- Might break encapsulation
+- Can be overkill for simple operations
+
+### Real-world Examples
+
+- Compiler design (AST traversal)
+- Document processing (XML/HTML parsing)
+- File system operations
+- Reporting systems
+
+### Interview Questions
+
+1. **Q: When would you use Visitor over adding methods to classes?**
+   A: When you can't modify existing classes or when operations are not core to the objects.
+
+2. **Q: What's the main drawback of Visitor pattern?**
+   A: Adding new element types requires modifying all visitor interfaces and implementations.
+
+---
+
+## Summary
+
+Behavioral patterns define how objects interact and distribute responsibilities:
+
+- **Chain of Responsibility**: Pass requests along handler chain
+- **Command**: Encapsulate requests as objects
+- **Iterator**: Access collection elements sequentially
+- **Mediator**: Define object interaction through mediator
+- **Memento**: Capture and restore object state
+- **Observer**: Notify multiple objects of state changes
+- **State**: Change behavior based on internal state
+- **Strategy**: Encapsulate interchangeable algorithms
+- **Template Method**: Define algorithm skeleton in base class
+- **Visitor**: Define operations on object structure elements
+
+Choose based on your specific interaction and responsibility distribution needs.

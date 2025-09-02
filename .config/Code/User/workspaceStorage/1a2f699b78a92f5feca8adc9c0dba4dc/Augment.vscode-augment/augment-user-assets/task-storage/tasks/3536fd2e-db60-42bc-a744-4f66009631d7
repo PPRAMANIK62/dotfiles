@@ -1,0 +1,9 @@
+{
+  "uuid": "3536fd2e-db60-42bc-a744-4f66009631d7",
+  "name": "Current Task List",
+  "description": "Root task for conversation __NEW_AGENT__",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755235376889,
+  "lastUpdatedBy": "USER"
+}

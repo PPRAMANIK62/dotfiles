@@ -1,0 +1,9 @@
+{
+  "uuid": "b9852b7a-eda7-4c90-8b18-8e9847da8a41",
+  "name": "Simplify TldrawCanvas.tsx",
+  "description": "Remove complex preview creation logic and project-specific handling. Use project managers for preview shape creation",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755166148589,
+  "lastUpdatedBy": "AGENT"
+}

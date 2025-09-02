@@ -1,0 +1,9 @@
+{
+  "uuid": "67f062c8-4cdc-41c5-b3e1-48da6482ea88",
+  "name": "Update Preview Shape Creation Logic",
+  "description": "Update the preview shape creation to use environment-specific preview information",
+  "state": "CANCELLED",
+  "subTasks": [],
+  "lastUpdated": 1755118071068,
+  "lastUpdatedBy": "AGENT"
+}

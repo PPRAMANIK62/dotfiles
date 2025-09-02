@@ -1,0 +1,98 @@
+import { createScopedLogger } from "~/utils/logger";
+
+const logger = createScopedLogger("HTMLInjection");
+
+/**
+ * Script that listens for injection messages from the parent window
+ */
+export const INJECTION_LISTENER_SCRIPT = `
+<script>
+window.addEventListener('message', (event) => {
+  if (event.data?.type === 'FIDDLE_INJECT_SCRIPT') {
+    try {
+      const script = document.createElement('script');
+      script.textContent = event.data.script;
+      document.head.appendChild(script);
+      console.log('Injected script executed');
+    } catch (err) {
+      console.error('Failed to execute injected script:', err);
+    }
+  }
+});
+</script>`;
+
+/**
+ * Check if HTML content already has the injection listener
+ */
+export function hasInjectionListener(htmlContent: string): boolean {
+  return htmlContent.includes("FIDDLE_INJECT_SCRIPT");
+}
+
+/**
+ * Add injection listener to HTML content if it doesn't already have one
+ */
+export function ensureInjectionListener(htmlContent: string): string {
+  if (hasInjectionListener(htmlContent)) {
+    logger.debug("HTML already has injection listener");
+    return htmlContent;
+  }
+
+  // Try to inject after <head> tag
+  if (htmlContent.includes("<head>")) {
+    const injectedContent = htmlContent.replace("<head>", `<head>${INJECTION_LISTENER_SCRIPT}`);
+    logger.debug("Added injection listener after <head> tag");
+    return injectedContent;
+  }
+
+  // Try to inject before </head> tag
+  if (htmlContent.includes("</head>")) {
+    const injectedContent = htmlContent.replace(
+      "</head>",
+      `${INJECTION_LISTENER_SCRIPT}
+</head>`
+    );
+    logger.debug("Added injection listener before </head> tag");
+    return injectedContent;
+  }
+
+  // If no head tag found, try to inject after <html> tag
+  if (htmlContent.includes("<html")) {
+    const htmlTagMatch = htmlContent.match(/<html[^>]*>/);
+    if (htmlTagMatch) {
+      const injectedContent = htmlContent.replace(
+        htmlTagMatch[0],
+        `${htmlTagMatch[0]}
+<head>${INJECTION_LISTENER_SCRIPT}
+</head>`
+      );
+      logger.debug("Added injection listener with new head section");
+      return injectedContent;
+    }
+  }
+
+  // If no html tag found, prepend the script
+  const injectedContent = `<!DOCTYPE html>
+<html>
+<head>${INJECTION_LISTENER_SCRIPT}
+</head>
+<body>
+${htmlContent}
+</body>
+</html>`;
+
+  logger.debug("Wrapped content with HTML structure and injection listener");
+  return injectedContent;
+}
+
+/**
+ * Process HTML file content to ensure it has injection capabilities
+ */
+export function processHTMLFile(filePath: string, content: string): string {
+  // Only process HTML files
+  if (!filePath.toLowerCase().endsWith(".html")) {
+    return content;
+  }
+
+  logger.debug(`Processing HTML file: ${filePath}`);
+  return ensureInjectionListener(content);
+}

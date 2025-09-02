@@ -1,0 +1,9 @@
+{
+  "uuid": "5b398fbe-9ceb-4e55-9cbe-e1aa8030dd1b",
+  "name": "Reimplement TldrawCanvas with Environment System",
+  "description": "Rewrite TldrawCanvas.tsx to use the new environment separation architecture instead of old mixed logic",
+  "state": "CANCELLED",
+  "subTasks": [],
+  "lastUpdated": 1755118071067,
+  "lastUpdatedBy": "AGENT"
+}

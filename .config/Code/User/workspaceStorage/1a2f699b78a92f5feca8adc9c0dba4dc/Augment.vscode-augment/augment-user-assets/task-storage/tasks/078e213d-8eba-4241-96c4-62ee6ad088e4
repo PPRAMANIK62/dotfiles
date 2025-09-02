@@ -1,0 +1,9 @@
+{
+  "uuid": "078e213d-8eba-4241-96c4-62ee6ad088e4",
+  "name": "Create Hot Reload Manager",
+  "description": "Create a centralized hot reload manager to coordinate smooth updates across all iframes, replacing the harsh reload system with progressive hot reload strategies.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754978916559,
+  "lastUpdatedBy": "AGENT"
+}

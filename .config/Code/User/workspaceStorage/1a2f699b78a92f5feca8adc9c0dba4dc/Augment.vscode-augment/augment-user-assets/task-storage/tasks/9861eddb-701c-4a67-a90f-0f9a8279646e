@@ -1,0 +1,9 @@
+{
+  "uuid": "9861eddb-701c-4a67-a90f-0f9a8279646e",
+  "name": "Investigate/Triage/Understand the problem",
+  "description": "Identify where iframe animations are initialized and updated, how editor config is loaded and persisted across state changes, and where selection/preview scoping logic exists. Confirm the exact code paths for UPDATE_ANIMATION messaging, selection-mode changes, and any preview-scoped checks (e.g., 'preview #' or same-page constraints).",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754760429734,
+  "lastUpdatedBy": "AGENT"
+}

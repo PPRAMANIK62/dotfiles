@@ -1,0 +1,9 @@
+{
+  "uuid": "0bbdafa5-071e-420e-9d00-90fcc2db695b",
+  "name": "Reimplement Workbench Store",
+  "description": "Rewrite workbench store to use environment managers for all operations instead of mixed conditional logic",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755117721408,
+  "lastUpdatedBy": "AGENT"
+}

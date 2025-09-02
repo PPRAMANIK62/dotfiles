@@ -1,0 +1,9 @@
+{
+  "uuid": "decdae29-b92a-42b1-a549-2b3633726c9c",
+  "name": "Test the restructured system",
+  "description": "Verify that all three project types (Next.js, Storybook, Legacy variants) still work correctly after restructuring",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755166346676,
+  "lastUpdatedBy": "AGENT"
+}

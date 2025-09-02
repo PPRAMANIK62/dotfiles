@@ -1,0 +1,187 @@
+{
+    "entries": [
+        [
+            ".gitignore",
+            {
+                "mtime": 1755345467328,
+                "name": "456d140c2d9a835f8d9c79952a09472cb24151281905b931dd28cd35974fa83b"
+            }
+        ],
+        [
+            ".npmignore",
+            {
+                "mtime": 1755349426374,
+                "name": "b1cef6636dda779a14cbe96f92aa7dbc26aeb9d1585dd8c03c318094df36eed0"
+            }
+        ],
+        [
+            "LICENSE",
+            {
+                "mtime": 1755349432681,
+                "name": "c711fbe0022194db9b556fae12d4dc358a32a7836e8f42977e25e53f28323421"
+            }
+        ],
+        [
+            "README.md",
+            {
+                "mtime": 1755686362440,
+                "name": "172350d4c628d77dfe88e8844d254fe0fdd2f13fac8c52d07e20a939d4402842"
+            }
+        ],
+        [
+            "package.json",
+            {
+                "mtime": 1755687765541,
+                "name": "0bd9c64800c3a38cd3f19b5d9885cd1588826c5b9140b2d45efa062a3dca7a73"
+            }
+        ],
+        [
+            "tsconfig.json",
+            {
+                "mtime": 1755344955778,
+                "name": "4c5ca441056e7190a629edfffbfb2992373e4a744d123a6cc16b57b086cc3358"
+            }
+        ],
+        [
+            "src/shared/colors.ts",
+            {
+                "mtime": 1755346057543,
+                "name": "dac691bcc2989b7b924ba21e608d1636c8e72bce6dbb1fc580223205a40bf9fd"
+            }
+        ],
+        [
+            "src/shared/constants.ts",
+            {
+                "mtime": 1755685142697,
+                "name": "8918fa17ce920460e93bd9188af34051fffff6f85aa538c8297adfe412946b0a"
+            }
+        ],
+        [
+            "src/shared/error.ts",
+            {
+                "mtime": 1755346105495,
+                "name": "287e7ee733e0901e4f51ea646bb64a8caf5c594915657b8dfb729327f86a2bea"
+            }
+        ],
+        [
+            "src/shared/prompt.ts",
+            {
+                "mtime": 1755346031766,
+                "name": "cb5ac205f223dbadc472d78409a21393c8a6985631e3d7eddfbf5d2bd51e5e89"
+            }
+        ],
+        [
+            "src/shared/round.ts",
+            {
+                "mtime": 1755344795404,
+                "name": "cda7e4d934fe0213d92aa688a68369b84728e1944b6ff12c5ec4f417ab304614"
+            }
+        ],
+        [
+            "src/shared/validation.ts",
+            {
+                "mtime": 1755686390100,
+                "name": "fa7cc4e824060b2c2ee6ee4ca1c878368e2f85a31841270d726b71927f8b996c"
+            }
+        ],
+        [
+            "src/cli/main.ts",
+            {
+                "mtime": 1755686381081,
+                "name": "137d0ac7e47e1426b4b0159937c9e3720d361bcb22d3ef1e208dc73c75bf6deb"
+            }
+        ],
+        [
+            "src/calculators/pelton/formulas.ts",
+            {
+                "mtime": 1755344889162,
+                "name": "4d323f6e9e0b186676024c7deef9cf548f73188448561cdd38d5850256a877db"
+            }
+        ],
+        [
+            "src/calculators/pelton/index.ts",
+            {
+                "mtime": 1755346162803,
+                "name": "9a1bddb85643dff88bcb2e08254cee24e558df15d3fa771e67ac499ed6ce5ac1"
+            }
+        ],
+        [
+            "src/calculators/pelton/io.ts",
+            {
+                "mtime": 1755374714893,
+                "name": "0fc173ef064620957e2ac65ff193d9465a126d31f7d033ca226f296ab644345c"
+            }
+        ],
+        [
+            "src/calculators/francis/formulas.ts",
+            {
+                "mtime": 1755344844315,
+                "name": "f0165fdd609cb68988915a6879121db96ddaa0a1d27e866925ea3e4001ec6db7"
+            }
+        ],
+        [
+            "src/calculators/francis/index.ts",
+            {
+                "mtime": 1755346123126,
+                "name": "330d3cef1086d0b10b70fa3bb46dd42fabe98572d8e54a78ee2b4d7b92d2ac31"
+            }
+        ],
+        [
+            "src/calculators/francis/io.ts",
+            {
+                "mtime": 1755374701269,
+                "name": "c6cc8b36a5e5fd3a2eb4bf02ed6c9077a753647b270fd761d639c12002d2ab29"
+            }
+        ],
+        [
+            "scripts/deploy.sh",
+            {
+                "mtime": 1755686990605,
+                "name": "222a20a4dbbc2dd583f1ef8727ba9c6633473acb1f20764441ea4f5d5a03c8af"
+            }
+        ],
+        [
+            "docs/QUICK_DEPLOY.md",
+            {
+                "mtime": 1755353148961,
+                "name": "1576d6b3c48e1258c7218a694d25b7587567b6280b3a618b2e172721d4c4dfd5"
+            }
+        ],
+        [
+            "docs/improvements.md",
+            {
+                "mtime": 1755411485716,
+                "name": "ee034d52953ca666aa4a5ec23439e92428e4f43696bf73e6bbcd8fdc91c86ace"
+            }
+        ],
+        [
+            "docs/DEPLOYMENT.md",
+            {
+                "mtime": 1755353093320,
+                "name": "99c0cd51e3155ca9854fc069c0f60bcaa2d240f12b46cfd28625fe14086ff279"
+            }
+        ],
+        [
+            "src/calculators/kaplan/index.ts",
+            {
+                "mtime": 1755685971284,
+                "name": "f46e161c2e2c80cb91ec2ac5c086aac04247494fb0be534d870f7f4135cf2dd7"
+            }
+        ],
+        [
+            "src/calculators/kaplan/formulas.ts",
+            {
+                "mtime": 1755695836319,
+                "name": "ceea5a84343d32ff62666599f94022d52bc2ff992c19566e3425b0c23217fdc8"
+            }
+        ],
+        [
+            "src/calculators/kaplan/io.ts",
+            {
+                "mtime": 1755686370526,
+                "name": "0213feb2503609f64191635bcddbe226a987c7106ece39d1c97c4a25bac5a85d"
+            }
+        ]
+    ],
+    "namingVersion": 2023102300
+}

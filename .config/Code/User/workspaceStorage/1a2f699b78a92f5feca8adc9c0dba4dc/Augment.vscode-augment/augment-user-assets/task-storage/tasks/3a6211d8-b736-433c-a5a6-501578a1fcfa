@@ -1,0 +1,9 @@
+{
+  "uuid": "3a6211d8-b736-433c-a5a6-501578a1fcfa",
+  "name": "Remove Legacy Template Selection Code",
+  "description": "Clean up old hardcoded template selection logic that's been replaced by the new system",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755115488489,
+  "lastUpdatedBy": "AGENT"
+}

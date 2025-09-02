@@ -1,0 +1,9 @@
+{
+  "uuid": "3ffe79f1-85f0-4cbb-a5b1-bf7260ffa6af",
+  "name": "Add File Change Detection",
+  "description": "Integrate hot reload triggers with the FilesStore to automatically trigger smooth reloads when files are saved, eliminating the need for manual refreshes.",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1754979054828,
+  "lastUpdatedBy": "AGENT"
+}

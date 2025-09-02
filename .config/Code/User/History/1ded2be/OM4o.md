@@ -1,0 +1,10 @@
+- [ ] **TCP/IP stack**
+- [ ] OSI model layers
+- [ ] TCP vs. UDP
+- [ ] **HTTP protocol**
+  - [ ] Request methods (GET, POST, etc.)
+  - [ ] Status codes
+- [ ] **DNS (Domain Name System)**
+  - [ ] Resolution process
+- [ ] **Routing algorithms**
+  - [ ] Shortest Path algorithms (Dijkstra's, Bellman-Ford)

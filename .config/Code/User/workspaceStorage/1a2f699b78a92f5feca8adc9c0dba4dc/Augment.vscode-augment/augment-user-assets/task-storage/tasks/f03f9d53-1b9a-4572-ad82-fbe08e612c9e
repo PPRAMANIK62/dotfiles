@@ -1,0 +1,9 @@
+{
+  "uuid": "f03f9d53-1b9a-4572-ad82-fbe08e612c9e",
+  "name": "Test New TldrawCanvas Implementation",
+  "description": "Verify that the reimplemented TldrawCanvas works correctly with all environment types",
+  "state": "CANCELLED",
+  "subTasks": [],
+  "lastUpdated": 1755118071069,
+  "lastUpdatedBy": "AGENT"
+}

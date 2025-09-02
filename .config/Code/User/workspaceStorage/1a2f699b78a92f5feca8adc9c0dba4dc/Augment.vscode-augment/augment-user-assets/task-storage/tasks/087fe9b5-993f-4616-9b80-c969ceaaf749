@@ -1,0 +1,9 @@
+{
+  "uuid": "087fe9b5-993f-4616-9b80-c969ceaaf749",
+  "name": "Clean Up Old Variant Detection Logic",
+  "description": "Remove old variant detection and management code that's now handled by VariantEnvironment",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755115488468,
+  "lastUpdatedBy": "AGENT"
+}

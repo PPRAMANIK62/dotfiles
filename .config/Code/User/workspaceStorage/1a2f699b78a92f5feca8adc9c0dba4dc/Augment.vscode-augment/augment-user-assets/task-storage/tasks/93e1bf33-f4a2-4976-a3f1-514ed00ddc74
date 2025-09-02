@@ -1,0 +1,9 @@
+{
+  "uuid": "93e1bf33-f4a2-4976-a3f1-514ed00ddc74",
+  "name": "Update workbench store for action completion coordination",
+  "description": "Add methods to workbench store to track and coordinate action completion with chat streaming",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755270871680,
+  "lastUpdatedBy": "AGENT"
+}

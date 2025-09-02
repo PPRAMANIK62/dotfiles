@@ -1,0 +1,9 @@
+{
+  "uuid": "b16a13e3-35bc-4a5b-9744-1b52b009ab0a",
+  "name": "Redesign Preview System",
+  "description": "Separate preview strategies for Storybook (port 6006), Variants (multiple ports), and Single-page (port 3000) projects",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755109171441,
+  "lastUpdatedBy": "AGENT"
+}

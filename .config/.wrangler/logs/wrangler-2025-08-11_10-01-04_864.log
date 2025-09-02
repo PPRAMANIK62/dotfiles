@@ -1,0 +1,128 @@
+
+--- 2025-08-11T10:01:05.171Z debug
+🪵  Writing logs to "/home/ppramanik62/.config/.wrangler/logs/wrangler-2025-08-11_10-01-04_864.log"
+---
+
+--- 2025-08-11T10:01:05.171Z debug
+No experimental flag store instantiated
+---
+
+--- 2025-08-11T10:01:05.171Z debug
+Attempted to use flag "JSON_CONFIG_FILE" which has not been instantiated
+---
+
+--- 2025-08-11T10:01:05.176Z debug
+Configuration file belonging to ⚡️ Pages ⚡️ project detected.
+---
+
+--- 2025-08-11T10:01:05.177Z debug
+Failed to load .env file "/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars": Error: ENOENT: no such file or directory, open '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+    at Object.openSync (node:fs:555:18)
+    at Object.readFileSync (node:fs:439:35)
+    at tryLoadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:562:34)
+    at loadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:575:10)
+    at getVarsForDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev/dev-vars.ts:29:17)
+    at getBindings (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev.tsx:1396:7)
+    at getMiniflareOptionsFromConfig (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:147:19)
+    at /home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:114:9
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:63:14)
+    at run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/experimental-flags.ts:14:8)
+    at getPlatformProxy (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:108:33)
+    at configureServer (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/cloudflare-proxy-plugin.js:55:17)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:63299:20)
+    at configResolved (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/plugin.js:759:27)
+    at async Promise.all (index 3)
+    at resolveConfig (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:66626:3)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:62977:18)
+    at dev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/dev.js:39:16)
+    at Object.viteDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/commands.js:221:3)
+    at Object.run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/run.js:271:7) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+}
+---
+
+--- 2025-08-11T10:01:05.322Z debug
+Failed to load .env file "/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars": Error: ENOENT: no such file or directory, open '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+    at Object.openSync (node:fs:555:18)
+    at Object.readFileSync (node:fs:439:35)
+    at tryLoadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:562:34)
+    at loadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:575:10)
+    at getVarsForDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev/dev-vars.ts:29:17)
+    at getPlatformProxy (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:125:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at configureServer (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/cloudflare-proxy-plugin.js:55:11)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:63299:20)
+    at configResolved (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/plugin.js:759:27)
+    at async Promise.all (index 3)
+    at resolveConfig (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:66626:3)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:62977:18)
+    at dev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/dev.js:39:16)
+    at Object.viteDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/commands.js:221:3)
+    at Object.run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/run.js:271:7) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+}
+---
+
+--- 2025-08-11T10:01:05.326Z debug
+No experimental flag store instantiated
+---
+
+--- 2025-08-11T10:01:05.326Z debug
+Attempted to use flag "JSON_CONFIG_FILE" which has not been instantiated
+---
+
+--- 2025-08-11T10:01:05.327Z debug
+Configuration file belonging to ⚡️ Pages ⚡️ project detected.
+---
+
+--- 2025-08-11T10:01:05.327Z debug
+Failed to load .env file "/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars": Error: ENOENT: no such file or directory, open '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+    at Object.openSync (node:fs:555:18)
+    at Object.readFileSync (node:fs:439:35)
+    at tryLoadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:562:34)
+    at loadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:575:10)
+    at getVarsForDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev/dev-vars.ts:29:17)
+    at getBindings (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev.tsx:1396:7)
+    at getMiniflareOptionsFromConfig (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:147:19)
+    at /home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:114:9
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:63:14)
+    at run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/experimental-flags.ts:14:8)
+    at getPlatformProxy (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:108:33)
+    at configureServer (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/cloudflare-proxy-plugin.js:55:17)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:63299:20)
+    at dev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/dev.js:39:16)
+    at Object.viteDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/commands.js:221:3)
+    at Object.run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/run.js:271:7) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+}
+---
+
+--- 2025-08-11T10:01:05.433Z debug
+Failed to load .env file "/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars": Error: ENOENT: no such file or directory, open '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+    at Object.openSync (node:fs:555:18)
+    at Object.readFileSync (node:fs:439:35)
+    at tryLoadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:562:34)
+    at loadDotEnv (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/config/index.ts:575:10)
+    at getVarsForDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/dev/dev-vars.ts:29:17)
+    at getPlatformProxy (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/wrangler@3.63.2_@cloudflare+workers-types@4.20240620.0_bufferutil@4.0.9_utf-8-validate@6.0.5/node_modules/wrangler/src/api/integrations/platform/index.ts:125:15)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at configureServer (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/cloudflare-proxy-plugin.js:55:11)
+    at _createServer (file:///home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/vite@5.3.1_@types+node@16.18.11_sass@1.77.6/node_modules/vite/dist/node/chunks/dep-BcXSligG.js:63299:20)
+    at dev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/vite/dev.js:39:16)
+    at Object.viteDev (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/commands.js:221:3)
+    at Object.run (/home/ppramanik62/Desktop/todo/work/fiddle/node_modules/.pnpm/@remix-run+dev@2.16.8_@remix-run+react@2.16.8_react-dom@18.3.1_react@18.3.1__react@18.3.1_typ_d6iuxuzvsrdxx6ag4snvsljxsu/node_modules/@remix-run/dev/dist/cli/run.js:271:7) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/ppramanik62/Desktop/todo/work/fiddle/.dev.vars'
+}
+---

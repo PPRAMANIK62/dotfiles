@@ -1,0 +1,9 @@
+{
+  "uuid": "e4ff0baa-a71e-417a-a38e-05c4cc4850e7",
+  "name": "Set up shadcn/ui components",
+  "description": "Initialize shadcn/ui and install essential components (Button, Input, Card, etc.)",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755418860976,
+  "lastUpdatedBy": "AGENT"
+}

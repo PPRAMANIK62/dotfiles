@@ -1,0 +1,179 @@
+import { useStore } from "@nanostores/react";
+import { useEffect, useRef, useState } from "react";
+import { toast } from "react-toastify";
+import { Pane } from "tweakpane";
+import { PanelHeader } from "~/components/ui/PanelHeader";
+import { selectedElementStore } from "~/lib/stores/selection";
+import { addOrUpdateEditorConfig, getEditorConfig } from "~/lib/supabase/projectService";
+import { flattenConfigToParams } from "~/utils/configTransforms";
+
+// Type definitions for animation config
+type AnimationControl = {
+  value: any;
+  min?: number;
+  max?: number;
+  step?: number;
+  options?: any;
+};
+
+export function AnimationPanel() {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const paneRef = useRef<Pane | null>(null);
+  const paramsRef = useRef<Record<string, any>>({});
+  const selectedElement = useStore(selectedElementStore.element);
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const cleanup = () => {
+    if (paneRef.current) {
+      paneRef.current.dispose();
+      paneRef.current = null;
+    }
+  };
+
+  const handleControlChange = async (name: string, value: any) => {
+    if (!selectedElement?.nodeId || !selectedElement?.configId) {
+      return;
+    }
+
+    const currentConfig = await getEditorConfig(selectedElement.nodeId, selectedElement.configId);
+
+    if (!currentConfig || !currentConfig.config) {
+      return;
+    }
+
+    let updated = false;
+    for (const [_folder, controls] of Object.entries(currentConfig.config)) {
+      for (const [controlName, control] of Object.entries(controls as Record<string, AnimationControl>)) {
+        if (controlName === name) {
+          (control as AnimationControl).value = value;
+          updated = true;
+          break;
+        }
+      }
+    }
+
+    // Send animation update to all iframes since we don't know which one contains the element
+    const iframes = document.querySelectorAll("iframe");
+    iframes.forEach((iframe) => {
+      if (iframe.contentWindow) {
+        iframe.contentWindow.postMessage(
+          {
+            type: "UPDATE_ANIMATION",
+            payload: {
+              configId: selectedElement.configId,
+              params: paramsRef.current,
+            },
+          },
+          "*"
+        );
+      }
+    });
+
+    if (updated) {
+      try {
+        await addOrUpdateEditorConfig(selectedElement.nodeId, selectedElement.configId, currentConfig.config);
+      } catch (error) {
+        console.error("Error auto-saving changes:", error);
+        toast.error("Failed to save changes");
+      }
+    }
+  };
+
+  useEffect(() => {
+    if (!selectedElement?.configId || !selectedElement?.nodeId || !containerRef.current) {
+      cleanup();
+      return;
+    }
+
+    let mounted = true;
+
+    const initializePane = async () => {
+      cleanup();
+      setIsLoading(true);
+      setError(null);
+
+      try {
+        if (!selectedElement.nodeId || !selectedElement.configId) {
+          return;
+        }
+
+        const config = await getEditorConfig(selectedElement.nodeId, selectedElement.configId);
+
+        if (!config || !config.config || !mounted || !containerRef.current) {
+          return;
+        }
+
+        const pane = new Pane({
+          container: containerRef.current,
+          title: "Animation Controls",
+        });
+
+        paneRef.current = pane;
+        paramsRef.current = flattenConfigToParams(config);
+
+        Object.entries(config.config).forEach(([folder, controls]) => {
+          const folderPane = (pane as any).addFolder({ title: folder });
+          Object.entries(controls as Record<string, AnimationControl>).forEach(([name, control]) => {
+            const typedControl = control as AnimationControl;
+            folderPane
+              .addBinding(paramsRef.current, name, {
+                min: typedControl.min,
+                max: typedControl.max,
+                step: typedControl.step,
+                label: name,
+                options: typedControl.options,
+              })
+              .on("change", (ev: any) => {
+                if (mounted) {
+                  handleControlChange(name, ev.value);
+                }
+              });
+          });
+        });
+
+        if (!mounted) {
+          pane.dispose();
+          paneRef.current = null;
+        }
+      } catch (error) {
+        console.error("Error initializing controls:", error);
+        setError("Failed to initialize controls");
+      } finally {
+        if (mounted) {
+          setIsLoading(false);
+          setError(null);
+        }
+      }
+    };
+
+    initializePane();
+
+    return () => {
+      mounted = false;
+      cleanup();
+    };
+  }, [selectedElement?.configId, selectedElement?.nodeId]);
+
+  if (!selectedElement?.configId) {
+    return null;
+  }
+
+  return (
+    <div className="h-full flex flex-col shadow-sm overflow-hidden">
+      <PanelHeader>
+        <span>Animation Controls</span>
+      </PanelHeader>
+      <div className="flex-1 overflow-auto">
+        <div ref={containerRef}>
+          {selectedElement?.configId && (
+            <div className="text-sm">
+              {isLoading && <div className="text-xs text-gray-500">Loading configuration...</div>}
+              {error && <div className="text-xs text-red-500">{error}</div>}
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

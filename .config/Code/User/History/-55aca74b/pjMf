@@ -1,0 +1,3 @@
+# User Preferences
+- User prefers to avoid Storybook dependencies and wants alternative solutions for generating component stories and documentation.
+- User wants true hot reloading where iframes update content without any refresh or reload - no complete iframe refreshing should occur, maintaining current state, and specifically requests not to modify injection-script.ts file.

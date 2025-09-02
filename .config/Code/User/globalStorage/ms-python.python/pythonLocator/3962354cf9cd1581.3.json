@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "executable": "/home/ppramanik62/Desktop/todo/assignments/fiber-challenge-backup-PPRAMANIK62/.venv/bin/python",
+    "prefix": "/home/ppramanik62/Desktop/todo/assignments/fiber-challenge-backup-PPRAMANIK62/.venv",
+    "version": "3.13.7.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/ppramanik62/Desktop/todo/assignments/fiber-challenge-backup-PPRAMANIK62/.venv/bin/python",
+      "/home/ppramanik62/Desktop/todo/assignments/fiber-challenge-backup-PPRAMANIK62/.venv/bin/python3",
+      "/home/ppramanik62/Desktop/todo/assignments/fiber-challenge-backup-PPRAMANIK62/.venv/bin/python3.13"
+    ]
+  },
+  "symlinks": []
+}

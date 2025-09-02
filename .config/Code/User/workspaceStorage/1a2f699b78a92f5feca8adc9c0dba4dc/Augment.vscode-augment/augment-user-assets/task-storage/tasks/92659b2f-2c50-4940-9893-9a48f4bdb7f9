@@ -1,0 +1,9 @@
+{
+  "uuid": "92659b2f-2c50-4940-9893-9a48f4bdb7f9",
+  "name": "Add completion tracking to ActionRunner",
+  "description": "Modify ActionRunner to track when all actions for an artifact are complete and emit completion events",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755270792495,
+  "lastUpdatedBy": "AGENT"
+}

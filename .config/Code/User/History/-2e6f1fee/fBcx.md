@@ -1,0 +1,79 @@
+- [ ] **Relational databases (SQL)**
+  - [ ] Normalization forms
+    - [ ] First Normal Form (1NF)
+    - [ ] Second Normal Form (2NF)
+    - [ ] Third Normal Form (3NF)
+    - [ ] Boyce-Codd Normal Form (BCNF)
+  - [ ] Joins
+    - [ ] Inner joins
+    - [ ] Outer joins (left, right, full)
+    - [ ] Cross joins
+  - [ ] SQL Data Manipulation Language (DML)
+    - [ ] SELECT statement
+    - [ ] INSERT statement
+    - [ ] UPDATE statement
+    - [ ] DELETE statement
+    - [ ] MERGE statement
+    - [ ] TRUNCATE statement
+    - [ ] UPSERT operations
+    - [ ] Explicit vs. Implicit transactions
+    - [ ] Control-of-flow language (e.g., CASE, IF-ELSE)
+  - [ ] SQL Data Definition Language (DDL)
+    - [ ] CREATE statement
+    - [ ] ALTER statement
+    - [ ] DROP statement
+  - [ ] SQL Data Control Language (DCL)
+    - [ ] GRANT statement
+    - [ ] REVOKE statement
+  - [ ] SQL Data Query Language (DQL)
+    - [ ] Subqueries
+    - [ ] Aggregate functions (e.g., SUM, AVG, COUNT)
+    - [ ] GROUP BY and HAVING clauses
+    - [ ] Window functions
+  - [ ] Transaction Control
+    - [ ] COMMIT statement
+    - [ ] ROLLBACK statement
+  - [ ] Database Constraints
+    - [ ] Primary key
+    - [ ] Foreign key
+    - [ ] Unique constraint
+    - [ ] Check constraint
+    - [ ] Default constraint
+  - [ ] Stored Procedures and Functions
+    - [ ] Creation
+    - [ ] Execution
+    - [ ] Parameters
+  - [ ] Triggers
+    - [ ] Types of triggers (BEFORE, AFTER)
+    - [ ] Trigger execution order
+  - [ ] Views
+    - [ ] Materialized views vs. regular views
+    - [ ] Advantages and use cases
+- [ ] **NoSQL databases**
+  - [ ] Types
+    - [ ] Document-based
+    - [ ] Key-value
+    - [ ] Column-family
+    - [ ] Graph
+  - [ ] Examples
+    - [ ] MongoDB Interview Questions
+    - [ ] Redis Interview Questions
+- [ ] **ACID properties**
+  - [ ] Atomicity
+  - [ ] Consistency
+  - [ ] Isolation
+  - [ ] Durability
+- [ ] **Indexing**
+  - [ ] B-tree
+  - [ ] B+ tree
+  - [ ] Bitmap Indexing
+- [ ] **Transactions**
+  - [ ] ACID properties in transactions
+  - [ ] Isolation levels
+    - [ ] Read Uncommitted
+    - [ ] Read Committed
+    - [ ] Repeatable Read
+    - [ ] Serializable
+- [ ] **Database design and optimization**
+  - [ ] Partitioning
+  - [ ] Materialized views

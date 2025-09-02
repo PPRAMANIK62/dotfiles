@@ -1,0 +1,9 @@
+{
+  "uuid": "04a0e376-8d7a-4037-ab23-3302e5f21578",
+  "name": "Integrate with npm package calculations",
+  "description": "Connect the UI forms to the existing calculation logic from the npm package",
+  "state": "COMPLETE",
+  "subTasks": [],
+  "lastUpdated": 1755419282177,
+  "lastUpdatedBy": "AGENT"
+}

@@ -1,0 +1,954 @@
+[2025-08-15 20:24:02.549] [646028] (engine.cpp:530): Created native engine, time: Fri Aug 15 20:24:02 2025 IST, logPath: /home/ppramanik62/.config/discord/logs/, logLevel: 2
+[2025-08-15 20:24:02.549] [646028] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+[2025-08-15 20:24:02.549] [646028] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+[2025-08-15 20:24:02.549] [646028] (audio_processing_impl.cc:461): Injected APM submodules:
+Echo control factory: 1
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+[2025-08-15 20:24:02.549] [646028] (audio_processing_impl.cc:474): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.550] [646028] (transparent_mode.cc:240): AEC3 Transparent Mode: Legacy
+[2025-08-15 20:24:02.550] [646028] (echo_canceller3.cc:792): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+[2025-08-15 20:24:02.550] [646028] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.550] [646028] (adm_factory_default.cpp:95): Creating ADM on dedicated controls thread
+[2025-08-15 20:24:02.550] [646036] (audio_device_buffer.cc:66): AudioDeviceBuffer::ctor
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:153): current platform is Linux
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:175): CreatePlatformSpecificObjects
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:945): PlatformAudioLayer
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:253): PulseAudio support is enabled.
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:258): Linux PulseAudio APIs will be utilized
+[2025-08-15 20:24:02.550] [646036] (audio_device_impl.cc:300): AttachAudioBuffer
+[2025-08-15 20:24:02.550] [646036] (audio_device_buffer.cc:197): SetRecordingSampleRate(0)
+[2025-08-15 20:24:02.550] [646036] (audio_device_buffer.cc:203): SetPlayoutSampleRate(0)
+[2025-08-15 20:24:02.550] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(0)
+[2025-08-15 20:24:02.550] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(0)
+[2025-08-15 20:24:02.550] [646028] (audio_device_impl.cc:310): ActiveAudioLayer
+[2025-08-15 20:24:02.550] [646028] (adm_factory_default.cpp:95): Creating ADM on dedicated controls thread
+[2025-08-15 20:24:02.560] [646038] (audio_device_buffer.cc:66): AudioDeviceBuffer::ctor
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:153): current platform is Linux
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:175): CreatePlatformSpecificObjects
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:945): PlatformAudioLayer
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:253): PulseAudio support is enabled.
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:258): Linux PulseAudio APIs will be utilized
+[2025-08-15 20:24:02.560] [646038] (audio_device_impl.cc:300): AttachAudioBuffer
+[2025-08-15 20:24:02.560] [646038] (audio_device_buffer.cc:197): SetRecordingSampleRate(0)
+[2025-08-15 20:24:02.560] [646038] (audio_device_buffer.cc:203): SetPlayoutSampleRate(0)
+[2025-08-15 20:24:02.560] [646038] (audio_device_buffer.cc:217): SetRecordingChannels(0)
+[2025-08-15 20:24:02.560] [646038] (audio_device_buffer.cc:223): SetPlayoutChannels(0)
+[2025-08-15 20:24:02.560] [646028] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+[2025-08-15 20:24:02.560] [646028] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+[2025-08-15 20:24:02.560] [646028] (audio_processing_impl.cc:461): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+[2025-08-15 20:24:02.560] [646028] (audio_processing_impl.cc:474): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.561] [646028] (audio_engine.cpp:605): Creating audio engine: standard
+[2025-08-15 20:24:02.561] [646028] (audio_coding.cpp:158): Using software Opus decoder
+[2025-08-15 20:24:02.561] [646028] (audio_coding.cpp:175): Using software Opus encoder
+[2025-08-15 20:24:02.561] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 20:24:02.561] [646036] (audio_device_impl.cc:320): Init
+[2025-08-15 20:24:02.561] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 20:24:02.561] [646038] (audio_device_impl.cc:320): Init
+[2025-08-15 20:24:02.561] [646028] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.561] [646028] (transparent_mode.cc:240): AEC3 Transparent Mode: Legacy
+[2025-08-15 20:24:02.561] [646028] (echo_canceller3.cc:792): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+[2025-08-15 20:24:02.562] [646028] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.562] [646028] (clipping_predictor.cc:358): [AGC2] Clipping prediction disabled.
+[2025-08-15 20:24:02.562] [646028] (agc_manager_direct.cc:481): [agc] analog controller enabled: yes
+[2025-08-15 20:24:02.562] [646028] (agc_manager_direct.cc:484): [agc] Min mic level: 12 (overridden: no)
+[2025-08-15 20:24:02.562] [646028] (captured_audio_processor.cpp:159): SetNoiseCancellation: 0
+[2025-08-15 20:24:02.562] [646028] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-08-15 20:24:02.562] [646028] (field_trial.cc:164): Setting field trial string:WebRTC-Audio-NetEqDecisionLogicConfig/reinit_after_expands:100/
+[2025-08-15 20:24:02.562] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 20:24:02.562] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 20:24:02.562] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 20:24:02.570] [646036] (audio_device_impl.cc:851): RegisterAudioCallback
+[2025-08-15 20:24:02.570] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.570] [646038] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.570] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.570] [646038] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.570] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 20:24:02.570] [646038] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.570] [646038] (audio_device_impl.cc:851): RegisterAudioCallback
+[2025-08-15 20:24:02.571] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 20:24:02.571] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 20:24:02.571] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.571] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.571] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.571] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.571] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.571] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 20:24:02.572] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 20:24:02.572] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 20:24:02.572] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 20:24:02.572] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 20:24:02.572] [646036] (audio_device_impl.cc:867): BuiltInAECIsAvailable
+[2025-08-15 20:24:02.572] [646036] (audio_device_generic.cc:32): BuiltInAECIsAvailable: Not supported on this platform
+[2025-08-15 20:24:02.572] [646036] (audio_device_impl.cc:870): output: 0
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 20:24:02.583] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 20:24:02.583] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.583] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 20:24:02.583] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 20:24:02.583] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 20:24:02.583] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.583] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.583] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.583] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 20:24:02.583] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 20:24:02.583] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 20:24:02.584] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 20:24:02.584] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.584] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.584] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.584] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.584] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.584] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 20:24:02.584] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.584] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 20:24:02.585] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 20:24:02.586] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 20:24:02.586] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 20:24:02.586] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 20:24:02.670] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 20:24:02.670] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 20:24:02.670] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.670] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 20:24:02.670] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.670] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 20:24:02.670] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.670] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.670] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.670] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 20:24:02.671] [646028] (engine_audio_transport.cpp:607): EngineAudioTransport::SetSidechainCompression 0
+[2025-08-15 20:24:02.671] [646028] (engine_audio_transport.cpp:618): EngineAudioTransport::ApplySidechainCompressionSettings  threshold: -32.5 ratio: 0.433333
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.672] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.672] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.672] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 20:24:02.672] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.672] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 20:24:02.673] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 20:24:02.674] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 20:24:02.674] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 20:24:02.674] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 20:24:02.674] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.674] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.674] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.914] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 20:24:02.914] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 20:24:02.914] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.914] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 20:24:02.914] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.914] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 20:24:02.914] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.914] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.914] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.914] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 20:24:02.915] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 20:24:02.916] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 20:24:02.916] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 20:24:02.916] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.916] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 20:24:02.916] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.916] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.916] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.916] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 20:24:02.916] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 20:24:02.916] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 20:24:02.917] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 20:24:02.917] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.917] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 20:24:02.917] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 20:24:02.918] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 20:24:02.918] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 20:24:02.918] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 20:24:02.918] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 20:24:02.918] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 20:24:02.919] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 20:24:02.919] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 20:24:02.919] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 20:24:03.923] [645989] JS console: [GatewaySocket] [FAST CONNECT] successfully took over websocket, state:
+[2025-08-15 20:24:17.339] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 13416 ms
+[2025-08-15 20:24:18.028] [645989] JS console: [GatewaySocket] [READY] took 14105ms, as 3af764185d16927f4ce729872ee49fe8
+[2025-08-15 20:24:18.295] [645989] JS console: [GatewaySocket] [READY_SUPPLEMENTAL] took 14372ms
+[2025-08-15 20:24:48.281] [646441] (region_latency_tester.cpp:73): Sending 5 latency test pings to region india
+[2025-08-15 20:24:48.281] [646441] (region_latency_tester.cpp:73): Sending 5 latency test pings to region hongkong
+[2025-08-15 20:24:48.281] [646441] (region_latency_tester.cpp:73): Sending 5 latency test pings to region singapore
+[2025-08-15 20:24:48.281] [646441] (region_latency_tester.cpp:73): Sending 5 latency test pings to region dubai
+[2025-08-15 20:24:48.281] [646441] (region_latency_tester.cpp:73): Sending 5 latency test pings to region japan
+[2025-08-15 20:24:48.609] [646441] (region_latency_tester.cpp:288): Average RTT for region india is 39
+[2025-08-15 20:24:48.609] [646441] (region_latency_tester.cpp:288): Average RTT for region hongkong is 130
+[2025-08-15 20:24:48.609] [646441] (region_latency_tester.cpp:288): Average RTT for region singapore is 85.5
+[2025-08-15 20:24:48.609] [646441] (region_latency_tester.cpp:288): Average RTT for region dubai is 315.5
+[2025-08-15 20:24:48.609] [646441] (region_latency_tester.cpp:288): Average RTT for region japan is 158
+[2025-08-15 20:39:03.121] [646028] (instrumented_task.cpp:52): polling 28 metrics
+[2025-08-15 20:54:04.086] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 21:01:21.867] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 21:01:21.867] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 21:01:21.867] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 21:01:21.867] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 21:01:21.867] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 21:01:21.867] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 21:01:21.867] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 21:01:21.867] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 21:01:21.867] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 21:01:21.867] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 21:01:21.868] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-15 21:01:21.870] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 21:01:21.871] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 21:01:21.871] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 21:01:21.871] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 21:01:21.871] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 21:01:21.871] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 21:01:21.871] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 21:01:21.871] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 21:01:21.871] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 21:01:21.871] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 21:01:21.872] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 21:01:21.873] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 21:01:21.873] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 21:01:21.873] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 21:01:21.920] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 21:01:21.920] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 21:01:21.920] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 21:01:21.920] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 21:01:21.920] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 21:01:21.921] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 21:01:21.921] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 21:01:21.921] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 21:01:21.921] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 21:01:21.921] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 21:01:21.921] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 21:01:21.922] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 21:01:21.922] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 21:01:21.922] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 21:01:21.922] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 21:01:21.922] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 21:01:21.922] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 21:01:21.922] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 21:01:21.922] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 21:01:21.922] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 21:01:21.923] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 21:01:21.923] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 21:01:21.923] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 21:01:21.923] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 21:09:05.077] [646028] (instrumented_task.cpp:52): polling 3 metrics
+[2025-08-15 21:24:06.076] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 21:38:29.058] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 1006, ) retrying in 2.99 seconds.
+[2025-08-15 22:03:55.874] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-d.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:03:55.884] [645989] JS console: [GatewaySocket] [WS CLOSED] (true, 0, power monitor resumed) retrying immediately.
+[2025-08-15 22:03:55.884] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-d.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:03:55.888] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 1.57 seconds.
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 22:03:56.872] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 22:03:56.872] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 22:03:56.872] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 22:03:56.872] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 22:03:56.872] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 22:03:56.872] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 22:03:56.872] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 22:03:56.872] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:03:56.872] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:03:56.872] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 22:03:56.873] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 22:03:56.873] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 22:03:56.873] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 22:03:56.873] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 22:03:56.873] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 22:03:56.873] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:03:56.874] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:03:56.874] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 22:03:56.874] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 22:03:56.874] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 22:03:56.874] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 22:03:56.875] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 22:03:56.875] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 22:03:56.875] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 22:03:56.875] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 22:03:56.875] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 22:03:56.875] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:03:56.875] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:03:56.875] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 22:03:56.877] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 22:03:56.878] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 22:03:56.878] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:03:56.878] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:03:56.878] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 22:03:56.878] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 22:03:56.878] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 22:03:56.878] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 22:03:56.878] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 22:03:56.878] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 22:03:56.879] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 22:03:56.880] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 22:03:56.880] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 22:03:56.880] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 22:03:58.360] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:03:58.369] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 2.70 seconds.
+[2025-08-15 22:04:01.360] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:04:01.387] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 6.09 seconds.
+[2025-08-15 22:04:02.505] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:04:02.548] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 1.18 seconds.
+[2025-08-15 22:04:04.359] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 22:04:07.883] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 22:04:07.883] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 22:04:07.883] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 22:04:07.883] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 22:04:07.883] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 22:04:07.883] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 22:04:07.883] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 22:04:07.883] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:04:07.883] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 22:04:07.883] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 22:04:07.884] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-15 22:04:07.884] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:04:07.885] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:04:07.885] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 22:04:07.885] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 22:04:07.885] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 22:04:07.885] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 22:04:07.885] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 22:04:07.885] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 22:04:07.885] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 22:04:07.885] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 22:04:07.885] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 22:04:07.886] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 22:04:07.886] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:04:07.886] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 22:04:07.886] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 22:04:07.887] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 22:04:07.887] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 22:04:07.887] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 22:04:07.887] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 22:04:07.887] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 22:04:07.888] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 22:04:07.888] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 22:04:07.888] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 22:04:10.399] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 3.21 seconds.
+[2025-08-15 22:04:14.360] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:04:20.373] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 8.00 seconds.
+[2025-08-15 22:04:29.359] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:04:29.882] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 523 ms
+[2025-08-15 22:04:30.359] [646028] (instrumented_task.cpp:52): polling 3 metrics
+[2025-08-15 22:04:30.542] [645989] JS console: [GatewaySocket] [READY] took 1183ms, as efea6afe1161ba3a7d5f1ae91b45938f
+[2025-08-15 22:04:30.835] [645989] JS console: [GatewaySocket] [READY_SUPPLEMENTAL] took 1475ms
+[2025-08-15 22:04:45.554] [682501] (region_latency_tester.cpp:73): Sending 5 latency test pings to region india
+[2025-08-15 22:04:45.555] [682501] (region_latency_tester.cpp:73): Sending 5 latency test pings to region hongkong
+[2025-08-15 22:04:45.555] [682501] (region_latency_tester.cpp:73): Sending 5 latency test pings to region singapore
+[2025-08-15 22:04:45.555] [682501] (region_latency_tester.cpp:73): Sending 5 latency test pings to region dubai
+[2025-08-15 22:04:45.555] [682501] (region_latency_tester.cpp:73): Sending 5 latency test pings to region japan
+[2025-08-15 22:04:45.916] [682501] (region_latency_tester.cpp:288): Average RTT for region india is 41.25
+[2025-08-15 22:04:45.916] [682501] (region_latency_tester.cpp:288): Average RTT for region hongkong is 140
+[2025-08-15 22:04:45.916] [682501] (region_latency_tester.cpp:288): Average RTT for region singapore is 87
+[2025-08-15 22:04:45.916] [682501] (region_latency_tester.cpp:288): Average RTT for region dubai is 361
+[2025-08-15 22:04:45.916] [682501] (region_latency_tester.cpp:288): Average RTT for region japan is 162.25
+[2025-08-15 22:07:29.424] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 1006, ) retrying in 1.29 seconds.
+[2025-08-15 22:07:31.360] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-b.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-15 22:07:37.129] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway-us-east1-b.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 5768 ms
+[2025-08-15 22:07:37.133] [645989] JS console: [GatewaySocket] [RESUME] resuming session efea6afe1161ba3a7d5f1ae91b45938f, seq: 7
+[2025-08-15 22:07:38.364] [645989] JS console: [GatewaySocket] [RESUMED] took 7002ms, replayed 0 events, new seq: 8
+[2025-08-15 22:19:31.384] [646028] (instrumented_task.cpp:52): polling 4 metrics
+[2025-08-15 22:34:32.359] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 22:49:32.360] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 23:04:33.359] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 23:19:33.360] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 23:34:33.362] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 23:37:37.038] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 23:37:37.038] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 23:37:37.038] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:37:37.038] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 23:37:37.038] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 23:37:37.038] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 23:37:37.038] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 23:37:37.038] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 23:37:37.038] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:37:37.038] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 23:37:37.039] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 23:37:37.039] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 23:37:37.039] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 23:37:37.039] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 23:37:37.039] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:37:37.039] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:37:37.040] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:37:37.040] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 23:37:37.040] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:37:37.040] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:37:37.040] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:37:37.041] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:37:37.041] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:37:37.041] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 23:37:37.041] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 23:37:37.041] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 23:37:37.041] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:37:37.041] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:37:37.041] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 23:37:37.042] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:37:37.043] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:37:37.043] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 23:37:37.043] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:37:37.043] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:37:37.043] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:37:37.044] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:37:37.044] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:37:37.044] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 23:49:34.359] [646028] (instrumented_task.cpp:52): polling 3 metrics
+[2025-08-15 23:57:12.400] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:57:12.400] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 23:57:12.400] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 23:57:12.400] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 23:57:12.400] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 23:57:12.400] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-15 23:57:12.402] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:57:12.402] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:12.402] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:57:12.404] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:57:12.404] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:57:12.404] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 23:57:12.404] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:57:12.404] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:12.404] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:57:12.405] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:57:12.407] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:57:12.407] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:57:12.407] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 23:57:13.403] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 23:57:13.403] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 23:57:13.403] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:57:13.403] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:232): * audioInput:
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-15 23:57:13.403] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-15 23:57:13.403] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 23:57:13.404] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 23:57:13.404] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-15 23:57:13.404] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:57:13.404] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-15 23:57:13.404] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-15 23:57:13.405] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-15 23:57:13.405] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-15 23:57:13.405] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-15 23:57:13.405] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 23:57:13.405] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-15 23:57:13.405] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:13.407] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 23:57:13.407] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:57:13.407] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:57:13.407] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 23:57:13.407] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 23:57:13.407] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 23:57:13.407] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:57:13.407] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:13.407] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:57:13.408] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:57:13.411] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:57:13.411] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:57:13.411] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-15 23:57:13.411] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-15 23:57:13.411] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-15 23:57:13.411] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:57:13.411] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:57:13.411] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-15 23:57:13.414] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-15 23:57:13.416] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-15 23:57:13.416] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-15 23:57:13.416] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-15 23:57:13.416] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-15 23:57:13.416] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-15 23:57:13.416] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-15 23:57:13.416] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-15 23:57:13.416] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-15 23:57:13.416] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-15 23:57:13.418] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-15 23:57:13.420] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-15 23:57:13.420] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-15 23:57:13.420] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 00:04:35.365] [646028] (instrumented_task.cpp:52): polling 3 metrics
+[2025-08-16 00:18:16.555] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 1006, ) retrying in 2.42 seconds.
+[2025-08-16 00:18:19.359] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-b.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 00:18:19.979] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway-us-east1-b.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 618 ms
+[2025-08-16 00:18:19.979] [645989] JS console: [GatewaySocket] [RESUME] resuming session efea6afe1161ba3a7d5f1ae91b45938f, seq: 44
+[2025-08-16 00:18:20.360] [645989] JS console: [GatewaySocket] [RESUMED] took 1000ms, replayed 0 events, new seq: 45
+[2025-08-16 00:19:36.359] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 00:34:36.362] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 00:49:37.359] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 01:04:37.360] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 01:19:37.361] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 01:34:38.359] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 01:44:09.787] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 1006, ) retrying in 1.44 seconds.
+[2025-08-16 08:49:21.757] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-b.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:21.786] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 3.69 seconds.
+[2025-08-16 08:49:21.797] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:21.804] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 08:49:21.804] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 08:49:21.804] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 08:49:21.804] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:21.804] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 08:49:21.804] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): - default: bluez_output.84_0F_2A_AB_1D_B9.1 ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 08:49:21.805] [646028] (engine.cpp:240): -  ()
+[2025-08-16 08:49:21.806] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 08:49:21.807] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 08:49:21.807] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 08:49:21.807] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 08:49:21.819] [645989] JS console: [GatewaySocket] [WS CLOSED] (true, 0, power monitor resumed) retrying immediately.
+[2025-08-16 08:49:21.819] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:21.820] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 08:49:21.820] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:21.820] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 08:49:21.820] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:21.820] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 08:49:21.822] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 08:49:21.823] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 08:49:21.823] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 08:49:21.823] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 08:49:21.826] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 1.72 seconds.
+[2025-08-16 08:49:22.816] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 08:49:22.816] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 08:49:22.816] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 08:49:22.817] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 08:49:22.817] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:22.817] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 08:49:22.817] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 08:49:22.817] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 08:49:22.817] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 08:49:22.817] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 08:49:22.817] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 08:49:22.817] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 08:49:22.817] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 08:49:22.818] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 08:49:22.818] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 08:49:22.821] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 08:49:22.821] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 08:49:22.821] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 08:49:22.821] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 08:49:22.821] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:22.822] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 08:49:22.826] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 08:49:22.826] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 08:49:22.826] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 08:49:22.826] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 08:49:22.826] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 08:49:22.826] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 08:49:22.826] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 08:49:22.826] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:22.826] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 08:49:22.831] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 08:49:22.838] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 08:49:22.838] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 08:49:22.838] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 08:49:22.838] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 08:49:22.838] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 08:49:22.838] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 08:49:22.838] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 08:49:22.838] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 08:49:22.844] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 08:49:22.848] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 08:49:22.848] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 08:49:22.848] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 08:49:22.848] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 08:49:22.848] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 08:49:22.848] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 08:49:22.848] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 08:49:22.848] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 08:49:22.849] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 08:49:22.852] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 08:49:22.856] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 08:49:22.856] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 08:49:22.856] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 08:49:23.789] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:23.817] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 2.82 seconds.
+[2025-08-16 08:49:26.787] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:26.798] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 7.33 seconds.
+[2025-08-16 08:49:28.666] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 08:49:29.280] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 614 ms
+[2025-08-16 08:49:30.082] [645989] JS console: [GatewaySocket] [READY] took 1416ms, as 9b5c4b3f621ab393a3557521bb084dfa
+[2025-08-16 08:49:30.230] [645989] JS console: [GatewaySocket] [READY_SUPPLEMENTAL] took 1564ms
+[2025-08-16 08:49:54.922] [645989] JS console: [RTCLatencyTestManager] Error: Request has been terminated
+Possible causes: the network is offline, Origin is not allowed by Access-Control-Allow-Origin, the page is being unloaded, etc.
+[2025-08-16 08:54:44.788] [646028] (instrumented_task.cpp:52): polling 5 metrics
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:01:36.610] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:01:36.610] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:01:36.610] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:01:36.610] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:01:36.610] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 09:01:36.610] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 09:01:36.610] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 09:01:36.610] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-16 09:01:36.610] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:01:36.610] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:01:36.611] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:01:36.611] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:01:36.611] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:01:36.612] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:01:36.612] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:01:36.612] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:01:36.612] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:01:36.612] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:01:36.612] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:01:36.612] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:01:36.613] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:01:36.613] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:01:36.613] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:01:36.613] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:01:36.614] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:01:36.615] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:01:36.615] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:01:36.615] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:01:36.615] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:01:36.615] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:01:36.615] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:01:36.615] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:01:36.615] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:01:36.615] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:01:36.617] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:01:36.619] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:01:36.619] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:01:36.619] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:09:45.787] [646028] (instrumented_task.cpp:52): polling 3 metrics
+[2025-08-16 09:24:46.786] [646028] (instrumented_task.cpp:52): polling 1 metrics
+[2025-08-16 09:30:38.511] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 1006, ) retrying in 1.99 seconds.
+[2025-08-16 09:52:50.873] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-d.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:50.886] [645989] JS console: [GatewaySocket] [WS CLOSED] (true, 0, power monitor resumed) retrying immediately.
+[2025-08-16 09:52:50.886] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-d.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:50.910] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:50.910] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-16 09:52:50.910] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 09:52:50.910] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 09:52:50.911] [646028] (engine.cpp:240): -  ()
+[2025-08-16 09:52:50.911] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:50.911] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:50.912] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:50.914] [645989] JS console: [GatewaySocket] [WS CLOSED] (true, 0, power monitor resumed) retrying immediately.
+[2025-08-16 09:52:50.914] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:50.914] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:50.914] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:50.914] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway-us-east1-d.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:50.918] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:50.918] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:50.918] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:50.918] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:50.918] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:50.920] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:50.924] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:50.924] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:50.924] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:50.930] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 1.72 seconds.
+[2025-08-16 09:52:51.885] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:52:51.885] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:52:51.885] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:52:51.885] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:52:51.885] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:52:51.885] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:51.885] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:51.886] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:52:51.886] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:51.886] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:240): - default: Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 09:52:51.886] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 09:52:51.886] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:52:51.887] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:52:51.887] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:51.887] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:51.887] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:52:51.887] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:52:51.887] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:52:51.887] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:52:51.887] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:52:51.887] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:52:51.887] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:51.887] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:51.887] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:51.887] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:51.887] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:51.888] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:52:51.888] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:51.888] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:51.888] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:52:51.889] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:52:51.891] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:52:51.891] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:51.891] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:51.891] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:52:51.891] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:52:51.891] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:52:51.891] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:51.891] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:51.891] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:51.892] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:51.893] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:51.894] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:51.894] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:53.412] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:53.422] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying in 2.60 seconds.
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:52:54.904] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:52:54.904] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:52:54.904] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:54.904] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:52:54.904] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:52:54.904] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:54.904] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:231): *** OnDevicesChanged:
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:232): * audioInput:
+[2025-08-16 09:52:54.904] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:54.904] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:235): - default: Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Stereo Microphone ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:235): - Raptor Lake-P/U/H cAVS Digital Microphone ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:235): - OPPO Enco Buds2 ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:237): * audioOutput:
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - default: OPPO Enco Buds2 ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 3 Output ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 2 Output ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS HDMI / DisplayPort 1 Output ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - Raptor Lake-P/U/H cAVS Speaker ()
+[2025-08-16 09:52:54.904] [646028] (engine.cpp:240): - OPPO Enco Buds2 ()
+[2025-08-16 09:52:54.905] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:52:54.906] [646028] (engine.cpp:738): Setting audio input device id: 'default'
+[2025-08-16 09:52:54.906] [646028] (audio_engine.cpp:209): Setting audio input device: 'default'
+[2025-08-16 09:52:54.906] [646028] (webrtc_adm_helper.cpp:305): Deferring to work queue: EnsureRecordingStopped(1)
+[2025-08-16 09:52:54.906] [646028] (audio_engine.cpp:226): Setting audio output device: 'default'
+[2025-08-16 09:52:54.906] [646028] (webrtc_adm_helper.cpp:339): Deferring to work queue: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:54.908] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:52:54.908] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:54.908] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:54.908] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:52:54.908] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:52:54.908] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:52:54.908] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:54.908] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:54.908] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:54.909] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:54.911] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:54.911] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:54.911] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:54.911] [646036] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-08-16 09:52:54.911] [646036] (webrtc_adm_helper.cpp:311): Completed: EnsureRecordingStopped(1)
+[2025-08-16 09:52:54.911] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:54.911] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:54.911] [646036] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-08-16 09:52:54.913] [646036] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-08-16 09:52:54.915] [646036] (audio_device_impl.cc:529): output: 1
+[2025-08-16 09:52:54.915] [646036] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-08-16 09:52:54.915] [646036] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-08-16 09:52:54.915] [646036] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-08-16 09:52:54.915] [646036] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-08-16 09:52:54.915] [646036] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-08-16 09:52:54.915] [646036] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-08-16 09:52:54.915] [646036] (webrtc_adm_helper.cpp:345): Completed: EnsurePlayoutStopped(1)
+[2025-08-16 09:52:54.915] [646036] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-08-16 09:52:54.916] [646036] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-08-16 09:52:54.919] [646036] (audio_device_impl.cc:575): output: 1
+[2025-08-16 09:52:54.919] [646036] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-08-16 09:52:54.919] [646036] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-08-16 09:52:56.411] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:56.436] [645989] JS console: [GatewaySocket] [WS CLOSED] (false, 0, An error with the websocket occurred) retrying immediately.
+[2025-08-16 09:52:56.436] [645989] JS console: [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+[2025-08-16 09:52:57.234] [645989] JS console: [GatewaySocket] [CONNECTED] wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 798 ms
+[2025-08-16 09:52:57.772] [645989] JS console: [GatewaySocket] [READY] took 1335ms, as 0fee78848ab74feed0d01b7535f8b0e5
+[2025-08-16 09:52:57.891] [645989] JS console: [GatewaySocket] [READY_SUPPLEMENTAL] took 1455ms
+[2025-08-16 09:53:17.592] [801899] (region_latency_tester.cpp:73): Sending 5 latency test pings to region india
+[2025-08-16 09:53:17.592] [801899] (region_latency_tester.cpp:73): Sending 5 latency test pings to region hongkong
+[2025-08-16 09:53:17.593] [801899] (region_latency_tester.cpp:73): Sending 5 latency test pings to region singapore
+[2025-08-16 09:53:17.593] [801899] (region_latency_tester.cpp:73): Sending 5 latency test pings to region dubai
+[2025-08-16 09:53:17.593] [801899] (region_latency_tester.cpp:73): Sending 5 latency test pings to region japan
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:181): Timing out 7 remaining latency test pings
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:288): Average RTT for region india is 43.25
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:288): Average RTT for region hongkong is 137
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:288): Average RTT for region singapore is 83
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:288): Average RTT for region dubai is 296.5
+[2025-08-16 09:53:22.595] [801899] (region_latency_tester.cpp:288): Average RTT for region japan is 156
+[2025-08-16 10:01:56.412] [646028] (instrumented_task.cpp:52): polling 6 metrics

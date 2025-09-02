@@ -1,0 +1,12 @@
+# User Preferences
+- User prefers to avoid Storybook dependencies and wants alternative solutions for generating component stories and documentation.
+- User wants true hot reloading for iframes without complete refreshes, maintaining current state.
+- User wants hot reloading to automatically update iframes on file changes, with manual reloadPreview function only for manual reloads, and prefers simple solutions over comprehensive implementations.
+- User prefers creating new scripts instead of modifying existing ones.
+- User specifically requests not to modify injection-script.ts file.
+- User prefers config icon to appear during hover with spot_edit tool (not just after clicking and typing /animate) for better UX.
+- User wants the file explorer in their app to display .storybook directories when present in project sandboxes.
+
+# Hot Reloading
+- Hot reloading already exists by default in the React/Next.js/Storybook environment and works for manual file edits, but needs to be maintained for AI file edits.
+`

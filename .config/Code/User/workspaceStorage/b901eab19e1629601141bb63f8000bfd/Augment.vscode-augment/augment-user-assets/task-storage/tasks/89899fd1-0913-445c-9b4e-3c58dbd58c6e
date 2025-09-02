@@ -1,0 +1,9 @@
+{
+  "uuid": "89899fd1-0913-445c-9b4e-3c58dbd58c6e",
+  "name": "Complete Fast/Slow Pointers pattern",
+  "description": "Implement cycle detection, middle element finding, and linked list problems using fast and slow pointer technique",
+  "state": "NOT_STARTED",
+  "subTasks": [],
+  "lastUpdated": 1755842471488,
+  "lastUpdatedBy": "USER"
+}
